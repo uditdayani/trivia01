@@ -203,18 +203,25 @@ def main() -> None:
           "select pr.id, e.id, n.w, n.tier, n.points from _new_answers n",
           "join prompts pr on pr.slug = n.prompt_slug",
           f"join entities e on e.slug = n.entity_slug join packs p on p.id = e.pack_id and p.slug = {q(PACK)}",
+          "-- questions someone could be playing right now keep today's answers and points",
+          "where not prompt_in_play(pr.id)",
           "on conflict (prompt_id, entity_id) do update",
           "  set seed_weight = excluded.seed_weight, tier = excluded.tier, points = excluded.points;",
           "delete from answers a using prompts pr, entities e",
           "where a.prompt_id = pr.id and a.entity_id = e.id",
           f"  and pr.pack_id = (select id from packs where slug = {q(PACK)})",
           "  and not exists (select 1 from _new_answers n where n.prompt_slug = pr.slug and n.entity_slug = e.slug)",
-          "  and not exists (select 1 from submissions s where s.answer_id = a.id);",
+          "  and not exists (select 1 from submissions s where s.answer_id = a.id)",
+          "  and not prompt_in_play(pr.id);",
           "",
           "-- switch the pack on and plan its next 30 days",
           f"update packs set is_active = true where slug = {q(PACK)};",
           "commit;",
-          f"select schedule_puzzles({q(PACK)}, current_date, 30) as cricket_days_scheduled;"]
+          f"select schedule_puzzles({q(PACK)}, current_date, 30) as cricket_days_scheduled;",
+          "-- questions left as they were because they're in play; reload again in two days to update them",
+          "select pr.slug as unchanged_while_in_play from prompts pr",
+          f"join packs p on p.id = pr.pack_id and p.slug = {q(PACK)}",
+          "where prompt_in_play(pr.id) order by 1;"]
     SQL_OUT.parent.mkdir(parents=True, exist_ok=True)
     SQL_OUT.write_text("\n".join(L) + "\n", encoding="utf-8")
 

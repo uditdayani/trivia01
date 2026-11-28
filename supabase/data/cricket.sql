@@ -4239,15 +4239,22 @@ insert into answers (prompt_id, entity_id, seed_weight, tier, points)
 select pr.id, e.id, n.w, n.tier, n.points from _new_answers n
 join prompts pr on pr.slug = n.prompt_slug
 join entities e on e.slug = n.entity_slug join packs p on p.id = e.pack_id and p.slug = 'cricket'
+-- questions someone could be playing right now keep today's answers and points
+where not prompt_in_play(pr.id)
 on conflict (prompt_id, entity_id) do update
   set seed_weight = excluded.seed_weight, tier = excluded.tier, points = excluded.points;
 delete from answers a using prompts pr, entities e
 where a.prompt_id = pr.id and a.entity_id = e.id
   and pr.pack_id = (select id from packs where slug = 'cricket')
   and not exists (select 1 from _new_answers n where n.prompt_slug = pr.slug and n.entity_slug = e.slug)
-  and not exists (select 1 from submissions s where s.answer_id = a.id);
+  and not exists (select 1 from submissions s where s.answer_id = a.id)
+  and not prompt_in_play(pr.id);
 
 -- switch the pack on and plan its next 30 days
 update packs set is_active = true where slug = 'cricket';
 commit;
 select schedule_puzzles('cricket', current_date, 30) as cricket_days_scheduled;
+-- questions left as they were because they're in play; reload again in two days to update them
+select pr.slug as unchanged_while_in_play from prompts pr
+join packs p on p.id = pr.pack_id and p.slug = 'cricket'
+where prompt_in_play(pr.id) order by 1;

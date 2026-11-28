@@ -10,6 +10,8 @@ Builds pack content and writes SQL you run in the Supabase SQL editor.
 | Build Cricket (IPL) | `python pipeline/build_cricket.py` | `supabase/data/cricket.sql`, `pipeline/out/cricket_prompts.md`, `pipeline/out/cricket_tiers_review.csv` |
 | Check tiers | `python pipeline/simulate_players.py` | `pipeline/out/simulation.md` |
 | Review tiers | open `pipeline/out/geography_tiers_review.csv` in Excel | one row per question and answer |
+| Recalibrate tiers from real plays | `python pipeline/calibration_report.py` | `pipeline/out/calibration_review.md`, `pipeline/out/calibration_review.csv` |
+| Apply the changes you marked | `python pipeline/calibration_report.py --apply` | edits `pipeline/data/<pack>_tiers.json`; then rebuild and reload |
 
 Python 3.10+. `pip install -r pipeline/requirements.txt` (wordfreq).
 
@@ -66,3 +68,19 @@ with "all N cases passed" or stops at the first failure.
   Tests: `supabase/tests/cricket_names_test.sql`.
 - Sources: IPL data from [Cricsheet](https://cricsheet.org) (ODC Attribution), via the
   [ritesh-ojha/IPL-DATASET](https://github.com/ritesh-ojha/IPL-DATASET) mirror (MIT).
+
+## Recalibrating tiers
+
+Points are fixed before a question is played and never change for that day.
+Once a question has 100 correct answers, `calibration_report.py` compares each
+answer's planned tier with how often players really gave it (20%+ Wycheproof,
+10-20% Fuji, 5-10% Mont Blanc, 2-5% Kilimanjaro, under 2% Aconcagua; Everest
+stays a deliberate pick). It reads the `tier_calibration` and
+`calibration_summary` views, which you can also open in Supabase.
+
+Changes of two or more tiers come pre-marked `yes` in the CSV; one-step
+changes and common Everest picks are left for you. After `--apply`, rebuild the
+pack and run its SQL. The reload skips any question that's in yesterday's,
+today's or tomorrow's puzzle and lists them, so nobody's points change
+mid-day; reload again later to update those. Past results keep the points they
+scored.
