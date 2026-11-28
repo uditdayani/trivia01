@@ -11,6 +11,9 @@ begin
       -- Cricsheet spelling and common forms
       ('runs-4000',        'V Kohli',                 'V Kohli',        true),
       ('runs-4000',        'Virat Kohli',             'V Kohli',        true),
+      ('runs-4000',        'Virat',                   'V Kohli',        true),
+      ('runs-4000',        'Virat Singh',             'Virat Singh',    false),
+      ('runs-4000',        'Steve Smith',             'SPD Smith',      false),
       ('runs-4000',        'kohli',                   'V Kohli',        true),
       ('runs-4000',        'King Kohli',              'V Kohli',        true),
       ('runs-4000',        'Rohit Sharma',            'RG Sharma',      true),
@@ -80,5 +83,13 @@ begin
     r := null;
     n := n + 1;
   end loop;
+  -- a bare surname shared by several players is ambiguous, not unknown
+  if (select surname_count(p.id, 'smith') from prompts p where p.slug = 'runs-4000') <> 4 then
+    raise exception 'FAIL surname_count(smith) should be 4 (Steve, Dwayne, Graeme, Owais Smith)';
+  end if;
+  if (select surname_count(p.id, 'steve smith') from prompts p where p.slug = 'runs-4000') <> 0 then
+    raise exception 'FAIL surname_count should be 0 for a two-word guess';
+  end if;
+  n := n + 2;
   raise notice 'all % cricket name cases passed', n;
 end $$;

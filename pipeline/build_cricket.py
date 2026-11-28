@@ -68,6 +68,12 @@ def build_aliases(players: list[Player], extra: dict[str, list[str]]) -> dict[st
         if not has_initials:
             first_count[norm(toks[0])] += 1
 
+    # A hand-picked alias always wins: a generated short form never takes a
+    # name someone listed for another player. Cricsheet often gives famous
+    # players only initials ("V Kohli"), so without this "Virat" would go to
+    # the one player whose first name happens to be spelled out (Virat Singh).
+    curated = {norm(a): name for name, aliases in extra.items() for a in aliases}
+
     out: dict[str, list[str]] = {}
     for p in players:
         toks = p.name.split()
@@ -80,6 +86,7 @@ def build_aliases(players: list[Player], extra: dict[str, list[str]]) -> dict[st
             names.append(toks[-1])
         if not has_initials and len(toks) > 1 and first_count[norm(toks[0])] == 1 and len(norm(toks[0])) >= 4:
             names.append(toks[0])
+        names = [n for n in names if n == p.name or curated.get(norm(n), p.name) == p.name]
         names += extra.get(p.name, [])
         seen, keep = set(), []
         for n in names:

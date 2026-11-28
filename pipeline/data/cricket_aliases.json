@@ -1,7 +1,7 @@
 {
   "_about": "Extra ways players are known: full names where Cricsheet uses initials that don't match (or to be safe), and nicknames. Keys are Cricsheet names. Most full names already work automatically: 'Virat Kohli' matches 'V Kohli' by first initial + surname.",
   "MS Dhoni": ["Mahendra Singh Dhoni", "Mahi", "Thala", "Dhoni"],
-  "V Kohli": ["King Kohli", "Chiku"],
+  "V Kohli": ["Virat", "King Kohli", "Chiku"],
   "RG Sharma": ["Hitman", "Rohit"],
   "CH Gayle": ["Universe Boss", "Chris Gayle"],
   "AB de Villiers": ["ABD", "Mr 360", "AB"],

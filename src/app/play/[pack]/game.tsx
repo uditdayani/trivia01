@@ -63,6 +63,8 @@ export function Game({
     name: string | null;
     input: string;
     guessesLeft: number;
+    /** set when the guess was a surname several players share */
+    sameName?: number;
   } | null>(null);
 
   const inputRef = useRef<HTMLInputElement>(null);
@@ -154,7 +156,8 @@ export function Game({
       submitting.current = true;
       setPhase("checking");
       let json: {
-        status: "answered" | "retry" | "late" | "duplicate";
+        status: "answered" | "retry" | "ambiguous" | "late" | "duplicate";
+        sameName: number | null;
         input: string;
         name: string | null;
         correct: boolean;
@@ -187,6 +190,24 @@ export function Game({
           e instanceof Error ? e.message : "Couldn't check that answer.",
         );
         setPhase("error");
+        return;
+      }
+
+      if (json.status === "ambiguous") {
+        // not a wrong guess: keep what they typed so they can add to it
+        setRetry({
+          name: null,
+          input: guess,
+          guessesLeft: json.guessesLeft,
+          sameName: json.sameName ?? 2,
+        });
+        submitting.current = false;
+        if (timeUp.current || deadline.current - performance.now() <= 0) {
+          void submitRef.current?.(guess, true);
+        } else {
+          setPhase("question");
+          requestAnimationFrame(() => inputRef.current?.focus());
+        }
         return;
       }
 
@@ -417,7 +438,14 @@ export function Game({
       >
         {(phase === "question" || phase === "checking") && (
           <div>
-            {retry && (
+            {retry?.sameName && (
+              <p className="text-lg">
+                Which <strong className="text-sign">{retry.input}</strong>?{" "}
+                {retry.sameName} IPL {noun}s share that name. Add a first name
+                or an initial.
+              </p>
+            )}
+            {retry && !retry.sameName && (
               <p className="text-lg">
                 {retry.name ? (
                   <>

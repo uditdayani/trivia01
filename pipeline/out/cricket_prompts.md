@@ -1,6 +1,6 @@
 # Cricket (IPL) questions (generated)
 
-814 players, 1679 accepted spellings, 34 questions. Data to 2026-05-31.
+814 players, 1677 accepted spellings, 34 questions. Data to 2026-05-31.
 
 | Theme | Question | Answers | Wycheproof (20) | Everest (100) |
 | --- | --- | --- | --- | --- |

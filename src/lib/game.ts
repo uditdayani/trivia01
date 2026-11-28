@@ -2,7 +2,12 @@ import "server-only";
 import { getServerSupabase } from "@/lib/supabase/server";
 
 export const PACKS = {
-  geography: { name: "Geography", live: true, noun: "country", blurb: "195 countries, a new set of questions every day" },
+  geography: {
+    name: "Geography",
+    live: true,
+    noun: "country",
+    blurb: "195 countries, a new set of questions every day",
+  },
   cricket: {
     name: "Cricket (IPL)",
     live: true,
@@ -29,7 +34,8 @@ export function isPlayableDate(date: string, now = new Date()): boolean {
   return date === today || date === yesterday;
 }
 
-export type RowStatus = "unseen" | "in_progress" | "expired" | "answered" | "late";
+export type RowStatus =
+  "unseen" | "in_progress" | "expired" | "answered" | "late";
 
 export type AnswerResult = {
   input: string;
@@ -69,7 +75,10 @@ export class GameError extends Error {
 
 function db() {
   const supabase = getServerSupabase();
-  if (!supabase) throw new GameError("Supabase isn't configured. Set SUPABASE_URL and SUPABASE_SECRET_KEY.");
+  if (!supabase)
+    throw new GameError(
+      "Supabase isn't configured. Set SUPABASE_URL and SUPABASE_SECRET_KEY.",
+    );
   return supabase;
 }
 
@@ -103,9 +112,16 @@ type DbDayRow = {
 };
 
 /** The puzzle's questions for a player. Without a player, every question is unseen. */
-export async function getDay(pack: PackSlug, date: string, playerId: string | null): Promise<DayRow[]> {
+export async function getDay(
+  pack: PackSlug,
+  date: string,
+  playerId: string | null,
+): Promise<DayRow[]> {
   if (!playerId) {
-    const { data, error } = await db().rpc("todays_prompts", { p_pack_slug: pack, p_date: date });
+    const { data, error } = await db().rpc("todays_prompts", {
+      p_pack_slug: pack,
+      p_date: date,
+    });
     if (error) fail(error);
     return (data as { id: number; time_limit_s: number }[]).map((r) => ({
       promptId: Number(r.id),
@@ -116,7 +132,11 @@ export async function getDay(pack: PackSlug, date: string, playerId: string | nu
       tried: [],
     }));
   }
-  const { data, error } = await db().rpc("player_day", { p_player_id: playerId, p_pack_slug: pack, p_date: date });
+  const { data, error } = await db().rpc("player_day", {
+    p_player_id: playerId,
+    p_pack_slug: pack,
+    p_date: date,
+  });
   if (error) fail(error);
   return (data as DbDayRow[]).map((r) => ({
     promptId: Number(r.prompt_id),
@@ -142,19 +162,33 @@ export async function getDay(pack: PackSlug, date: string, playerId: string | nu
 export const EXAMPLES_PER_TIER = 5;
 
 /** Adds what's only shown after finishing: the most given answers and example answers per tier. */
-export async function withTopAnswers(rows: DayRow[], date: string): Promise<DayRow[]> {
+export async function withTopAnswers(
+  rows: DayRow[],
+  date: string,
+): Promise<DayRow[]> {
   return Promise.all(
     rows.map(async (row) => {
       const [top, ex] = await Promise.all([
-        db().rpc("top_answers", { p_prompt_id: row.promptId, p_date: date, p_limit: 3 }),
-        db().rpc("tier_examples", { p_prompt_id: row.promptId, p_per_tier: EXAMPLES_PER_TIER }),
+        db().rpc("top_answers", {
+          p_prompt_id: row.promptId,
+          p_date: date,
+          p_limit: 3,
+        }),
+        db().rpc("tier_examples", {
+          p_prompt_id: row.promptId,
+          p_per_tier: EXAMPLES_PER_TIER,
+        }),
       ]);
       if (top.error) fail(top.error);
       if (ex.error) fail(ex.error);
       return {
         ...row,
-        topAnswers: (top.data as { canonical_name: string; n: number }[]).map((t) => ({ name: t.canonical_name, n: t.n })),
-        examples: (ex.data as { tier: string; points: number; canonical_name: string }[]).map((e) => ({
+        topAnswers: (top.data as { canonical_name: string; n: number }[]).map(
+          (t) => ({ name: t.canonical_name, n: t.n }),
+        ),
+        examples: (
+          ex.data as { tier: string; points: number; canonical_name: string }[]
+        ).map((e) => ({
           tier: e.tier,
           points: e.points,
           name: e.canonical_name,
@@ -164,7 +198,12 @@ export async function withTopAnswers(rows: DayRow[], date: string): Promise<DayR
   );
 }
 
-export async function startPrompt(playerId: string, pack: PackSlug, date: string, promptId: number) {
+export async function startPrompt(
+  playerId: string,
+  pack: PackSlug,
+  date: string,
+  promptId: number,
+) {
   const { data, error } = await db().rpc("start_prompt", {
     p_player_id: playerId,
     p_pack_slug: pack,
@@ -172,14 +211,29 @@ export async function startPrompt(playerId: string, pack: PackSlug, date: string
     p_prompt_id: promptId,
   });
   if (error) fail(error);
-  const row = (data as { prompt_text: string; time_limit_s: number; remaining_ms: number }[])[0];
-  return { text: row.prompt_text, timeLimitS: row.time_limit_s, remainingMs: row.remaining_ms };
+  const row = (
+    data as {
+      prompt_text: string;
+      time_limit_s: number;
+      remaining_ms: number;
+    }[]
+  )[0];
+  return {
+    text: row.prompt_text,
+    timeLimitS: row.time_limit_s,
+    remainingMs: row.remaining_ms,
+  };
 }
 
 export type SubmitResult = AnswerResult & {
-  /** retry = wrong but the question is still open */
-  status: "answered" | "retry" | "late" | "duplicate";
+  /**
+   * retry = wrong but the question is still open.
+   * ambiguous = a bare surname several players share; not counted as a guess.
+   */
+  status: "answered" | "retry" | "ambiguous" | "late" | "duplicate";
   guessesLeft: number;
+  /** ambiguous only: how many players share the surname typed */
+  sameName: number | null;
 };
 
 /** final = the clock ran out, so this guess ends the question either way. */
@@ -208,6 +262,7 @@ export async function submitAnswer(
       n_answer: number | null;
       n_correct: number | null;
       guesses_left: number;
+      same_name: number | null;
     }[]
   )[0];
   return {
@@ -220,5 +275,6 @@ export async function submitAnswer(
     nAnswer: r.n_answer,
     nCorrect: r.n_correct,
     guessesLeft: r.guesses_left,
+    sameName: r.same_name,
   };
 }
