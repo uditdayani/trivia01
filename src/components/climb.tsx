@@ -169,7 +169,22 @@ export function ClimbScene({
   const zone = zoneAt(route, shown);
   const palette = GROUND[zone.kind];
 
-  const camY = Math.max(0, Math.min(WORLD_H - VIEW_H, here.y - VIEW_H * 0.58));
+  // The scene is a window onto the whole mountain. It follows the climber,
+  // until the player scrolls it themselves to look along the route.
+  const scrollRef = useRef<HTMLDivElement>(null);
+  const following = useRef(true);
+  useEffect(() => {
+    following.current = true; // a new answer: go back to the climber
+  }, [altitude]);
+  useEffect(() => {
+    const box = scrollRef.current;
+    if (!box || !following.current) return;
+    const y = (here.y / WORLD_H) * box.scrollHeight;
+    box.scrollTop = y - box.clientHeight * 0.58;
+  }, [here.y, width]);
+  const stopFollowing = () => {
+    following.current = false;
+  };
 
   const lo = route.start.alt;
   const hi = summitOf(route).alt;
@@ -206,137 +221,152 @@ export function ClimbScene({
   }
 
   return (
-    <svg
-      ref={svgRef}
-      viewBox={`0 0 ${W} ${VIEW_H}`}
-      className="block h-auto w-full"
-      role="img"
-      aria-label={label}
+    <div
+      ref={scrollRef}
+      className="route-scroll overflow-y-auto overscroll-contain"
+      style={{ aspectRatio: `${W} / ${VIEW_H}` }}
+      tabIndex={0}
+      role="region"
+      aria-label="Route map. Scroll to see the whole climb."
+      onWheel={stopFollowing}
+      onTouchStart={stopFollowing}
+      onPointerDown={stopFollowing}
+      onKeyDown={stopFollowing}
     >
-      <defs>
-        <clipPath id={`face-${route.id}`}>
-          <path d={g.face} />
-        </clipPath>
-      </defs>
-      <rect
-        width={W}
-        height={VIEW_H}
-        fill={palette.sky}
-        style={{ transition: "fill 1.2s ease-out" }}
-      />
-      {zone.kind === "deathzone" &&
-        [80, 160, 260, 610, 660, 540].map((x, i) => (
-          <circle
-            key={i}
-            cx={x}
-            cy={30 + ((i * 53) % 120)}
-            r={1.6}
-            fill="var(--color-ink)"
-            opacity="0.7"
-          />
-        ))}
-
-      {/* far range, moving at half speed for depth */}
-      <g transform={`translate(0 ${-camY * 0.5 + 160})`}>
-        <path
-          d="M-20 520 L60 380 L120 420 L190 330 L260 400 L330 350 L380 410 L700 420 L720 520 Z"
-          fill="var(--color-ridge-far)"
+      <svg
+        ref={svgRef}
+        viewBox={`0 0 ${W} ${WORLD_H}`}
+        className="block h-auto w-full"
+        role="img"
+        aria-label={label}
+      >
+        <defs>
+          <clipPath id={`face-${route.id}`}>
+            <path d={g.face} />
+          </clipPath>
+        </defs>
+        <rect
+          width={W}
+          height={WORLD_H}
+          fill={palette.sky}
+          style={{ transition: "fill 1.2s ease-out" }}
         />
-      </g>
-
-      <g transform={`translate(0 ${-camY})`}>
-        <g clipPath={`url(#face-${route.id})`}>
-          {/* highest zone first; each lower zone is laid over it with a
-              ragged upper edge, like a real treeline or snowline */}
-          {[...bands].reverse().map(({ z, y0 }, k) => (
-            <path
-              key={z.name}
-              d={raggedBand(route.id + k, y0)}
-              fill={GROUND[z.kind].fill}
+        {zone.kind === "deathzone" &&
+          [80, 160, 260, 610, 660, 540].map((x, i) => (
+            <circle
+              key={i}
+              cx={x}
+              cy={30 + ((i * 53) % 120)}
+              r={1.6}
+              fill="var(--color-ink)"
+              opacity="0.7"
             />
           ))}
-          {/* shadow side of the mountain */}
+
+        {/* a far range behind the foot of the mountain */}
+        <g transform={`translate(0 ${BASE_Y - 420})`}>
           <path
-            d={`M${SUMMIT_X} ${TOP_Y - 4} L${RIGHT_FOOT + 60} ${WORLD_H} L${SUMMIT_X + 60} ${WORLD_H} Z`}
-            fill="#000"
-            opacity="0.22"
+            d="M-20 520 L60 380 L120 420 L190 330 L260 400 L330 350 L380 410 L700 420 L720 520 Z"
+            fill="var(--color-ridge-far)"
           />
-          {marks.map((m, i) => (
-            <Mark key={i} {...m} color={GROUND[m.kind].mark} />
-          ))}
         </g>
 
-        {/* the trail: walked in sign yellow, still to climb as a faint dashed line */}
-        <polyline
-          points={ahead.join(" ")}
-          fill="none"
-          stroke="var(--color-ink)"
-          strokeOpacity="0.45"
-          strokeWidth="2.5"
-          strokeDasharray="2 7"
-          strokeLinecap="round"
-        />
-        <polyline
-          points={walked.join(" ")}
-          fill="none"
-          stroke="var(--color-sign)"
-          strokeWidth="3.5"
-          strokeLinejoin="round"
-          strokeLinecap="round"
-        />
+        <g>
+          <g clipPath={`url(#face-${route.id})`}>
+            {/* highest zone first; each lower zone is laid over it with a
+              ragged upper edge, like a real treeline or snowline */}
+            {[...bands].reverse().map(({ z, y0 }, k) => (
+              <path
+                key={z.name}
+                d={raggedBand(route.id + k, y0)}
+                fill={GROUND[z.kind].fill}
+              />
+            ))}
+            {/* shadow side of the mountain */}
+            <path
+              d={`M${SUMMIT_X} ${TOP_Y - 4} L${RIGHT_FOOT + 60} ${WORLD_H} L${SUMMIT_X + 60} ${WORLD_H} Z`}
+              fill="#000"
+              opacity="0.22"
+            />
+            {marks.map((m, i) => (
+              <Mark key={i} {...m} color={GROUND[m.kind].mark} />
+            ))}
+          </g>
 
-        {labelLayout(g, nameSize).map(({ p, tx, ty, anchor }) => {
-          const reached = p.alt <= shown + 0.5;
-          const isStart = p.i === 0;
-          return (
-            <g key={p.i}>
-              {isStart ? (
-                <rect
-                  x={p.x - 4}
-                  y={p.y - 12}
-                  width="8"
-                  height="12"
-                  fill={reached ? "var(--color-sign)" : "none"}
+          {/* the trail: walked in sign yellow, still to climb as a faint dashed line */}
+          <polyline
+            points={ahead.join(" ")}
+            fill="none"
+            stroke="var(--color-ink)"
+            strokeOpacity="0.45"
+            strokeWidth="2.5"
+            strokeDasharray="2 7"
+            strokeLinecap="round"
+          />
+          <polyline
+            points={walked.join(" ")}
+            fill="none"
+            stroke="var(--color-sign)"
+            strokeWidth="3.5"
+            strokeLinejoin="round"
+            strokeLinecap="round"
+          />
+
+          {labelLayout(g, nameSize).map(({ p, tx, ty, anchor }) => {
+            const reached = p.alt <= shown + 0.5;
+            const isStart = p.i === 0;
+            return (
+              <g key={p.i}>
+                {isStart ? (
+                  <rect
+                    x={p.x - 4}
+                    y={p.y - 12}
+                    width="8"
+                    height="12"
+                    fill={reached ? "var(--color-sign)" : "none"}
+                    stroke="var(--color-night)"
+                    strokeWidth="1.5"
+                  />
+                ) : (
+                  <path
+                    d={`M${p.x - 8} ${p.y + 1} L${p.x} ${p.y - 11} L${p.x + 8} ${p.y + 1} Z`}
+                    fill={reached ? "var(--color-sign)" : "var(--color-night)"}
+                    stroke={
+                      reached ? "var(--color-night)" : "var(--color-haze)"
+                    }
+                    strokeWidth="1.5"
+                  />
+                )}
+                <text
+                  x={tx}
+                  y={ty}
+                  textAnchor={anchor}
+                  className="font-sign"
+                  fontSize={nameSize}
+                  fontWeight="700"
+                  fill={reached ? "var(--color-ink)" : "var(--color-haze)"}
                   stroke="var(--color-night)"
-                  strokeWidth="1.5"
-                />
-              ) : (
-                <path
-                  d={`M${p.x - 8} ${p.y + 1} L${p.x} ${p.y - 11} L${p.x + 8} ${p.y + 1} Z`}
-                  fill={reached ? "var(--color-sign)" : "var(--color-night)"}
-                  stroke={reached ? "var(--color-night)" : "var(--color-haze)"}
-                  strokeWidth="1.5"
-                />
-              )}
-              <text
-                x={tx}
-                y={ty}
-                textAnchor={anchor}
-                className="font-sign"
-                fontSize={nameSize}
-                fontWeight="700"
-                fill={reached ? "var(--color-ink)" : "var(--color-haze)"}
-                stroke="var(--color-night)"
-                strokeWidth="5"
-                paintOrder="stroke"
-              >
-                {p.name}
-                <tspan
-                  fontSize={altSize}
-                  fontWeight="600"
-                  dx="6"
-                  fill="var(--color-haze)"
+                  strokeWidth="5"
+                  paintOrder="stroke"
                 >
-                  {p.alt.toLocaleString("en-GB")} m
-                </tspan>
-              </text>
-            </g>
-          );
-        })}
+                  {p.name}
+                  <tspan
+                    fontSize={altSize}
+                    fontWeight="600"
+                    dx="6"
+                    fill="var(--color-haze)"
+                  >
+                    {p.alt.toLocaleString("en-GB")} m
+                  </tspan>
+                </text>
+              </g>
+            );
+          })}
 
-        <Climber x={here.x} y={here.y} resting={resting} />
-      </g>
-    </svg>
+          <Climber x={here.x} y={here.y} resting={resting} />
+        </g>
+      </svg>
+    </div>
   );
 }
 

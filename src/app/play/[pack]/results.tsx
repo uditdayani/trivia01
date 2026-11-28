@@ -103,7 +103,15 @@ export function Results({
         ))}
       </ol>
 
-      <Link href="/" className="mt-8 inline-block underline">
+      <p className="mt-10 text-haze">
+        Know a question with lots of right answers?{" "}
+        <Link href="/suggest" className="text-ink underline">
+          Suggest one for a future climb
+        </Link>
+        .
+      </p>
+
+      <Link href="/" className="mt-6 inline-block underline">
         Back to the start
       </Link>
     </section>

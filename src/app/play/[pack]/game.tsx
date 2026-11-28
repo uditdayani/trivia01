@@ -312,7 +312,7 @@ export function Game({
         <p className="mt-6 max-w-prose text-lg text-haze">
           {resuming
             ? `${answeredCount} of ${rows.length} answered. A question you opened keeps its own clock, even if you left the page.`
-            : `${rows.length} questions, ${rows[0]?.timeLimitS ?? 30} seconds each. Every correct answer moves you up the trail, and the less expected it is, the further you climb. A perfect day reaches ${summitOf(route).name}.`}
+            : `${rows.length} questions, ${rows[0]?.timeLimitS ?? 30} seconds each. Every correct answer moves you up the trail, and the less expected it is, the further you climb. A perfect day reaches ${summitOf(route).name}. Scroll the route to see every camp on the way.`}
         </p>
         <button
           type="button"
@@ -394,7 +394,7 @@ export function Game({
           spellCheck={false}
           maxLength={80}
           placeholder={`Type a ${noun}`}
-          className="min-w-0 flex-1 border-0 border-b-2 border-haze/60 bg-transparent px-1 py-3 text-2xl outline-none placeholder:text-haze/60 focus:border-sign disabled:opacity-60"
+          className="min-w-0 flex-1 border-0 border-b-2 border-haze/60 bg-transparent px-1 py-3 text-2xl outline-none placeholder:text-haze/80 focus:border-sign disabled:opacity-60"
         />
         <button
           type="submit"

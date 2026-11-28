@@ -23,18 +23,25 @@ export default function Home() {
             Name what nobody else thinks of.
           </h1>
           <p className="mt-5 max-w-md text-lg text-haze">
-            Seven questions a day. Obvious answers stay at base camp; the unexpected ones reach the summit.
+            Seven questions a day. Obvious answers stay at base camp; the
+            unexpected ones reach the summit.
           </p>
         </div>
       </section>
 
       <div className="mx-auto max-w-2xl px-5">
         {/* trail signs on a post */}
-        <section aria-labelledby="packs" className="relative -mt-16 pl-7 sm:-mt-24">
+        <section
+          aria-labelledby="packs"
+          className="relative -mt-16 pl-7 sm:-mt-24"
+        >
           <h2 id="packs" className="sr-only">
             Choose today&apos;s climb
           </h2>
-          <span className="absolute bottom-[-2.5rem] left-2 top-0 w-2.5 rounded-sm bg-[#6f5b44]" aria-hidden="true" />
+          <span
+            className="absolute bottom-[-2.5rem] left-2 top-0 w-2.5 rounded-sm bg-[#6f5b44]"
+            aria-hidden="true"
+          />
           <ul className="space-y-3">
             {(Object.keys(PACKS) as (keyof typeof PACKS)[]).map((slug) => (
               <li key={slug}>
@@ -43,15 +50,21 @@ export default function Home() {
                   className="trail-sign group flex items-center justify-between gap-4 bg-sign py-3 pl-5 pr-12 text-sign-ink transition-transform hover:translate-x-1.5 focus-visible:translate-x-1.5"
                 >
                   <span>
-                    <span className="block font-sign text-3xl font-bold leading-tight">{PACKS[slug].name}</span>
-                    <span className="block text-sm font-medium opacity-75">{PACKS[slug].blurb}</span>
+                    <span className="block font-sign text-3xl font-bold leading-tight">
+                      {PACKS[slug].name}
+                    </span>
+                    <span className="block text-sm font-medium opacity-75">
+                      {PACKS[slug].blurb}
+                    </span>
                     <Suspense fallback={null}>
                       <TodaysRoute pack={slug} />
                     </Suspense>
                   </span>
                   <span className="shrink-0 text-right font-sign text-lg font-semibold leading-tight">
                     7 questions
-                    <span className="block text-sm font-medium opacity-75">about 4 min</span>
+                    <span className="block text-sm font-medium opacity-75">
+                      about 4 min
+                    </span>
                   </span>
                 </Link>
               </li>
@@ -66,12 +79,24 @@ export default function Home() {
           <ol className="relative mt-5 space-y-5 border-l-2 border-dashed border-rule pl-7">
             {ROUTE.map((step, i) => (
               <li key={i} className="relative">
-                <span className="waymark absolute -left-[2.3rem] top-1 h-5 w-3 rounded-[2px]" aria-hidden="true" />
-                <span className="font-sign text-lg font-semibold text-ink">Stage {i + 1}. </span>
+                <span
+                  className="waymark absolute -left-[2.3rem] top-1 h-5 w-3 rounded-[2px]"
+                  aria-hidden="true"
+                />
+                <span className="font-sign text-lg font-semibold text-ink">
+                  Stage {i + 1}.{" "}
+                </span>
                 <span className="text-haze">{step}</span>
               </li>
             ))}
           </ol>
+          <p className="mt-8 text-haze">
+            Got a question with lots of right answers?{" "}
+            <Link href="/suggest" className="text-ink underline">
+              Suggest one
+            </Link>{" "}
+            and it may turn up on a future climb.
+          </p>
         </section>
 
         <section aria-labelledby="summits" className="mt-20 pb-6">
@@ -79,8 +104,9 @@ export default function Home() {
             Six summits
           </h2>
           <p className="mt-2 max-w-prose text-haze">
-            Each answer&apos;s tier is set for that question before the day starts, so your points never change once
-            you&apos;ve answered. The peaks are drawn to their real heights.
+            Each answer&apos;s tier is set for that question before the day
+            starts, so your points never change once you&apos;ve answered. The
+            peaks are drawn to their real heights.
           </p>
           <div className="mt-6">
             <PeakLadder />
