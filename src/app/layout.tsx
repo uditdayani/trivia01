@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Analytics } from "@vercel/analytics/next";
 import { SummitMark } from "@/components/mountains";
 import "@fontsource/commissioner/400";
 import "@fontsource/commissioner/600";
@@ -40,6 +41,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           </a>
           .
         </footer>
+        <Analytics />
       </body>
     </html>
   );
