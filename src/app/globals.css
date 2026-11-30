@@ -139,3 +139,66 @@ h1, h2, h3 { text-wrap: balance; }
 .route-scroll::-webkit-scrollbar-track { background: var(--color-night); }
 .route-scroll::-webkit-scrollbar-thumb { background: var(--color-rule); border: 2px solid var(--color-night); }
 .route-scroll:hover::-webkit-scrollbar-thumb { background: var(--color-haze); }
+
+/* The route breaks out of the text column: full width on phones, wider than
+   the column on desktop, and its edges fade into the night instead of
+   stopping at a frame. */
+html { overflow-x: clip; }
+.route-bleed {
+  position: relative;
+  left: 50%;
+  width: min(100vw, 1120px);
+  margin-left: calc(min(100vw, 1120px) / -2);
+}
+.route-window {
+  -webkit-mask-image:
+    linear-gradient(to bottom, transparent 0, #000 9%, #000 91%, transparent 100%),
+    linear-gradient(to right, transparent 0, #000 7%, #000 93%, transparent 100%);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(to bottom, transparent 0, #000 9%, #000 91%, transparent 100%),
+    linear-gradient(to right, transparent 0, #000 7%, #000 93%, transparent 100%);
+  mask-composite: intersect;
+  cursor: grab;
+  touch-action: pan-y;
+}
+.route-window:active { cursor: grabbing; }
+.route-window:focus-visible { outline: none; }
+.route-window .camp { cursor: pointer; }
+.route-window .camp:focus { outline: none; }
+.route-window .camp:focus-visible path,
+.route-window .camp:focus-visible rect { stroke: var(--color-sign); stroke-width: 3; }
+
+.summit-flag { animation: flutter 2.4s ease-in-out infinite; }
+@keyframes flutter {
+  0%, 100% { transform: skewY(0deg) scaleX(1); }
+  50% { transform: skewY(-7deg) scaleX(0.92); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .summit-flag { animation: none; }
+}
+
+/* While climbing, the mountain is the whole screen: the page doesn't scroll
+   and the site header and footer step aside. */
+html.climbing { overflow: hidden; }
+html.climbing body > header,
+html.climbing body > footer { visibility: hidden; }
+.route-fill {
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+}
+.route-fill:active { cursor: grabbing; }
+.route-fill:focus-visible { outline: none; }
+.route-fill .camp { cursor: pointer; }
+.route-fill .camp:focus { outline: none; }
+.route-fill .camp:focus-visible path,
+.route-fill .camp:focus-visible rect { stroke: var(--color-sign); stroke-width: 3; }
+
+/* Panels that sit over the mountain: night-coloured, nearly opaque, square. */
+.hud-panel {
+  background: color-mix(in srgb, var(--color-night) 90%, transparent);
+  border: 1px solid var(--color-rule);
+  border-radius: 3px;
+  backdrop-filter: blur(6px);
+}

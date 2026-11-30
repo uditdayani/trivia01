@@ -72,7 +72,7 @@ export function Results({
       </p>
 
       <figure className="mt-6">
-        <div className="border-y border-rule">
+        <div className="route-bleed">
           <ClimbScene
             route={route}
             altitude={altitude}

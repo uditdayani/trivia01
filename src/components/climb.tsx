@@ -17,18 +17,18 @@ const W = 700;
 const WORLD_H = 860;
 const VIEW_H = 440;
 const BASE_Y = WORLD_H - 60;
-const TOP_Y = 64;
+const TOP_Y = 120;
 const SUMMIT_X = 430;
 const LEFT_FOOT = 20;
 const RIGHT_FOOT = 760;
 
-/** Ground and sky for each zone kind, all drawn from the dusk palette. */
-const GROUND: Record<ZoneKind, { fill: string; mark: string; sky: string }> = {
-  forest: { fill: "#1d3530", mark: "#2f5a4b", sky: "#1c2843" },
-  meadow: { fill: "#33402f", mark: "#56684a", sky: "#19243d" },
-  desert: { fill: "#40384a", mark: "#5e5368", sky: "#162038" },
-  glacier: { fill: "#a9bbd0", mark: "#7f95b0", sky: "#121b31" },
-  deathzone: { fill: "#c9d3e0", mark: "#2a3042", sky: "#0b1122" },
+/** Ground colours for each zone kind, drawn from the dusk palette. */
+const GROUND: Record<ZoneKind, { fill: string; mark: string }> = {
+  forest: { fill: "#1d3530", mark: "#2f5a4b" },
+  meadow: { fill: "#33402f", mark: "#56684a" },
+  desert: { fill: "#40384a", mark: "#5e5368" },
+  glacier: { fill: "#a9bbd0", mark: "#7f95b0" },
+  deathzone: { fill: "#c9d3e0", mark: "#2a3042" },
 };
 
 function seeded(seed: string) {
@@ -63,7 +63,7 @@ function geometry(route: Route): Geometry {
 
   // a ragged outline, the same every time this route is drawn
   const rand = seeded(route.id);
-  const pts: [number, number][] = [[LEFT_FOOT - 40, WORLD_H]];
+  const pts: [number, number][] = [[LEFT_FOOT - 40, WORLD_H + 900]];
   const steps = 26;
   for (let k = 0; k <= steps; k++) {
     const y = BASE_Y + 40 - (k / steps) * (BASE_Y + 40 - TOP_Y);
@@ -76,7 +76,7 @@ function geometry(route: Route): Geometry {
     const jag = k === steps ? 0 : (rand() - 0.5) * 30;
     pts.push([rightX(y) + 14 + jag, y]);
   }
-  pts.push([RIGHT_FOOT + 60, WORLD_H]);
+  pts.push([RIGHT_FOOT + 60, WORLD_H + 900]);
   const face = `M${pts.map(([x, y]) => `${x.toFixed(1)} ${y.toFixed(1)}`).join(" L")} Z`;
 
   // switchbacks: each stop alternates between the left and right of the face
@@ -147,6 +147,7 @@ export function ClimbScene({
   from,
   resting = false,
   label,
+  fill = false,
 }: {
   route: Route;
   /** metres reached so far */
@@ -157,22 +158,37 @@ export function ClimbScene({
   resting?: boolean;
   /** accessible description of where the climber is */
   label: string;
+  /**
+   * Fill the whole screen behind the game, with its own camera (wheel, drag
+   * or swipe to look around) and an altimeter rail on the right edge.
+   * Otherwise the scene is a scrollable strip inside the page.
+   */
+  fill?: boolean;
 }) {
   const g = geometry(route);
-  const svgRef = useRef<SVGSVGElement>(null);
-  const width = useRenderedWidth(svgRef);
-  // keep labels at least 14px (names) and 12px (heights) on screen
-  const nameSize = Math.max(21, (14 * W) / width);
-  const altSize = Math.max(16, (12 * W) / width);
+  const scrollRef = useRef<HTMLDivElement>(null);
+  const { width, height } = useRenderedSize(scrollRef);
+  // Drawing scale. In the page strip, 700 world units fill a phone's width and
+  // wider screens show more landscape instead of zooming. Full screen, the
+  // mountain is sized to the screen's height, or its width on a phone.
+  const scale = fill
+    ? Math.min(width / (W * 0.85), height / (WORLD_H * 0.95))
+    : Math.min(width / W, 0.9);
+  const viewW = width / scale;
+  const viewX = -(viewW - W) / 2;
+  const viewH = fill ? height / scale : VIEW_H;
+  // labels around 16px (names) and 12.5px (heights) on screen at any scale
+  const nameSize = 16 / scale;
+  const altSize = 12.5 / scale;
   const shown = useTween(altitude, from !== undefined ? 2600 : 1300, from);
   const here = pointAt(g, shown);
   const zone = zoneAt(route, shown);
-  const palette = GROUND[zone.kind];
 
   // The scene is a window onto the whole mountain. It follows the climber,
-  // until the player scrolls it themselves to look along the route.
-  const scrollRef = useRef<HTMLDivElement>(null);
+  // until the player scrolls or drags it themselves to look along the route.
   const following = useRef(true);
+  const [scrollY, setScrollY] = useState(0);
+  const [selected, setSelected] = useState<number | null>(null);
   useEffect(() => {
     following.current = true; // a new answer: go back to the climber
   }, [altitude]);
@@ -185,6 +201,57 @@ export function ClimbScene({
   const stopFollowing = () => {
     following.current = false;
   };
+
+  // Full-screen camera: follows the climber (a little below the middle, clear
+  // of the question at the top) until the player looks around; their view is
+  // kept until the next answer moves the climber.
+  const [pan, setPan] = useState<{ y: number; at: number } | null>(null);
+  const camMin = TOP_Y - 70 - viewH * 0.4;
+  const camMax = BASE_Y + 90 - viewH * 0.78;
+  const clampCam = (y: number) =>
+    camMin > camMax
+      ? (camMin + camMax) / 2
+      : Math.max(camMin, Math.min(camMax, y));
+  const camY = clampCam(
+    pan && pan.at === altitude ? pan.y : here.y - viewH * 0.62,
+  );
+  const lookAt = (alt: number) =>
+    setPan({ y: clampCam(g.yOf(alt) - viewH * 0.55), at: altitude });
+
+  // mouse drag to look up and down; a press that barely moves still clicks
+  const drag = useRef<{ y: number; top: number; moved: boolean } | null>(null);
+  const onPointerDown = (e: React.PointerEvent<HTMLDivElement>) => {
+    stopFollowing();
+    if (fill) {
+      drag.current = { y: e.clientY, top: camY, moved: false };
+      return;
+    }
+    if (e.pointerType !== "mouse" || !scrollRef.current) return;
+    drag.current = {
+      y: e.clientY,
+      top: scrollRef.current.scrollTop,
+      moved: false,
+    };
+  };
+  const onPointerMove = (e: React.PointerEvent<HTMLDivElement>) => {
+    const d = drag.current;
+    if (!d || !scrollRef.current) return;
+    if (Math.abs(e.clientY - d.y) > 4) d.moved = true;
+    if (!d.moved) return;
+    if (fill)
+      setPan({ y: clampCam(d.top - (e.clientY - d.y) / scale), at: altitude });
+    else scrollRef.current.scrollTop = d.top - (e.clientY - d.y);
+  };
+  const onPointerUp = () => {
+    setTimeout(() => (drag.current = null), 0);
+  };
+  const wasDrag = () => drag.current?.moved === true;
+
+  // distant ranges move at a fraction of the scroll, for depth
+  const depth = fill ? camY - camMax : scrollY / scale - (WORLD_H - VIEW_H);
+  const far = depth * 0.55;
+  const mid = depth * 0.3;
+  const near = depth * 0.12;
 
   const lo = route.start.alt;
   const hi = summitOf(route).alt;
@@ -220,39 +287,81 @@ export function ClimbScene({
     }
   }
 
+  const summit = g.trail[g.trail.length - 1];
+  const pick = selected === null ? null : g.trail[selected];
+
   return (
     <div
       ref={scrollRef}
-      className="route-scroll overflow-y-auto overscroll-contain"
-      style={{ aspectRatio: `${W} / ${VIEW_H}` }}
+      className={
+        fill
+          ? "route-fill fixed inset-0 z-0"
+          : "route-window route-scroll overflow-y-auto overscroll-contain"
+      }
+      style={fill ? undefined : { height: `${Math.round(VIEW_H * scale)}px` }}
       tabIndex={0}
       role="region"
-      aria-label="Route map. Scroll to see the whole climb."
-      onWheel={stopFollowing}
+      aria-label="Route map. Scroll or drag to see the whole climb; select a camp for its details."
+      onWheel={(e) => {
+        stopFollowing();
+        if (fill)
+          setPan({ y: clampCam(camY + e.deltaY / scale), at: altitude });
+      }}
       onTouchStart={stopFollowing}
-      onPointerDown={stopFollowing}
-      onKeyDown={stopFollowing}
+      onPointerDown={onPointerDown}
+      onPointerMove={onPointerMove}
+      onPointerUp={onPointerUp}
+      onPointerLeave={onPointerUp}
+      onScroll={(e) => setScrollY(e.currentTarget.scrollTop)}
+      onKeyDown={(e) => {
+        stopFollowing();
+        if (e.key === "Escape") setSelected(null);
+      }}
     >
       <svg
-        ref={svgRef}
-        viewBox={`0 0 ${W} ${WORLD_H}`}
-        className="block h-auto w-full"
+        viewBox={`${viewX} ${fill ? camY : 0} ${viewW} ${fill ? viewH : WORLD_H}`}
+        className={fill ? "block h-full w-full" : "block h-auto w-full"}
         role="img"
         aria-label={label}
+        onClick={() => !wasDrag() && setSelected(null)}
       >
         <defs>
           <clipPath id={`face-${route.id}`}>
             <path d={g.face} />
           </clipPath>
+          {/* each distant range dissolves into the night below its ridgeline */}
+          {[
+            [
+              "far",
+              BASE_Y - 330 - 210,
+              BASE_Y - 330 + 300,
+              "var(--color-ridge-mid)",
+            ],
+            [
+              "mid",
+              BASE_Y - 170 - 150,
+              BASE_Y - 170 + 260,
+              "var(--color-ridge-far)",
+            ],
+            ["near", BASE_Y - 30 - 80, BASE_Y - 30 + 200, "#18213a"],
+          ].map(([id, y1, y2, c]) => (
+            <linearGradient
+              key={id}
+              id={`haze-${id}-${route.id}`}
+              gradientUnits="userSpaceOnUse"
+              x1="0"
+              x2="0"
+              y1={y1}
+              y2={y2}
+            >
+              <stop offset="0" stopColor={c as string} />
+              <stop offset="1" stopColor="var(--color-night)" />
+            </linearGradient>
+          ))}
         </defs>
-        <rect
-          width={W}
-          height={WORLD_H}
-          fill={palette.sky}
-          style={{ transition: "fill 1.2s ease-out" }}
-        />
+        {/* no sky box: the mountain stands on the page's own night sky */}
         {zone.kind === "deathzone" &&
-          [80, 160, 260, 610, 660, 540].map((x, i) => (
+          [-260, -120, 80, 160, 260, 610, 660, 540, 820, 960].map((x, i) => (
             <circle
               key={i}
               cx={x}
@@ -263,13 +372,24 @@ export function ClimbScene({
             />
           ))}
 
-        {/* a far range behind the foot of the mountain */}
-        <g transform={`translate(0 ${BASE_Y - 420})`}>
-          <path
-            d="M-20 520 L60 380 L120 420 L190 330 L260 400 L330 350 L380 410 L700 420 L720 520 Z"
-            fill="var(--color-ridge-far)"
-          />
-        </g>
+        {/* the range around the mountain, paler with distance as at dusk:
+            far peaks and foothills drift slower than the mountain as you
+            scroll, for depth */}
+        <path
+          d={range(route.id + "far", BASE_Y - 330, 210)}
+          fill={`url(#haze-far-${route.id})`}
+          transform={`translate(0 ${far})`}
+        />
+        <path
+          d={range(route.id + "mid", BASE_Y - 170, 150)}
+          fill={`url(#haze-mid-${route.id})`}
+          transform={`translate(0 ${mid})`}
+        />
+        <path
+          d={range(route.id + "near", BASE_Y - 30, 80)}
+          fill={`url(#haze-near-${route.id})`}
+          transform={`translate(0 ${near})`}
+        />
 
         <g>
           <g clipPath={`url(#face-${route.id})`}>
@@ -284,7 +404,7 @@ export function ClimbScene({
             ))}
             {/* shadow side of the mountain */}
             <path
-              d={`M${SUMMIT_X} ${TOP_Y - 4} L${RIGHT_FOOT + 60} ${WORLD_H} L${SUMMIT_X + 60} ${WORLD_H} Z`}
+              d={`M${SUMMIT_X} ${TOP_Y - 4} L${RIGHT_FOOT + 60} ${WORLD_H + 900} L${SUMMIT_X + 60} ${WORLD_H + 900} Z`}
               fill="#000"
               opacity="0.22"
             />
@@ -312,11 +432,39 @@ export function ClimbScene({
             strokeLinecap="round"
           />
 
+          <SummitFlag x={summit.x} y={summit.y} />
+
           {labelLayout(g, nameSize).map(({ p, tx, ty, anchor }) => {
             const reached = p.alt <= shown + 0.5;
             const isStart = p.i === 0;
+            const open = selected === p.i;
+            const toggle = () => setSelected(open ? null : p.i);
             return (
-              <g key={p.i}>
+              <g
+                key={p.i}
+                role="button"
+                tabIndex={0}
+                aria-pressed={open}
+                aria-label={`${p.name}, ${p.alt.toLocaleString("en-GB")} metres`}
+                className="camp"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  if (!wasDrag()) toggle();
+                }}
+                onKeyDown={(e) => {
+                  if (e.key === "Enter" || e.key === " ") {
+                    e.preventDefault();
+                    toggle();
+                  }
+                }}
+              >
+                {/* a generous invisible target for fingers */}
+                <circle
+                  cx={p.x}
+                  cy={p.y - 4}
+                  r={26 / Math.max(scale, 0.6)}
+                  fill="transparent"
+                />
                 {isStart ? (
                   <rect
                     x={p.x - 4}
@@ -332,9 +480,13 @@ export function ClimbScene({
                     d={`M${p.x - 8} ${p.y + 1} L${p.x} ${p.y - 11} L${p.x + 8} ${p.y + 1} Z`}
                     fill={reached ? "var(--color-sign)" : "var(--color-night)"}
                     stroke={
-                      reached ? "var(--color-night)" : "var(--color-haze)"
+                      open
+                        ? "var(--color-sign)"
+                        : reached
+                          ? "var(--color-night)"
+                          : "var(--color-haze)"
                     }
-                    strokeWidth="1.5"
+                    strokeWidth={open ? 2.5 : 1.5}
                   />
                 )}
                 <text
@@ -344,7 +496,13 @@ export function ClimbScene({
                   className="font-sign"
                   fontSize={nameSize}
                   fontWeight="700"
-                  fill={reached ? "var(--color-ink)" : "var(--color-haze)"}
+                  fill={
+                    open
+                      ? "var(--color-sign)"
+                      : reached
+                        ? "var(--color-ink)"
+                        : "var(--color-haze)"
+                  }
                   stroke="var(--color-night)"
                   strokeWidth="5"
                   paintOrder="stroke"
@@ -364,9 +522,207 @@ export function ClimbScene({
           })}
 
           <Climber x={here.x} y={here.y} resting={resting} />
+
+          {pick && (
+            <CampSign
+              route={route}
+              camp={pick}
+              climber={shown}
+              size={nameSize}
+              left={viewX + 8}
+              right={viewX + viewW - 8}
+            />
+          )}
         </g>
       </svg>
+      {fill && (
+        <AltitudeRail
+          route={route}
+          climber={shown}
+          onPick={(alt) => {
+            stopFollowing();
+            lookAt(alt);
+          }}
+        />
+      )}
     </div>
+  );
+}
+
+/**
+ * The route as an altimeter down the right edge: every camp as a tick at its
+ * height, the climber's height marked. Picking a camp pans the mountain to it.
+ */
+function AltitudeRail({
+  route,
+  climber,
+  onPick,
+}: {
+  route: Route;
+  climber: number;
+  onPick: (alt: number) => void;
+}) {
+  const lo = route.start.alt;
+  const hi = summitOf(route).alt;
+  const at = (alt: number) => `${(1 - (alt - lo) / (hi - lo)) * 100}%`;
+  const stops = [route.start, ...route.stops];
+  return (
+    <nav
+      aria-label="Camps on today's route"
+      className="absolute right-3 top-[22%] bottom-[24%] z-20 w-8 sm:right-5"
+      onPointerDown={(e) => e.stopPropagation()}
+    >
+      <span
+        className="absolute left-1/2 top-0 bottom-0 w-px -translate-x-1/2 bg-haze/50"
+        aria-hidden="true"
+      />
+      <span
+        className="absolute left-1/2 bottom-0 w-[3px] -translate-x-1/2 bg-sign"
+        style={{ top: at(climber) }}
+        aria-hidden="true"
+      />
+      {stops.map((s) => {
+        const reached = s.alt <= climber + 0.5;
+        return (
+          <button
+            key={s.name}
+            type="button"
+            onClick={() => onPick(s.alt)}
+            title={`${s.name}, ${s.alt.toLocaleString("en-GB")} m`}
+            aria-label={`Look at ${s.name}, ${s.alt.toLocaleString("en-GB")} metres`}
+            className="group absolute left-1/2 flex h-6 w-6 -translate-x-1/2 -translate-y-1/2 items-center justify-center"
+            style={{ top: at(s.alt) }}
+          >
+            <span
+              className={`block h-3 w-3 rotate-45 border-2 ${
+                reached ? "border-night bg-sign" : "border-haze bg-night"
+              } group-hover:border-sign group-focus-visible:border-sign`}
+            />
+          </button>
+        );
+      })}
+      <span
+        className="pointer-events-none absolute right-full mr-2 -translate-y-1/2 whitespace-nowrap bg-sign px-1.5 py-0.5 font-sign text-sm font-bold text-sign-ink"
+        style={{ top: at(climber) }}
+      >
+        You
+      </span>
+    </nav>
+  );
+}
+
+/** A distant ridgeline spanning far beyond any screen, filled to the ground. */
+function range(seed: string, base: number, amp: number) {
+  const rand = seeded(seed);
+  const pts: string[] = [];
+  let y = base;
+  for (let x = -1400; x <= 2100; x += 40) {
+    y = Math.max(
+      base - amp,
+      Math.min(base + amp * 0.3, y + (rand() - 0.5) * amp * 0.55),
+    );
+    pts.push(`${x} ${y.toFixed(1)}`);
+  }
+  return `M${pts.join(" L")} L2100 ${WORLD_H + 1400} L-1400 ${WORLD_H + 1400} Z`;
+}
+
+/** A small red flag on the top, moving in the wind. */
+function SummitFlag({ x, y }: { x: number; y: number }) {
+  return (
+    <g aria-hidden="true">
+      <path
+        d={`M${x} ${y - 4} L${x} ${y - 40}`}
+        stroke="var(--color-ink)"
+        strokeWidth="2"
+      />
+      <path
+        className="summit-flag"
+        style={{ transformOrigin: `${x}px ${y - 33}px` }}
+        d={`M${x} ${y - 40} L${x + 22} ${y - 34} L${x} ${y - 27} Z`}
+        fill="var(--color-flag)"
+      />
+    </g>
+  );
+}
+
+/**
+ * The sign that opens on a camp: painted like a trail sign, with the camp's
+ * height, the terrain there and how it stands against the climber.
+ */
+function CampSign({
+  route,
+  camp,
+  climber,
+  size,
+  left,
+  right,
+}: {
+  route: Route;
+  camp: { x: number; y: number; alt: number; name: string; i: number };
+  climber: number;
+  size: number;
+  left: number;
+  right: number;
+}) {
+  const diff = Math.round(camp.alt - climber);
+  const relation =
+    camp.i === 0 && climber <= camp.alt + 0.5
+      ? "The trailhead. You start here."
+      : Math.abs(diff) < 1
+        ? "You're here."
+        : diff > 0
+          ? `${diff.toLocaleString("en-GB")} m above you.`
+          : `Passed, ${(-diff).toLocaleString("en-GB")} m below you.`;
+  const lines = [
+    `${camp.alt.toLocaleString("en-GB")} m, ${zoneAt(route, camp.alt).name.toLowerCase()}`,
+    relation,
+  ];
+  const small = size * 0.78;
+  const w =
+    Math.max(
+      camp.name.length * size * 0.52,
+      ...lines.map((l) => l.length * small * 0.5),
+    ) +
+    size * 1.2;
+  const h = size * 1.25 + small * 2.6 + size * 0.5;
+  const x = Math.max(left, Math.min(right - w, camp.x - w / 2));
+  const above = camp.y - h - 22 > TOP_Y - 60;
+  const y = above ? camp.y - h - 22 : camp.y + 18;
+  return (
+    <g role="status" aria-live="polite" onClick={(e) => e.stopPropagation()}>
+      <rect
+        x={x}
+        y={y}
+        width={w}
+        height={h}
+        rx="3"
+        fill="var(--color-sign)"
+        stroke="var(--color-night)"
+        strokeWidth="2"
+      />
+      <text
+        x={x + size * 0.6}
+        y={y + size * 1.15}
+        className="font-sign"
+        fontSize={size}
+        fontWeight="800"
+        fill="var(--color-sign-ink)"
+      >
+        {camp.name}
+      </text>
+      {lines.map((l, i) => (
+        <text
+          key={i}
+          x={x + size * 0.6}
+          y={y + size * 1.15 + small * 1.3 * (i + 1)}
+          fontSize={small}
+          fontWeight={i === 1 ? 700 : 400}
+          fill="var(--color-sign-ink)"
+        >
+          {l}
+        </text>
+      ))}
+    </g>
   );
 }
 
@@ -377,7 +733,7 @@ function raggedBand(seed: string, y0: number) {
   for (let x = -100; x <= W + 100; x += 30) {
     pts.push(`${x} ${(y0 + (rand() - 0.5) * 22).toFixed(1)}`);
   }
-  return `M${pts.join(" L")} L${W + 100} ${WORLD_H + 10} L-100 ${WORLD_H + 10} Z`;
+  return `M${pts.join(" L")} L${W + 100} ${WORLD_H + 900} L-100 ${WORLD_H + 900} Z`;
 }
 
 /**
@@ -395,7 +751,7 @@ function labelLayout(g: Geometry, size: number) {
     if (onLeft && p.x - 16 - w < 6) onLeft = false;
     if (!onLeft && p.x + 16 + w > W - 6) onLeft = true;
     const side = isTop ? "top" : onLeft ? "left" : "right";
-    let ty = isTop ? p.y - 22 : p.y + 6;
+    let ty = isTop ? p.y - 50 : p.y + 6;
     const prev = lastY[side];
     if (prev !== undefined && prev - ty < size + 4) ty = prev - size - 4;
     lastY[side] = ty;
@@ -516,16 +872,17 @@ export function describeClimb(route: Route, altitude: number) {
 }
 
 /** The SVG's width on screen in CSS pixels, kept current as the layout changes. */
-function useRenderedWidth(ref: React.RefObject<SVGSVGElement | null>) {
-  const [width, setWidth] = useState(W);
+function useRenderedSize(ref: React.RefObject<HTMLElement | null>) {
+  const [size, setSize] = useState({ width: W, height: VIEW_H });
   useEffect(() => {
     const el = ref.current;
     if (!el) return;
     const ro = new ResizeObserver(([entry]) => {
-      if (entry.contentRect.width > 0) setWidth(entry.contentRect.width);
+      const { width, height } = entry.contentRect;
+      if (width > 0) setSize({ width, height: height || VIEW_H });
     });
     ro.observe(el);
     return () => ro.disconnect();
   }, [ref]);
-  return width;
+  return size;
 }

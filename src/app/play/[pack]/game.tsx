@@ -1,11 +1,13 @@
 "use client";
 
+import Link from "next/link";
+
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { AnswerResult, DayRow, RowStatus } from "@/lib/game";
 import { Results } from "./results";
 import { PeakStrip } from "@/components/mountains";
 import { ClimbScene } from "@/components/climb";
-import { Clouds, CompassTimer, cloudDensity } from "@/components/compass";
+import { Clouds, CompassTimer } from "@/components/compass";
 import {
   type Route as ClimbRoute,
   altitudeOn,
@@ -29,7 +31,8 @@ type Phase =
   | "done"
   | "error";
 
-const FEEDBACK_MS = 1800;
+// long enough to watch the climber move; "Next question" skips it
+const FEEDBACK_MS = 3200;
 const DONE: RowStatus[] = ["expired", "answered", "late"];
 
 export function Game({
@@ -284,6 +287,12 @@ export function Game({
     return () => window.clearTimeout(id);
   }, [phase, next]);
 
+  const climbing = !["done", "finishing", "error"].includes(phase);
+  useEffect(() => {
+    document.documentElement.classList.toggle("climbing", climbing);
+    return () => document.documentElement.classList.remove("climbing");
+  }, [climbing]);
+
   if (phase === "done")
     return <Results pack={pack} packName={packName} date={date} rows={rows} />;
 
@@ -308,49 +317,65 @@ export function Game({
     );
   }
 
+  const zone = zoneAt(route, altitude);
+  const camp = campAt(route, altitude);
+  const sceneLabel = `${route.title}. You are ${
+    altitude === camp.alt ? "at" : "above"
+  } ${camp.name}, ${formatMetres(altitude)}, in ${zone.name.toLowerCase()}.`;
+
   if (phase === "ready") {
     const resuming =
       answeredCount > 0 || rows.some((r) => r.status === "in_progress");
     return (
       <section aria-labelledby="ready-title">
-        <p className="text-haze">
-          {packName}, {formatDate(date)}
-        </p>
-        <h1
-          id="ready-title"
-          className="mt-1 font-sign text-5xl font-bold leading-[0.95] sm:text-6xl"
-        >
-          {route.title}
-        </h1>
-        <p className="mt-3 text-lg text-haze">
-          {route.region}. From {route.start.name} at{" "}
-          {formatMetres(route.start.alt)} to {summitOf(route).name} at{" "}
-          {formatMetres(summitOf(route).alt)}.
-        </p>
-        <div className="mt-6">
-          <ClimbReadout route={route} altitude={altitude} resting={false} />
+        <ClimbScene route={route} altitude={altitude} label={sceneLabel} fill />
+        <ClimbHud route={route} altitude={altitude} rows={rows} index={-1} />
+        <div className="pointer-events-none fixed inset-x-0 top-[7.25rem] z-20 px-4 sm:top-28">
+          <div className="hud-panel pointer-events-auto mx-auto max-w-xl px-5 py-5">
+            <p className="text-haze">
+              {packName}, {formatDate(date)}
+            </p>
+            <h1
+              id="ready-title"
+              className="mt-1 font-sign text-4xl font-bold leading-[0.95] sm:text-5xl"
+            >
+              {route.title}
+            </h1>
+            <p className="mt-2 text-haze">
+              {route.region}. From {route.start.name} at{" "}
+              {formatMetres(route.start.alt)} to {summitOf(route).name} at{" "}
+              {formatMetres(summitOf(route).alt)}.
+            </p>
+            <p className="mt-3">
+              {resuming
+                ? `${answeredCount} of ${rows.length} answered. A question you opened keeps its own clock, even if you left the page.`
+                : `${rows.length} questions, ${rows[0]?.timeLimitS ?? 30} seconds each. Every correct answer moves you up the trail, and the less expected it is, the further you climb.`}
+            </p>
+            <p className="mt-2 text-sm text-haze">
+              Drag the mountain to look around, or pick a camp on the right.
+            </p>
+          </div>
         </div>
-        <p className="mt-6 max-w-prose text-lg text-haze">
-          {resuming
-            ? `${answeredCount} of ${rows.length} answered. A question you opened keeps its own clock, even if you left the page.`
-            : `${rows.length} questions, ${rows[0]?.timeLimitS ?? 30} seconds each. Every correct answer moves you up the trail, and the less expected it is, the further you climb. A perfect day reaches ${summitOf(route).name}. Scroll the route to see every camp on the way.`}
-        </p>
-        <button
-          type="button"
-          onClick={() => {
-            if (!resuming) track("game_start", pack, date);
-            void openQuestion(index);
-          }}
-          className="btn btn-sign mt-8 text-lg"
-        >
-          {resuming ? "Continue the climb" : "Start the climb"}
-        </button>
+        <div className="pointer-events-none fixed inset-x-0 bottom-0 z-20 px-4 pb-4">
+          <div className="pointer-events-auto mx-auto max-w-xl">
+            <button
+              type="button"
+              onClick={() => {
+                if (!resuming) track("game_start", pack, date);
+                void openQuestion(index);
+              }}
+              className="btn btn-sign w-full py-4 text-xl"
+            >
+              {resuming ? "Continue the climb" : "Start the climb"}
+            </button>
+          </div>
+        </div>
       </section>
     );
   }
 
   const limitMs = (row?.timeLimitS ?? 30) * 1000;
-  // after answering, the bar holds the time that was left
+  // after answering, the clock holds the time that was left
   const fraction = phase === "opening" ? 1 : remainingMs / limitMs;
   const seconds =
     phase === "opening"
@@ -359,158 +384,226 @@ export function Game({
 
   const clockRunning = phase === "question" || phase === "checking";
   const resting = phase === "feedback" && !row?.result?.correct;
+  const more = rows.some((r, j) => j > index && !DONE.includes(r.status));
 
   return (
-    <section
-      aria-labelledby="prompt-text"
-      style={
-        {
-          "--cloud": cloudDensity(fraction, clockRunning),
-        } as React.CSSProperties
-      }
-    >
+    <section aria-labelledby="prompt-text">
+      <ClimbScene
+        route={route}
+        altitude={altitude}
+        resting={resting}
+        label={sceneLabel}
+        fill
+      />
       <Clouds fraction={fraction} active={clockRunning} />
-      <p className="over-cloud relative z-20 font-sign text-2xl font-bold leading-tight">
-        {route.title}
-      </p>
-      <div className="mt-3">
-        <ClimbReadout route={route} altitude={altitude} resting={resting} />
-      </div>
+      <ClimbHud route={route} altitude={altitude} rows={rows} index={index} />
 
-      <div className="over-cloud relative z-20 mt-6 flex items-center justify-between gap-4">
-        <span className="text-haze">
-          Question {index + 1} of {rows.length}
-        </span>
-        <Route rows={rows} index={index} />
-      </div>
-      <h1
-        id="prompt-text"
-        className="over-cloud relative z-20 mt-3 min-h-[2.5em] text-3xl font-bold leading-snug sm:text-4xl"
-      >
-        {phase === "opening" ? <span className="text-haze">…</span> : row?.text}
-      </h1>
-
-      <p className="sr-only" aria-live="polite">
-        {phase === "question" && seconds <= 5 ? `${seconds} seconds left` : ""}
-      </p>
-
-      <form
-        className="over-cloud relative z-20 mt-5 flex items-center gap-2"
-        onSubmit={(e) => {
-          e.preventDefault();
-          if (phase === "question") void submit(input);
-        }}
-      >
-        <label htmlFor="answer" className="sr-only">
-          Your answer
-        </label>
-        <input
-          id="answer"
-          ref={inputRef}
-          value={input}
-          onChange={(e) => setInput(e.target.value)}
-          disabled={phase !== "question"}
-          autoComplete="off"
-          autoCapitalize="words"
-          spellCheck={false}
-          maxLength={80}
-          placeholder={`Type a ${noun}`}
-          className="min-w-0 flex-1 border-0 border-b-2 border-haze/60 bg-transparent px-1 py-3 text-2xl outline-none placeholder:text-haze/80 focus:border-sign disabled:opacity-60"
-        />
-        <button
-          type="submit"
-          disabled={phase !== "question"}
-          className="btn btn-snow"
-        >
-          Answer
-        </button>
-        <CompassTimer
-          seconds={seconds}
-          total={row?.timeLimitS ?? 30}
-          fraction={fraction}
-          active={clockRunning}
-        />
-      </form>
-
-      <div
-        className="over-cloud relative z-20 mt-5 min-h-28"
-        aria-live="assertive"
-      >
-        {(phase === "question" || phase === "checking") && (
-          <div>
-            {retry?.sameName && (
-              <p className="text-lg">
-                Which <strong className="text-sign">{retry.input}</strong>?{" "}
-                {retry.sameName} IPL {noun}s share that name. Add a first name
-                or an initial.
-              </p>
+      <div className="pointer-events-none fixed inset-x-0 top-[7.25rem] z-20 px-4 sm:top-28">
+        <div className="hud-panel pointer-events-auto mx-auto max-w-2xl px-5 py-4">
+          <h1
+            id="prompt-text"
+            className="text-2xl font-bold leading-snug sm:text-3xl"
+          >
+            {phase === "opening" ? (
+              <span className="text-haze">…</span>
+            ) : (
+              row?.text
             )}
-            {retry && !retry.sameName && (
-              <p className="text-lg">
-                {retry.name ? (
-                  <>
-                    <strong className="text-flag">{retry.name}</strong>{" "}
-                    isn&apos;t a correct answer.
-                  </>
-                ) : (
-                  <>
-                    <strong className="text-flag">“{retry.input}”</strong>{" "}
-                    isn&apos;t a {noun} we know.
-                  </>
-                )}{" "}
-                Try again.
-                {retry.guessesLeft <= 3 && (
-                  <span className="text-haze">
-                    {" "}
-                    {retry.guessesLeft}{" "}
-                    {retry.guessesLeft === 1 ? "guess" : "guesses"} left.
-                  </span>
+          </h1>
+          <p className="sr-only" aria-live="polite">
+            {phase === "question" && seconds <= 5
+              ? `${seconds} seconds left`
+              : ""}
+          </p>
+
+          <div aria-live="assertive">
+            {(phase === "question" || phase === "checking") && (
+              <div>
+                {retry?.sameName && (
+                  <p className="mt-3 text-lg">
+                    Which <strong className="text-sign">{retry.input}</strong>?{" "}
+                    {retry.sameName} IPL {noun}s share that name. Add a first
+                    name or an initial.
+                  </p>
                 )}
-              </p>
+                {retry && !retry.sameName && (
+                  <p className="mt-3 text-lg">
+                    {retry.name ? (
+                      <>
+                        <strong className="text-flag">{retry.name}</strong>{" "}
+                        isn&apos;t a correct answer.
+                      </>
+                    ) : (
+                      <>
+                        <strong className="text-flag">“{retry.input}”</strong>{" "}
+                        isn&apos;t a {noun} we know.
+                      </>
+                    )}{" "}
+                    Try again.
+                    {retry.guessesLeft <= 3 && (
+                      <span className="text-haze">
+                        {" "}
+                        {retry.guessesLeft}{" "}
+                        {retry.guessesLeft === 1 ? "guess" : "guesses"} left.
+                      </span>
+                    )}
+                  </p>
+                )}
+                {row && row.tried.length > 0 && (
+                  <p className="mt-2 text-haze">
+                    Tried{" "}
+                    {row.tried.map((t, i) => (
+                      <span key={i}>
+                        <s className="text-ink decoration-flag decoration-2">
+                          {t}
+                        </s>
+                        {i < row.tried.length - 1 ? ", " : "."}
+                      </span>
+                    ))}
+                  </p>
+                )}
+                {phase === "checking" && !retry && (
+                  <p className="mt-3 text-haze">Checking…</p>
+                )}
+              </div>
             )}
-            {row && row.tried.length > 0 && (
-              <p className="mt-2 text-haze">
-                Tried{" "}
-                {row.tried.map((t, i) => (
-                  <span key={i}>
-                    <s className="text-ink decoration-flag decoration-2">{t}</s>
-                    {i < row.tried.length - 1 ? ", " : "."}
-                  </span>
-                ))}
-              </p>
-            )}
-            {phase === "checking" && !retry && (
-              <p className="text-haze">Checking…</p>
+            {phase === "feedback" && row?.result && (
+              <div className="mt-4 border-t border-rule pt-4">
+                <Feedback
+                  result={row.result}
+                  late={row.status === "late"}
+                  timeUp={endedByTime}
+                  noun={noun}
+                  guesses={row.tried.length}
+                />
+                <ClimbNote
+                  route={route}
+                  before={altitudeOn(route, totalPoints - pointsOf(row.result))}
+                  after={altitude}
+                />
+              </div>
             )}
           </div>
-        )}
-        {phase === "feedback" && row?.result && (
-          <div>
-            <Feedback
-              result={row.result}
-              late={row.status === "late"}
-              timeUp={endedByTime}
-              noun={noun}
-              guesses={row.tried.length}
-            />
-            <ClimbNote
-              route={route}
-              before={altitudeOn(route, totalPoints - pointsOf(row.result))}
-              after={altitude}
-            />
+        </div>
+      </div>
+
+      <div className="pointer-events-none fixed inset-x-0 bottom-0 z-20 px-4 pb-4">
+        <div className="pointer-events-auto mx-auto max-w-2xl">
+          {phase === "feedback" ? (
             <button
               type="button"
               onClick={next}
-              className="mt-3 text-glacier underline"
+              className="btn btn-sign w-full py-4 text-xl"
             >
-              {rows.some((r, j) => j > index && !DONE.includes(r.status))
-                ? "Next question"
+              {more
+                ? `Next question (${index + 2} of ${rows.length})`
                 : "See results"}
             </button>
-          </div>
-        )}
+          ) : (
+            <form
+              className="hud-panel flex items-center gap-3 p-2.5 pl-3"
+              onSubmit={(e) => {
+                e.preventDefault();
+                if (phase === "question") void submit(input);
+              }}
+            >
+              <CompassTimer
+                seconds={seconds}
+                total={row?.timeLimitS ?? 30}
+                fraction={fraction}
+                active={clockRunning}
+              />
+              <label htmlFor="answer" className="sr-only">
+                Your answer
+              </label>
+              <input
+                id="answer"
+                ref={inputRef}
+                value={input}
+                onChange={(e) => setInput(e.target.value)}
+                disabled={phase !== "question"}
+                autoComplete="off"
+                autoCapitalize="words"
+                spellCheck={false}
+                maxLength={80}
+                placeholder={`Type a ${noun}`}
+                className="min-w-0 flex-1 border-0 border-b-2 border-haze/60 bg-transparent px-1 py-2.5 text-xl outline-none placeholder:text-haze/80 focus:border-sign disabled:opacity-60 sm:text-2xl"
+              />
+              <button
+                type="submit"
+                disabled={phase !== "question"}
+                className="btn btn-sign"
+              >
+                Answer
+              </button>
+            </form>
+          )}
+        </div>
       </div>
     </section>
+  );
+}
+
+/**
+ * What sits along the top of the climb: your altitude and the ground you're
+ * on at the left, the seven questions in the middle, and a trail sign to the
+ * next camp at the right.
+ */
+function ClimbHud({
+  route,
+  altitude,
+  rows,
+  index,
+}: {
+  route: ClimbRoute;
+  altitude: number;
+  rows: DayRow[];
+  index: number;
+}) {
+  const zone = zoneAt(route, altitude);
+  const ahead = nextCamp(route, altitude);
+  return (
+    <div className="pointer-events-none fixed inset-x-0 top-0 z-20 grid grid-cols-[1fr_auto] items-start gap-x-3 gap-y-1 px-4 pt-3 sm:grid-cols-[1fr_auto_1fr] sm:px-6 sm:pt-4">
+      <div className="pointer-events-auto">
+        <Link
+          href="/"
+          className="font-sign text-base font-bold text-haze hover:text-ink"
+        >
+          TriviaSummit
+        </Link>
+        <p className="whitespace-nowrap font-sign text-3xl font-extrabold leading-none tabular-nums sm:text-4xl">
+          {formatMetres(altitude)}
+        </p>
+        <p className="mt-0.5 hidden text-sm text-haze sm:block">{zone.name}</p>
+      </div>
+      <div className="pointer-events-auto order-3 col-span-2 flex items-center justify-center gap-3 sm:order-2 sm:col-span-1 sm:flex-col sm:gap-0 sm:pt-1">
+        <Route rows={rows} index={index} />
+        {index >= 0 && (
+          <p className="text-sm text-haze sm:mt-1">
+            Question {index + 1} of {rows.length}
+          </p>
+        )}
+      </div>
+      <div className="order-2 flex justify-end sm:order-3 sm:pr-14">
+        {ahead ? (
+          <p className="trail-sign whitespace-nowrap bg-sign py-1.5 pl-3 pr-9 font-sign leading-tight text-sign-ink">
+            <span className="block text-base font-bold sm:text-lg">
+              {ahead.name}
+            </span>
+            <span className="block text-sm font-semibold">
+              {(ahead.alt - altitude).toLocaleString("en-GB")} m up
+              <span className="hidden sm:inline">
+                , at {formatMetres(ahead.alt)}
+              </span>
+            </span>
+          </p>
+        ) : (
+          <p className="trail-sign bg-sign py-1.5 pl-3 pr-9 font-sign text-lg font-bold text-sign-ink">
+            On top
+          </p>
+        )}
+      </div>
+    </div>
   );
 }
 
@@ -662,50 +755,6 @@ function Route({ rows, index }: { rows: DayRow[]; index: number }) {
         );
       })}
     </ol>
-  );
-}
-
-/** The scene plus a plain-text line saying where you are and what's next. */
-function ClimbReadout({
-  route,
-  altitude,
-  resting,
-}: {
-  route: ClimbRoute;
-  altitude: number;
-  resting: boolean;
-}) {
-  const camp = campAt(route, altitude);
-  const ahead = nextCamp(route, altitude);
-  const zone = zoneAt(route, altitude);
-  const where =
-    camp.alt === altitude || altitude === route.start.alt
-      ? `at ${camp.name}`
-      : `above ${camp.name}`;
-  return (
-    <figure>
-      <div className="border-y border-rule">
-        <ClimbScene
-          route={route}
-          altitude={altitude}
-          resting={resting}
-          label={`${route.title}. You are ${where}, ${formatMetres(altitude)}, in ${zone.name.toLowerCase()}.`}
-        />
-      </div>
-      <figcaption className="over-cloud relative z-20 mt-2 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-        <span className="font-sign text-xl font-bold">
-          {formatMetres(altitude)}
-          <span className="ml-2 font-sans text-base font-normal text-haze">
-            {zone.name}
-          </span>
-        </span>
-        <span className="text-haze">
-          {ahead
-            ? `Next: ${ahead.name}, ${formatMetres(ahead.alt)}`
-            : `On ${camp.name}`}
-        </span>
-      </figcaption>
-    </figure>
   );
 }
 
