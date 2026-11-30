@@ -12,7 +12,8 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "TriviaSummit",
-  description: "TriviaSummit: a daily trivia game where the least expected correct answers climb highest.",
+  description:
+    "TriviaSummit: a daily trivia game where the least expected correct answers climb highest.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -20,7 +21,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html lang="en" className="h-full antialiased">
       <body className="flex min-h-full flex-col font-sans text-[17px] leading-relaxed">
         <header className="relative z-10 mx-auto flex h-20 w-full max-w-2xl items-center px-5">
-          <Link href="/" className="flex items-end gap-2 font-sign text-2xl font-bold tracking-tight text-ink">
+          <Link
+            href="/"
+            className="flex items-end gap-2 font-sign text-2xl font-bold tracking-tight text-ink"
+          >
             <SummitMark className="mb-1 h-6 w-8" />
             TriviaSummit
           </Link>
@@ -31,7 +35,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <a className="underline" href="https://github.com/mledoze/countries">
             mledoze/countries
           </a>
-          , licensed under ODbL 1.0. Answer familiarity from{" "}
+          , licensed under ODbL 1.0. City data from{" "}
+          <a className="underline" href="https://www.geonames.org">
+            GeoNames
+          </a>{" "}
+          (CC BY 4.0). Answer familiarity from{" "}
           <a className="underline" href="https://github.com/rspeer/wordfreq">
             wordfreq
           </a>{" "}

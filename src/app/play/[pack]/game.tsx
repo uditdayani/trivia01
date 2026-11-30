@@ -85,6 +85,7 @@ export function Game({
   }, []);
 
   const row = rows[index];
+  const rowNoun = row?.noun ?? noun;
   const answeredCount = rows.filter((r) => DONE.includes(r.status)).length;
   const route = routeFor(pack, date);
   const totalPoints = rows.reduce((sum, r) => sum + pointsOf(r.result), 0);
@@ -422,7 +423,7 @@ export function Game({
                 {retry?.sameName && (
                   <p className="mt-3 text-lg">
                     Which <strong className="text-sign">{retry.input}</strong>?{" "}
-                    {retry.sameName} IPL {noun}s share that name. Add a first
+                    {retry.sameName} IPL {rowNoun}s share that name. Add a first
                     name or an initial.
                   </p>
                 )}
@@ -436,7 +437,7 @@ export function Game({
                     ) : (
                       <>
                         <strong className="text-flag">“{retry.input}”</strong>{" "}
-                        isn&apos;t a {noun} we know.
+                        isn&apos;t a {rowNoun} we know.
                       </>
                     )}{" "}
                     Try again.
@@ -473,7 +474,7 @@ export function Game({
                   result={row.result}
                   late={row.status === "late"}
                   timeUp={endedByTime}
-                  noun={noun}
+                  noun={rowNoun}
                   guesses={row.tried.length}
                 />
                 <ClimbNote
@@ -526,7 +527,7 @@ export function Game({
                 autoCapitalize="words"
                 spellCheck={false}
                 maxLength={80}
-                placeholder={`Type a ${noun}`}
+                placeholder={`Type a ${rowNoun}`}
                 className="min-w-0 flex-1 border-0 border-b-2 border-haze/60 bg-transparent px-1 py-2.5 text-xl outline-none placeholder:text-haze/80 focus:border-sign disabled:opacity-60 sm:text-2xl"
               />
               <button

@@ -411,5 +411,145 @@
     "Mont Blanc": ["Chad", "Mauritania"],
     "Kilimanjaro": ["Myanmar", "Tonga"],
     "Everest": ["Palau"]
+  },
+  "capitals-europe": {
+    "Wycheproof": ["London", "Paris", "Berlin", "Rome", "Madrid"],
+    "Fuji": ["Moscow", "Athens", "Vienna", "Amsterdam", "Dublin", "Lisbon", "Brussels", "Prague", "Stockholm", "Oslo", "Copenhagen"],
+    "Mont Blanc": ["Warsaw", "Budapest", "Helsinki", "Bern", "Kyiv", "Reykjavik", "Monaco", "Luxembourg", "Vatican City", "Bucharest"],
+    "Kilimanjaro": ["Belgrade", "Sofia", "Zagreb", "Bratislava", "Tallinn", "Riga", "Vilnius", "Ljubljana", "Valletta", "Minsk", "Sarajevo", "The Hague", "Tirana"],
+    "Everest": ["Nicosia"]
+  },
+  "capitals-africa": {
+    "Wycheproof": ["Cairo", "Nairobi"],
+    "Fuji": ["Pretoria", "Cape Town", "Addis Ababa", "Abuja", "Accra", "Rabat", "Dakar", "Kinshasa", "Tunis", "Algiers", "Tripoli", "Khartoum"],
+    "Mont Blanc": ["Luanda", "Kampala", "Harare", "Lusaka", "Maputo", "Kigali", "Dodoma", "Mogadishu", "Windhoek", "Gaborone", "Antananarivo", "Bamako", "Abidjan", "Yamoussoukro", "Asmara", "Juba"],
+    "Kilimanjaro": ["Lomé", "Freetown", "Monrovia", "Conakry", "Ouagadougou", "Niamey", "N'Djamena", "Libreville", "Brazzaville", "Yaoundé", "Lilongwe", "Djibouti", "Port Louis", "Victoria", "Nouakchott", "Bangui", "Cotonou", "Porto-Novo", "Banjul", "Bissau", "Malabo", "Maseru", "Mbabane"],
+    "Everest": ["Bloemfontein", "Gitega"]
+  },
+  "capitals-asia": {
+    "Wycheproof": ["Tokyo", "Beijing"],
+    "Fuji": ["New Delhi", "Seoul", "Bangkok", "Singapore", "Jakarta", "Manila", "Kuala Lumpur", "Hanoi", "Tehran", "Baghdad", "Kabul", "Islamabad", "Dhaka", "Kathmandu", "Riyadh", "Abu Dhabi", "Doha"],
+    "Mont Blanc": ["Damascus", "Beirut", "Amman", "Jerusalem", "Colombo", "Pyongyang", "Phnom Penh", "Kuwait City", "Muscat", "Tashkent", "Ulan Bator", "Thimphu", "Malé", "Manama", "Sana'a", "Yerevan", "Astana"],
+    "Kilimanjaro": ["Vientiane", "Naypyidaw", "Bishkek", "Dushanbe", "Ashgabat", "Dili", "Bandar Seri Begawan", "Putrajaya"],
+    "Everest": ["Ankara", "Tbilisi", "Baku"]
+  },
+  "capitals-americas": {
+    "Wycheproof": ["Washington D.C.", "Mexico City", "Ottawa"],
+    "Fuji": ["Buenos Aires", "Brasília", "Lima", "Bogotá", "Santiago", "Havana", "Caracas"],
+    "Mont Blanc": ["Kingston", "Quito", "Montevideo", "Panama City", "San José", "La Paz", "Asunción", "Santo Domingo", "Nassau", "Port-au-Prince", "Guatemala City"],
+    "Kilimanjaro": ["Managua", "Tegucigalpa", "San Salvador", "Georgetown", "Paramaribo", "Bridgetown", "Port of Spain"],
+    "Everest": ["Sucre", "Belmopan"]
+  },
+  "capitals-south-america": {
+    "Wycheproof": ["Buenos Aires", "Brasília"],
+    "Fuji": ["Lima", "Bogotá", "Santiago"],
+    "Mont Blanc": ["Caracas", "Quito", "Montevideo"],
+    "Kilimanjaro": ["La Paz", "Asunción"],
+    "Everest": ["Sucre"]
+  },
+  "capitals-south-of-equator": {
+    "Wycheproof": ["Canberra", "Wellington"],
+    "Fuji": ["Buenos Aires", "Brasília", "Lima", "Santiago", "Pretoria", "Cape Town", "Jakarta", "Nairobi"],
+    "Mont Blanc": ["Montevideo", "Asunción", "La Paz", "Harare", "Lusaka", "Luanda", "Kinshasa", "Maputo", "Antananarivo", "Windhoek", "Gaborone", "Port Moresby", "Suva"],
+    "Kilimanjaro": ["Dodoma", "Kigali", "Lilongwe", "Brazzaville", "Maseru", "Mbabane", "Sucre", "Bloemfontein", "Port Louis", "Dili", "Honiara", "Apia", "Nuku'alofa", "Port Vila"],
+    "Everest": ["Quito", "Victoria"]
+  },
+  "capitals-starts-b": {
+    "Wycheproof": ["Berlin", "Beijing"],
+    "Fuji": ["Brussels", "Budapest", "Bangkok", "Buenos Aires", "Bern", "Baghdad"],
+    "Mont Blanc": ["Bogotá", "Brasília", "Belgrade", "Bucharest", "Beirut", "Bratislava"],
+    "Kilimanjaro": ["Baku", "Bishkek", "Bamako", "Bridgetown", "Brazzaville", "Bangui", "Bissau"],
+    "Everest": ["Bloemfontein", "Belmopan"]
+  },
+  "capitals-starts-m": {
+    "Wycheproof": ["Madrid", "Moscow"],
+    "Fuji": ["Mexico City", "Manila", "Montevideo"],
+    "Mont Blanc": ["Minsk", "Monaco", "Muscat", "Managua", "Mogadishu", "Maputo"],
+    "Kilimanjaro": ["Monrovia", "Manama", "Malé", "Maseru", "Malabo"],
+    "Everest": ["Mbabane"]
+  },
+  "capitals-starts-s": {
+    "Wycheproof": ["Seoul", "Stockholm"],
+    "Fuji": ["Santiago", "Singapore", "Sofia", "San José"],
+    "Mont Blanc": ["Sarajevo", "Santo Domingo", "San Salvador", "Skopje"],
+    "Kilimanjaro": ["Sana'a", "Suva", "Sucre"],
+    "Everest": ["St. George's", "South Tarawa"]
+  },
+  "capitals-two-words": {
+    "Wycheproof": ["Mexico City", "Buenos Aires"],
+    "Fuji": ["New Delhi", "Washington D.C.", "Kuala Lumpur", "Abu Dhabi", "Cape Town", "Panama City"],
+    "Mont Blanc": ["Guatemala City", "Kuwait City", "Addis Ababa", "Phnom Penh", "San José", "Santo Domingo", "Vatican City", "La Paz", "San Salvador"],
+    "Kilimanjaro": ["Port Louis", "Port Moresby", "Port of Spain", "Ulan Bator", "The Hague", "Bandar Seri Begawan", "Port Vila"],
+    "Everest": ["City of San Marino"]
+  },
+  "capitals-not-biggest": {
+    "Wycheproof": ["Canberra", "Washington D.C."],
+    "Fuji": ["Ottawa", "Brasília", "Ankara", "Wellington", "Bern", "Abuja", "Islamabad"],
+    "Mont Blanc": ["Pretoria", "New Delhi", "Beijing", "Rabat", "Astana", "The Hague", "Naypyidaw", "Abu Dhabi", "Hanoi", "Quito"],
+    "Kilimanjaro": ["Dodoma", "Yamoussoukro", "Sucre", "La Paz", "Manila", "Belmopan", "Porto-Novo", "Putrajaya", "Bloemfontein", "Malabo", "Damascus", "Yaoundé", "Port of Spain"],
+    "Everest": ["Valletta", "Vaduz", "City of San Marino"]
+  },
+  "capitals-share-name": {
+    "Wycheproof": ["Mexico City", "Singapore"],
+    "Fuji": ["Kuwait City", "Panama City", "Guatemala City", "Vatican City", "Monaco", "Luxembourg"],
+    "Mont Blanc": ["Djibouti", "City of San Marino", "Andorra la Vella"],
+    "Kilimanjaro": ["São Tomé"],
+    "Everest": ["Tunis", "Bissau"]
+  },
+  "cities-india-1m": {
+    "Wycheproof": ["Mumbai", "Delhi"],
+    "Fuji": ["Bengaluru", "Kolkata", "Chennai", "Hyderabad"],
+    "Mont Blanc": ["Pune", "Ahmedabad", "Jaipur", "Lucknow", "Surat"],
+    "Kilimanjaro": ["Kanpur", "Nagpur", "Indore", "Bhopal", "Patna", "Agra", "Varanasi", "Amritsar", "Visakhapatnam", "Ludhiana", "Vadodara", "Nashik"],
+    "Everest": ["Kalyan", "Dombivli", "Pimpri-Chinchwad"]
+  },
+  "cities-usa-1m": {
+    "Wycheproof": ["New York City", "Los Angeles"],
+    "Fuji": ["Chicago", "Houston"],
+    "Mont Blanc": ["Philadelphia", "Phoenix", "Dallas"],
+    "Kilimanjaro": ["San Diego", "San Antonio"],
+    "Everest": ["San Jose, United States"]
+  },
+  "cities-brazil-1m": {
+    "Wycheproof": ["Rio de Janeiro", "São Paulo"],
+    "Fuji": ["Brasília", "Salvador"],
+    "Mont Blanc": ["Belo Horizonte", "Recife", "Fortaleza", "Manaus", "Porto Alegre", "Curitiba"],
+    "Kilimanjaro": ["Belém", "Goiânia"],
+    "Everest": ["Guarulhos", "Nova Iguaçu"]
+  },
+  "cities-japan-1m": {
+    "Wycheproof": ["Tokyo", "Osaka"],
+    "Fuji": ["Kyoto", "Yokohama", "Hiroshima"],
+    "Mont Blanc": ["Nagoya", "Sapporo", "Kobe"],
+    "Kilimanjaro": ["Fukuoka", "Sendai"],
+    "Everest": ["Kawasaki", "Saitama"]
+  },
+  "cities-germany-500k": {
+    "Wycheproof": ["Berlin", "Munich"],
+    "Fuji": ["Hamburg", "Frankfurt", "Cologne"],
+    "Mont Blanc": ["Stuttgart", "Düsseldorf", "Dortmund"],
+    "Kilimanjaro": ["Leipzig", "Bremen", "Hanover", "Essen"],
+    "Everest": ["Duisburg"]
+  },
+  "cities-africa-1m": {
+    "Wycheproof": ["Cairo", "Lagos"],
+    "Fuji": ["Johannesburg", "Cape Town", "Nairobi", "Casablanca", "Kinshasa", "Addis Ababa", "Durban"],
+    "Mont Blanc": ["Alexandria", "Accra", "Dakar", "Algiers", "Khartoum", "Luanda", "Dar es Salaam", "Abidjan", "Kampala", "Pretoria", "Tripoli", "Harare"],
+    "Kilimanjaro": ["Kano", "Ibadan", "Rabat", "Mogadishu", "Lusaka", "Maputo", "Antananarivo", "Bamako", "Conakry", "Douala", "Yaoundé", "Ouagadougou", "Brazzaville", "Port Harcourt"],
+    "Everest": ["Omdurman", "Giza"]
+  },
+  "cities-europe-1m-not-capital": {
+    "Wycheproof": ["Barcelona", "Milan"],
+    "Fuji": ["Munich", "Hamburg", "Saint Petersburg"],
+    "Mont Blanc": ["Kharkiv", "Odesa", "Volgograd"],
+    "Kilimanjaro": ["Yekaterinburg", "Kazan", "Nizhny Novgorod", "Rostov-on-Don", "Samara", "Dnipro", "Donetsk"],
+    "Everest": ["Novosibirsk", "Omsk"]
+  },
+  "cities-australia-100k": {
+    "Wycheproof": ["Sydney", "Melbourne"],
+    "Fuji": ["Brisbane", "Perth", "Adelaide"],
+    "Mont Blanc": ["Canberra", "Gold Coast", "Hobart", "Darwin"],
+    "Kilimanjaro": ["Newcastle, Australia", "Cairns", "Townsville", "Geelong", "Wollongong"],
+    "Everest": ["Logan City"]
   }
 }

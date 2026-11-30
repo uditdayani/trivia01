@@ -165,8 +165,8 @@ def main() -> None:
          "begin;",
          f"insert into packs (slug, name) values ({q(PACK)}, {q(PACK_NAME)}) on conflict (slug) do update set name = excluded.name;",
          "",
-         "insert into entities (pack_id, slug, canonical_name, popularity, initials, surname)",
-         "select p.id, v.slug, v.name, v.pop, v.ini, v.sur from packs p, (values"]
+         "insert into entities (pack_id, slug, canonical_name, popularity, initials, surname, kind)",
+         "select p.id, v.slug, v.name, v.pop, v.ini, v.sur, 'player' from packs p, (values"]
     rows = []
     for pl in players:
         ini, sur = name_parts(pl.name)
@@ -184,8 +184,8 @@ def main() -> None:
     L += [f") as v(slug, alias) join entities e on e.slug = v.slug join packs p on p.id = e.pack_id and p.slug = {q(PACK)}",
           "where normalize_answer(v.alias) <> '' on conflict do nothing;",
           "",
-          "insert into prompts (pack_id, slug, theme, text, difficulty, time_limit_s, as_of_date)",
-          "select p.id, v.slug, v.theme, v.text, v.difficulty, 30, v.as_of::date from packs p, (values"]
+          "insert into prompts (pack_id, slug, theme, text, difficulty, time_limit_s, as_of_date, answer_kind)",
+          "select p.id, v.slug, v.theme, v.text, v.difficulty, 30, v.as_of::date, 'player' from packs p, (values"]
     L.append(",\n".join(f"  ({q(pr.slug)}, {q(pr.theme)}, {q(pr.text)}, {difficulty(len(a))}, {q(stats.last_date)})" for pr, a, _ in kept))
     L += [f") as v(slug, theme, text, difficulty, as_of) where p.slug = {q(PACK)}",
           "on conflict (slug) do update set theme = excluded.theme, text = excluded.text,",

@@ -1178,3 +1178,565 @@ Name a country whose capital starts with N,Mauritania,Mont Blanc,55
 Name a country whose capital starts with N,Myanmar,Kilimanjaro,70
 Name a country whose capital starts with N,Tonga,Kilimanjaro,70
 Name a country whose capital starts with N,Palau,Everest,100
+Name a capital city in Europe,Berlin,Wycheproof,20
+Name a capital city in Europe,London,Wycheproof,20
+Name a capital city in Europe,Madrid,Wycheproof,20
+Name a capital city in Europe,Paris,Wycheproof,20
+Name a capital city in Europe,Rome,Wycheproof,20
+Name a capital city in Europe,Amsterdam,Fuji,40
+Name a capital city in Europe,Athens,Fuji,40
+Name a capital city in Europe,Brussels,Fuji,40
+Name a capital city in Europe,Copenhagen,Fuji,40
+Name a capital city in Europe,Dublin,Fuji,40
+Name a capital city in Europe,Lisbon,Fuji,40
+Name a capital city in Europe,Moscow,Fuji,40
+Name a capital city in Europe,Oslo,Fuji,40
+Name a capital city in Europe,Prague,Fuji,40
+Name a capital city in Europe,Stockholm,Fuji,40
+Name a capital city in Europe,Vienna,Fuji,40
+Name a capital city in Europe,Bern,Mont Blanc,55
+Name a capital city in Europe,Bucharest,Mont Blanc,55
+Name a capital city in Europe,Budapest,Mont Blanc,55
+Name a capital city in Europe,Helsinki,Mont Blanc,55
+Name a capital city in Europe,Kyiv,Mont Blanc,55
+Name a capital city in Europe,Luxembourg,Mont Blanc,55
+Name a capital city in Europe,Monaco,Mont Blanc,55
+Name a capital city in Europe,Reykjavik,Mont Blanc,55
+Name a capital city in Europe,Vatican City,Mont Blanc,55
+Name a capital city in Europe,Warsaw,Mont Blanc,55
+Name a capital city in Europe,Belgrade,Kilimanjaro,70
+Name a capital city in Europe,Bratislava,Kilimanjaro,70
+Name a capital city in Europe,Ljubljana,Kilimanjaro,70
+Name a capital city in Europe,Minsk,Kilimanjaro,70
+Name a capital city in Europe,Riga,Kilimanjaro,70
+Name a capital city in Europe,Sarajevo,Kilimanjaro,70
+Name a capital city in Europe,Sofia,Kilimanjaro,70
+Name a capital city in Europe,Tallinn,Kilimanjaro,70
+Name a capital city in Europe,The Hague,Kilimanjaro,70
+Name a capital city in Europe,Tirana,Kilimanjaro,70
+Name a capital city in Europe,Valletta,Kilimanjaro,70
+Name a capital city in Europe,Vilnius,Kilimanjaro,70
+Name a capital city in Europe,Zagreb,Kilimanjaro,70
+Name a capital city in Europe,Andorra la Vella,Aconcagua,85
+Name a capital city in Europe,Chișinău,Aconcagua,85
+Name a capital city in Europe,City of San Marino,Aconcagua,85
+Name a capital city in Europe,Podgorica,Aconcagua,85
+Name a capital city in Europe,Skopje,Aconcagua,85
+Name a capital city in Europe,Vaduz,Aconcagua,85
+Name a capital city in Europe,Nicosia,Everest,100
+Name a capital city in Africa,Cairo,Wycheproof,20
+Name a capital city in Africa,Nairobi,Wycheproof,20
+Name a capital city in Africa,Abuja,Fuji,40
+Name a capital city in Africa,Accra,Fuji,40
+Name a capital city in Africa,Addis Ababa,Fuji,40
+Name a capital city in Africa,Algiers,Fuji,40
+Name a capital city in Africa,Cape Town,Fuji,40
+Name a capital city in Africa,Dakar,Fuji,40
+Name a capital city in Africa,Khartoum,Fuji,40
+Name a capital city in Africa,Kinshasa,Fuji,40
+Name a capital city in Africa,Pretoria,Fuji,40
+Name a capital city in Africa,Rabat,Fuji,40
+Name a capital city in Africa,Tripoli,Fuji,40
+Name a capital city in Africa,Tunis,Fuji,40
+Name a capital city in Africa,Abidjan,Mont Blanc,55
+Name a capital city in Africa,Antananarivo,Mont Blanc,55
+Name a capital city in Africa,Asmara,Mont Blanc,55
+Name a capital city in Africa,Bamako,Mont Blanc,55
+Name a capital city in Africa,Dodoma,Mont Blanc,55
+Name a capital city in Africa,Gaborone,Mont Blanc,55
+Name a capital city in Africa,Harare,Mont Blanc,55
+Name a capital city in Africa,Juba,Mont Blanc,55
+Name a capital city in Africa,Kampala,Mont Blanc,55
+Name a capital city in Africa,Kigali,Mont Blanc,55
+Name a capital city in Africa,Luanda,Mont Blanc,55
+Name a capital city in Africa,Lusaka,Mont Blanc,55
+Name a capital city in Africa,Maputo,Mont Blanc,55
+Name a capital city in Africa,Mogadishu,Mont Blanc,55
+Name a capital city in Africa,Windhoek,Mont Blanc,55
+Name a capital city in Africa,Yamoussoukro,Mont Blanc,55
+Name a capital city in Africa,Bangui,Kilimanjaro,70
+Name a capital city in Africa,Banjul,Kilimanjaro,70
+Name a capital city in Africa,Bissau,Kilimanjaro,70
+Name a capital city in Africa,Brazzaville,Kilimanjaro,70
+Name a capital city in Africa,Conakry,Kilimanjaro,70
+Name a capital city in Africa,Cotonou,Kilimanjaro,70
+Name a capital city in Africa,Djibouti,Kilimanjaro,70
+Name a capital city in Africa,Freetown,Kilimanjaro,70
+Name a capital city in Africa,Libreville,Kilimanjaro,70
+Name a capital city in Africa,Lilongwe,Kilimanjaro,70
+Name a capital city in Africa,Lomé,Kilimanjaro,70
+Name a capital city in Africa,Malabo,Kilimanjaro,70
+Name a capital city in Africa,Maseru,Kilimanjaro,70
+Name a capital city in Africa,Mbabane,Kilimanjaro,70
+Name a capital city in Africa,Monrovia,Kilimanjaro,70
+Name a capital city in Africa,N'Djamena,Kilimanjaro,70
+Name a capital city in Africa,Niamey,Kilimanjaro,70
+Name a capital city in Africa,Nouakchott,Kilimanjaro,70
+Name a capital city in Africa,Ouagadougou,Kilimanjaro,70
+Name a capital city in Africa,Port Louis,Kilimanjaro,70
+Name a capital city in Africa,Porto-Novo,Kilimanjaro,70
+Name a capital city in Africa,Victoria,Kilimanjaro,70
+Name a capital city in Africa,Yaoundé,Kilimanjaro,70
+Name a capital city in Africa,Lobamba,Aconcagua,85
+Name a capital city in Africa,Moroni,Aconcagua,85
+Name a capital city in Africa,Praia,Aconcagua,85
+Name a capital city in Africa,São Tomé,Aconcagua,85
+Name a capital city in Africa,Bloemfontein,Everest,100
+Name a capital city in Africa,Gitega,Everest,100
+Name a capital city in Asia,Beijing,Wycheproof,20
+Name a capital city in Asia,Tokyo,Wycheproof,20
+Name a capital city in Asia,Abu Dhabi,Fuji,40
+Name a capital city in Asia,Baghdad,Fuji,40
+Name a capital city in Asia,Bangkok,Fuji,40
+Name a capital city in Asia,Dhaka,Fuji,40
+Name a capital city in Asia,Doha,Fuji,40
+Name a capital city in Asia,Hanoi,Fuji,40
+Name a capital city in Asia,Islamabad,Fuji,40
+Name a capital city in Asia,Jakarta,Fuji,40
+Name a capital city in Asia,Kabul,Fuji,40
+Name a capital city in Asia,Kathmandu,Fuji,40
+Name a capital city in Asia,Kuala Lumpur,Fuji,40
+Name a capital city in Asia,Manila,Fuji,40
+Name a capital city in Asia,New Delhi,Fuji,40
+Name a capital city in Asia,Riyadh,Fuji,40
+Name a capital city in Asia,Seoul,Fuji,40
+Name a capital city in Asia,Singapore,Fuji,40
+Name a capital city in Asia,Tehran,Fuji,40
+Name a capital city in Asia,Amman,Mont Blanc,55
+Name a capital city in Asia,Astana,Mont Blanc,55
+Name a capital city in Asia,Beirut,Mont Blanc,55
+Name a capital city in Asia,Colombo,Mont Blanc,55
+Name a capital city in Asia,Damascus,Mont Blanc,55
+Name a capital city in Asia,Jerusalem,Mont Blanc,55
+Name a capital city in Asia,Kuwait City,Mont Blanc,55
+Name a capital city in Asia,Malé,Mont Blanc,55
+Name a capital city in Asia,Manama,Mont Blanc,55
+Name a capital city in Asia,Muscat,Mont Blanc,55
+Name a capital city in Asia,Phnom Penh,Mont Blanc,55
+Name a capital city in Asia,Pyongyang,Mont Blanc,55
+Name a capital city in Asia,Sana'a,Mont Blanc,55
+Name a capital city in Asia,Tashkent,Mont Blanc,55
+Name a capital city in Asia,Thimphu,Mont Blanc,55
+Name a capital city in Asia,Ulan Bator,Mont Blanc,55
+Name a capital city in Asia,Yerevan,Mont Blanc,55
+Name a capital city in Asia,Ashgabat,Kilimanjaro,70
+Name a capital city in Asia,Bandar Seri Begawan,Kilimanjaro,70
+Name a capital city in Asia,Bishkek,Kilimanjaro,70
+Name a capital city in Asia,Dili,Kilimanjaro,70
+Name a capital city in Asia,Dushanbe,Kilimanjaro,70
+Name a capital city in Asia,Naypyidaw,Kilimanjaro,70
+Name a capital city in Asia,Putrajaya,Kilimanjaro,70
+Name a capital city in Asia,Vientiane,Kilimanjaro,70
+Name a capital city in Asia,Ramallah,Aconcagua,85
+Name a capital city in Asia,Ankara,Everest,100
+Name a capital city in Asia,Baku,Everest,100
+Name a capital city in Asia,Tbilisi,Everest,100
+Name a capital city in the Americas,Mexico City,Wycheproof,20
+Name a capital city in the Americas,Ottawa,Wycheproof,20
+Name a capital city in the Americas,Washington D.C.,Wycheproof,20
+Name a capital city in the Americas,Bogotá,Fuji,40
+Name a capital city in the Americas,Brasília,Fuji,40
+Name a capital city in the Americas,Buenos Aires,Fuji,40
+Name a capital city in the Americas,Caracas,Fuji,40
+Name a capital city in the Americas,Havana,Fuji,40
+Name a capital city in the Americas,Lima,Fuji,40
+Name a capital city in the Americas,Santiago,Fuji,40
+Name a capital city in the Americas,Asunción,Mont Blanc,55
+Name a capital city in the Americas,Guatemala City,Mont Blanc,55
+Name a capital city in the Americas,Kingston,Mont Blanc,55
+Name a capital city in the Americas,La Paz,Mont Blanc,55
+Name a capital city in the Americas,Montevideo,Mont Blanc,55
+Name a capital city in the Americas,Nassau,Mont Blanc,55
+Name a capital city in the Americas,Panama City,Mont Blanc,55
+Name a capital city in the Americas,Port-au-Prince,Mont Blanc,55
+Name a capital city in the Americas,Quito,Mont Blanc,55
+Name a capital city in the Americas,San José,Mont Blanc,55
+Name a capital city in the Americas,Santo Domingo,Mont Blanc,55
+Name a capital city in the Americas,Bridgetown,Kilimanjaro,70
+Name a capital city in the Americas,Georgetown,Kilimanjaro,70
+Name a capital city in the Americas,Managua,Kilimanjaro,70
+Name a capital city in the Americas,Paramaribo,Kilimanjaro,70
+Name a capital city in the Americas,Port of Spain,Kilimanjaro,70
+Name a capital city in the Americas,San Salvador,Kilimanjaro,70
+Name a capital city in the Americas,Tegucigalpa,Kilimanjaro,70
+Name a capital city in the Americas,Basseterre,Aconcagua,85
+Name a capital city in the Americas,Castries,Aconcagua,85
+Name a capital city in the Americas,Kingstown,Aconcagua,85
+Name a capital city in the Americas,Roseau,Aconcagua,85
+Name a capital city in the Americas,Saint John's,Aconcagua,85
+Name a capital city in the Americas,St. George's,Aconcagua,85
+Name a capital city in the Americas,Belmopan,Everest,100
+Name a capital city in the Americas,Sucre,Everest,100
+Name a capital city in South America,Brasília,Wycheproof,20
+Name a capital city in South America,Buenos Aires,Wycheproof,20
+Name a capital city in South America,Bogotá,Fuji,40
+Name a capital city in South America,Lima,Fuji,40
+Name a capital city in South America,Santiago,Fuji,40
+Name a capital city in South America,Caracas,Mont Blanc,55
+Name a capital city in South America,Montevideo,Mont Blanc,55
+Name a capital city in South America,Quito,Mont Blanc,55
+Name a capital city in South America,Asunción,Kilimanjaro,70
+Name a capital city in South America,La Paz,Kilimanjaro,70
+Name a capital city in South America,Georgetown,Aconcagua,85
+Name a capital city in South America,Paramaribo,Aconcagua,85
+Name a capital city in South America,Sucre,Everest,100
+Name a capital city south of the equator,Canberra,Wycheproof,20
+Name a capital city south of the equator,Wellington,Wycheproof,20
+Name a capital city south of the equator,Brasília,Fuji,40
+Name a capital city south of the equator,Buenos Aires,Fuji,40
+Name a capital city south of the equator,Cape Town,Fuji,40
+Name a capital city south of the equator,Jakarta,Fuji,40
+Name a capital city south of the equator,Lima,Fuji,40
+Name a capital city south of the equator,Nairobi,Fuji,40
+Name a capital city south of the equator,Pretoria,Fuji,40
+Name a capital city south of the equator,Santiago,Fuji,40
+Name a capital city south of the equator,Antananarivo,Mont Blanc,55
+Name a capital city south of the equator,Asunción,Mont Blanc,55
+Name a capital city south of the equator,Gaborone,Mont Blanc,55
+Name a capital city south of the equator,Harare,Mont Blanc,55
+Name a capital city south of the equator,Kinshasa,Mont Blanc,55
+Name a capital city south of the equator,La Paz,Mont Blanc,55
+Name a capital city south of the equator,Luanda,Mont Blanc,55
+Name a capital city south of the equator,Lusaka,Mont Blanc,55
+Name a capital city south of the equator,Maputo,Mont Blanc,55
+Name a capital city south of the equator,Montevideo,Mont Blanc,55
+Name a capital city south of the equator,Port Moresby,Mont Blanc,55
+Name a capital city south of the equator,Suva,Mont Blanc,55
+Name a capital city south of the equator,Windhoek,Mont Blanc,55
+Name a capital city south of the equator,Apia,Kilimanjaro,70
+Name a capital city south of the equator,Bloemfontein,Kilimanjaro,70
+Name a capital city south of the equator,Brazzaville,Kilimanjaro,70
+Name a capital city south of the equator,Dili,Kilimanjaro,70
+Name a capital city south of the equator,Dodoma,Kilimanjaro,70
+Name a capital city south of the equator,Honiara,Kilimanjaro,70
+Name a capital city south of the equator,Kigali,Kilimanjaro,70
+Name a capital city south of the equator,Lilongwe,Kilimanjaro,70
+Name a capital city south of the equator,Maseru,Kilimanjaro,70
+Name a capital city south of the equator,Mbabane,Kilimanjaro,70
+Name a capital city south of the equator,Nuku'alofa,Kilimanjaro,70
+Name a capital city south of the equator,Port Louis,Kilimanjaro,70
+Name a capital city south of the equator,Port Vila,Kilimanjaro,70
+Name a capital city south of the equator,Sucre,Kilimanjaro,70
+Name a capital city south of the equator,Funafuti,Aconcagua,85
+Name a capital city south of the equator,Gitega,Aconcagua,85
+Name a capital city south of the equator,Lobamba,Aconcagua,85
+Name a capital city south of the equator,Moroni,Aconcagua,85
+Name a capital city south of the equator,Yaren,Aconcagua,85
+Name a capital city south of the equator,Quito,Everest,100
+Name a capital city south of the equator,Victoria,Everest,100
+Name a capital city that starts with B,Beijing,Wycheproof,20
+Name a capital city that starts with B,Berlin,Wycheproof,20
+Name a capital city that starts with B,Baghdad,Fuji,40
+Name a capital city that starts with B,Bangkok,Fuji,40
+Name a capital city that starts with B,Bern,Fuji,40
+Name a capital city that starts with B,Brussels,Fuji,40
+Name a capital city that starts with B,Budapest,Fuji,40
+Name a capital city that starts with B,Buenos Aires,Fuji,40
+Name a capital city that starts with B,Beirut,Mont Blanc,55
+Name a capital city that starts with B,Belgrade,Mont Blanc,55
+Name a capital city that starts with B,Bogotá,Mont Blanc,55
+Name a capital city that starts with B,Brasília,Mont Blanc,55
+Name a capital city that starts with B,Bratislava,Mont Blanc,55
+Name a capital city that starts with B,Bucharest,Mont Blanc,55
+Name a capital city that starts with B,Baku,Kilimanjaro,70
+Name a capital city that starts with B,Bamako,Kilimanjaro,70
+Name a capital city that starts with B,Bangui,Kilimanjaro,70
+Name a capital city that starts with B,Bishkek,Kilimanjaro,70
+Name a capital city that starts with B,Bissau,Kilimanjaro,70
+Name a capital city that starts with B,Brazzaville,Kilimanjaro,70
+Name a capital city that starts with B,Bridgetown,Kilimanjaro,70
+Name a capital city that starts with B,Bandar Seri Begawan,Aconcagua,85
+Name a capital city that starts with B,Banjul,Aconcagua,85
+Name a capital city that starts with B,Basseterre,Aconcagua,85
+Name a capital city that starts with B,Belmopan,Everest,100
+Name a capital city that starts with B,Bloemfontein,Everest,100
+Name a capital city that starts with M,Madrid,Wycheproof,20
+Name a capital city that starts with M,Moscow,Wycheproof,20
+Name a capital city that starts with M,Manila,Fuji,40
+Name a capital city that starts with M,Mexico City,Fuji,40
+Name a capital city that starts with M,Montevideo,Fuji,40
+Name a capital city that starts with M,Managua,Mont Blanc,55
+Name a capital city that starts with M,Maputo,Mont Blanc,55
+Name a capital city that starts with M,Minsk,Mont Blanc,55
+Name a capital city that starts with M,Mogadishu,Mont Blanc,55
+Name a capital city that starts with M,Monaco,Mont Blanc,55
+Name a capital city that starts with M,Muscat,Mont Blanc,55
+Name a capital city that starts with M,Malabo,Kilimanjaro,70
+Name a capital city that starts with M,Malé,Kilimanjaro,70
+Name a capital city that starts with M,Manama,Kilimanjaro,70
+Name a capital city that starts with M,Maseru,Kilimanjaro,70
+Name a capital city that starts with M,Monrovia,Kilimanjaro,70
+Name a capital city that starts with M,Majuro,Aconcagua,85
+Name a capital city that starts with M,Moroni,Aconcagua,85
+Name a capital city that starts with M,Mbabane,Everest,100
+Name a capital city that starts with S,Seoul,Wycheproof,20
+Name a capital city that starts with S,Stockholm,Wycheproof,20
+Name a capital city that starts with S,San José,Fuji,40
+Name a capital city that starts with S,Santiago,Fuji,40
+Name a capital city that starts with S,Singapore,Fuji,40
+Name a capital city that starts with S,Sofia,Fuji,40
+Name a capital city that starts with S,San Salvador,Mont Blanc,55
+Name a capital city that starts with S,Santo Domingo,Mont Blanc,55
+Name a capital city that starts with S,Sarajevo,Mont Blanc,55
+Name a capital city that starts with S,Skopje,Mont Blanc,55
+Name a capital city that starts with S,Sana'a,Kilimanjaro,70
+Name a capital city that starts with S,Sucre,Kilimanjaro,70
+Name a capital city that starts with S,Suva,Kilimanjaro,70
+Name a capital city that starts with S,Saint John's,Aconcagua,85
+Name a capital city that starts with S,São Tomé,Aconcagua,85
+Name a capital city that starts with S,South Tarawa,Everest,100
+Name a capital city that starts with S,St. George's,Everest,100
+Name a capital city with two or more words in its name,Buenos Aires,Wycheproof,20
+Name a capital city with two or more words in its name,Mexico City,Wycheproof,20
+Name a capital city with two or more words in its name,Abu Dhabi,Fuji,40
+Name a capital city with two or more words in its name,Cape Town,Fuji,40
+Name a capital city with two or more words in its name,Kuala Lumpur,Fuji,40
+Name a capital city with two or more words in its name,New Delhi,Fuji,40
+Name a capital city with two or more words in its name,Panama City,Fuji,40
+Name a capital city with two or more words in its name,Washington D.C.,Fuji,40
+Name a capital city with two or more words in its name,Addis Ababa,Mont Blanc,55
+Name a capital city with two or more words in its name,Guatemala City,Mont Blanc,55
+Name a capital city with two or more words in its name,Kuwait City,Mont Blanc,55
+Name a capital city with two or more words in its name,La Paz,Mont Blanc,55
+Name a capital city with two or more words in its name,Phnom Penh,Mont Blanc,55
+Name a capital city with two or more words in its name,San José,Mont Blanc,55
+Name a capital city with two or more words in its name,San Salvador,Mont Blanc,55
+Name a capital city with two or more words in its name,Santo Domingo,Mont Blanc,55
+Name a capital city with two or more words in its name,Vatican City,Mont Blanc,55
+Name a capital city with two or more words in its name,Bandar Seri Begawan,Kilimanjaro,70
+Name a capital city with two or more words in its name,Port Louis,Kilimanjaro,70
+Name a capital city with two or more words in its name,Port Moresby,Kilimanjaro,70
+Name a capital city with two or more words in its name,Port Vila,Kilimanjaro,70
+Name a capital city with two or more words in its name,Port of Spain,Kilimanjaro,70
+Name a capital city with two or more words in its name,The Hague,Kilimanjaro,70
+Name a capital city with two or more words in its name,Ulan Bator,Kilimanjaro,70
+Name a capital city with two or more words in its name,Andorra la Vella,Aconcagua,85
+Name a capital city with two or more words in its name,Saint John's,Aconcagua,85
+Name a capital city with two or more words in its name,South Tarawa,Aconcagua,85
+Name a capital city with two or more words in its name,St. George's,Aconcagua,85
+Name a capital city with two or more words in its name,São Tomé,Aconcagua,85
+Name a capital city with two or more words in its name,City of San Marino,Everest,100
+Name a capital city that isn't its country's biggest city,Canberra,Wycheproof,20
+Name a capital city that isn't its country's biggest city,Washington D.C.,Wycheproof,20
+Name a capital city that isn't its country's biggest city,Abuja,Fuji,40
+Name a capital city that isn't its country's biggest city,Ankara,Fuji,40
+Name a capital city that isn't its country's biggest city,Bern,Fuji,40
+Name a capital city that isn't its country's biggest city,Brasília,Fuji,40
+Name a capital city that isn't its country's biggest city,Islamabad,Fuji,40
+Name a capital city that isn't its country's biggest city,Ottawa,Fuji,40
+Name a capital city that isn't its country's biggest city,Wellington,Fuji,40
+Name a capital city that isn't its country's biggest city,Abu Dhabi,Mont Blanc,55
+Name a capital city that isn't its country's biggest city,Astana,Mont Blanc,55
+Name a capital city that isn't its country's biggest city,Beijing,Mont Blanc,55
+Name a capital city that isn't its country's biggest city,Hanoi,Mont Blanc,55
+Name a capital city that isn't its country's biggest city,Naypyidaw,Mont Blanc,55
+Name a capital city that isn't its country's biggest city,New Delhi,Mont Blanc,55
+Name a capital city that isn't its country's biggest city,Pretoria,Mont Blanc,55
+Name a capital city that isn't its country's biggest city,Quito,Mont Blanc,55
+Name a capital city that isn't its country's biggest city,Rabat,Mont Blanc,55
+Name a capital city that isn't its country's biggest city,The Hague,Mont Blanc,55
+Name a capital city that isn't its country's biggest city,Belmopan,Kilimanjaro,70
+Name a capital city that isn't its country's biggest city,Bloemfontein,Kilimanjaro,70
+Name a capital city that isn't its country's biggest city,Damascus,Kilimanjaro,70
+Name a capital city that isn't its country's biggest city,Dodoma,Kilimanjaro,70
+Name a capital city that isn't its country's biggest city,La Paz,Kilimanjaro,70
+Name a capital city that isn't its country's biggest city,Malabo,Kilimanjaro,70
+Name a capital city that isn't its country's biggest city,Manila,Kilimanjaro,70
+Name a capital city that isn't its country's biggest city,Port of Spain,Kilimanjaro,70
+Name a capital city that isn't its country's biggest city,Porto-Novo,Kilimanjaro,70
+Name a capital city that isn't its country's biggest city,Putrajaya,Kilimanjaro,70
+Name a capital city that isn't its country's biggest city,Sucre,Kilimanjaro,70
+Name a capital city that isn't its country's biggest city,Yamoussoukro,Kilimanjaro,70
+Name a capital city that isn't its country's biggest city,Yaoundé,Kilimanjaro,70
+Name a capital city that isn't its country's biggest city,Banjul,Aconcagua,85
+Name a capital city that isn't its country's biggest city,Gitega,Aconcagua,85
+Name a capital city that isn't its country's biggest city,Kuwait City,Aconcagua,85
+Name a capital city that isn't its country's biggest city,Lobamba,Aconcagua,85
+Name a capital city that isn't its country's biggest city,Mbabane,Aconcagua,85
+Name a capital city that isn't its country's biggest city,Ngerulmud,Aconcagua,85
+Name a capital city that isn't its country's biggest city,Palikir,Aconcagua,85
+Name a capital city that isn't its country's biggest city,Ramallah,Aconcagua,85
+Name a capital city that isn't its country's biggest city,Yaren,Aconcagua,85
+Name a capital city that isn't its country's biggest city,City of San Marino,Everest,100
+Name a capital city that isn't its country's biggest city,Vaduz,Everest,100
+Name a capital city that isn't its country's biggest city,Valletta,Everest,100
+"Name a capital city that shares its name with its country, like Mexico City",Mexico City,Wycheproof,20
+"Name a capital city that shares its name with its country, like Mexico City",Singapore,Wycheproof,20
+"Name a capital city that shares its name with its country, like Mexico City",Guatemala City,Fuji,40
+"Name a capital city that shares its name with its country, like Mexico City",Kuwait City,Fuji,40
+"Name a capital city that shares its name with its country, like Mexico City",Luxembourg,Fuji,40
+"Name a capital city that shares its name with its country, like Mexico City",Monaco,Fuji,40
+"Name a capital city that shares its name with its country, like Mexico City",Panama City,Fuji,40
+"Name a capital city that shares its name with its country, like Mexico City",Vatican City,Fuji,40
+"Name a capital city that shares its name with its country, like Mexico City",Andorra la Vella,Mont Blanc,55
+"Name a capital city that shares its name with its country, like Mexico City",City of San Marino,Mont Blanc,55
+"Name a capital city that shares its name with its country, like Mexico City",Djibouti,Mont Blanc,55
+"Name a capital city that shares its name with its country, like Mexico City",São Tomé,Kilimanjaro,70
+"Name a capital city that shares its name with its country, like Mexico City",Bissau,Everest,100
+"Name a capital city that shares its name with its country, like Mexico City",Tunis,Everest,100
+Name an Indian city with over 1 million people,Delhi,Wycheproof,20
+Name an Indian city with over 1 million people,Mumbai,Wycheproof,20
+Name an Indian city with over 1 million people,Bengaluru,Fuji,40
+Name an Indian city with over 1 million people,Chennai,Fuji,40
+Name an Indian city with over 1 million people,Hyderabad,Fuji,40
+Name an Indian city with over 1 million people,Kolkata,Fuji,40
+Name an Indian city with over 1 million people,Ahmedabad,Mont Blanc,55
+Name an Indian city with over 1 million people,Jaipur,Mont Blanc,55
+Name an Indian city with over 1 million people,Lucknow,Mont Blanc,55
+Name an Indian city with over 1 million people,Pune,Mont Blanc,55
+Name an Indian city with over 1 million people,Surat,Mont Blanc,55
+Name an Indian city with over 1 million people,Agra,Kilimanjaro,70
+Name an Indian city with over 1 million people,Amritsar,Kilimanjaro,70
+Name an Indian city with over 1 million people,Bhopal,Kilimanjaro,70
+Name an Indian city with over 1 million people,Indore,Kilimanjaro,70
+Name an Indian city with over 1 million people,Kanpur,Kilimanjaro,70
+Name an Indian city with over 1 million people,Ludhiana,Kilimanjaro,70
+Name an Indian city with over 1 million people,Nagpur,Kilimanjaro,70
+Name an Indian city with over 1 million people,Nashik,Kilimanjaro,70
+Name an Indian city with over 1 million people,Patna,Kilimanjaro,70
+Name an Indian city with over 1 million people,Vadodara,Kilimanjaro,70
+Name an Indian city with over 1 million people,Varanasi,Kilimanjaro,70
+Name an Indian city with over 1 million people,Visakhapatnam,Kilimanjaro,70
+Name an Indian city with over 1 million people,Aurangabad,Aconcagua,85
+Name an Indian city with over 1 million people,Faridabad,Aconcagua,85
+Name an Indian city with over 1 million people,Ghaziabad,Aconcagua,85
+Name an Indian city with over 1 million people,Howrah,Aconcagua,85
+Name an Indian city with over 1 million people,Jabalpur,Aconcagua,85
+Name an Indian city with over 1 million people,Meerut,Aconcagua,85
+Name an Indian city with over 1 million people,Navi Mumbai,Aconcagua,85
+Name an Indian city with over 1 million people,Prayagraj,Aconcagua,85
+Name an Indian city with over 1 million people,Rajkot,Aconcagua,85
+Name an Indian city with over 1 million people,Thane,Aconcagua,85
+Name an Indian city with over 1 million people,Dombivli,Everest,100
+Name an Indian city with over 1 million people,Kalyan,Everest,100
+Name an Indian city with over 1 million people,Pimpri-Chinchwad,Everest,100
+Name a US city with over 1 million people,Los Angeles,Wycheproof,20
+Name a US city with over 1 million people,New York City,Wycheproof,20
+Name a US city with over 1 million people,Chicago,Fuji,40
+Name a US city with over 1 million people,Houston,Fuji,40
+Name a US city with over 1 million people,Dallas,Mont Blanc,55
+Name a US city with over 1 million people,Philadelphia,Mont Blanc,55
+Name a US city with over 1 million people,Phoenix,Mont Blanc,55
+Name a US city with over 1 million people,San Antonio,Kilimanjaro,70
+Name a US city with over 1 million people,San Diego,Kilimanjaro,70
+Name a US city with over 1 million people,"San Jose, United States",Everest,100
+Name a Brazilian city with over 1 million people,Rio de Janeiro,Wycheproof,20
+Name a Brazilian city with over 1 million people,São Paulo,Wycheproof,20
+Name a Brazilian city with over 1 million people,Brasília,Fuji,40
+Name a Brazilian city with over 1 million people,Salvador,Fuji,40
+Name a Brazilian city with over 1 million people,Belo Horizonte,Mont Blanc,55
+Name a Brazilian city with over 1 million people,Curitiba,Mont Blanc,55
+Name a Brazilian city with over 1 million people,Fortaleza,Mont Blanc,55
+Name a Brazilian city with over 1 million people,Manaus,Mont Blanc,55
+Name a Brazilian city with over 1 million people,Porto Alegre,Mont Blanc,55
+Name a Brazilian city with over 1 million people,Recife,Mont Blanc,55
+Name a Brazilian city with over 1 million people,Belém,Kilimanjaro,70
+Name a Brazilian city with over 1 million people,Goiânia,Kilimanjaro,70
+Name a Brazilian city with over 1 million people,Campinas,Aconcagua,85
+Name a Brazilian city with over 1 million people,Guarulhos,Everest,100
+Name a Brazilian city with over 1 million people,Nova Iguaçu,Everest,100
+Name a Japanese city with over 1 million people,Osaka,Wycheproof,20
+Name a Japanese city with over 1 million people,Tokyo,Wycheproof,20
+Name a Japanese city with over 1 million people,Hiroshima,Fuji,40
+Name a Japanese city with over 1 million people,Kyoto,Fuji,40
+Name a Japanese city with over 1 million people,Yokohama,Fuji,40
+Name a Japanese city with over 1 million people,Kobe,Mont Blanc,55
+Name a Japanese city with over 1 million people,Nagoya,Mont Blanc,55
+Name a Japanese city with over 1 million people,Sapporo,Mont Blanc,55
+Name a Japanese city with over 1 million people,Fukuoka,Kilimanjaro,70
+Name a Japanese city with over 1 million people,Sendai,Kilimanjaro,70
+Name a Japanese city with over 1 million people,Kawasaki,Everest,100
+Name a Japanese city with over 1 million people,Saitama,Everest,100
+"Name a German city with over 500,000 people",Berlin,Wycheproof,20
+"Name a German city with over 500,000 people",Munich,Wycheproof,20
+"Name a German city with over 500,000 people",Cologne,Fuji,40
+"Name a German city with over 500,000 people",Frankfurt,Fuji,40
+"Name a German city with over 500,000 people",Hamburg,Fuji,40
+"Name a German city with over 500,000 people",Dortmund,Mont Blanc,55
+"Name a German city with over 500,000 people",Düsseldorf,Mont Blanc,55
+"Name a German city with over 500,000 people",Stuttgart,Mont Blanc,55
+"Name a German city with over 500,000 people",Bremen,Kilimanjaro,70
+"Name a German city with over 500,000 people",Essen,Kilimanjaro,70
+"Name a German city with over 500,000 people",Hanover,Kilimanjaro,70
+"Name a German city with over 500,000 people",Leipzig,Kilimanjaro,70
+"Name a German city with over 500,000 people",Duisburg,Everest,100
+Name an African city with over 1 million people,Cairo,Wycheproof,20
+Name an African city with over 1 million people,Lagos,Wycheproof,20
+Name an African city with over 1 million people,Addis Ababa,Fuji,40
+Name an African city with over 1 million people,Cape Town,Fuji,40
+Name an African city with over 1 million people,Casablanca,Fuji,40
+Name an African city with over 1 million people,Durban,Fuji,40
+Name an African city with over 1 million people,Johannesburg,Fuji,40
+Name an African city with over 1 million people,Kinshasa,Fuji,40
+Name an African city with over 1 million people,Nairobi,Fuji,40
+Name an African city with over 1 million people,Abidjan,Mont Blanc,55
+Name an African city with over 1 million people,Accra,Mont Blanc,55
+Name an African city with over 1 million people,Alexandria,Mont Blanc,55
+Name an African city with over 1 million people,Algiers,Mont Blanc,55
+Name an African city with over 1 million people,Dakar,Mont Blanc,55
+Name an African city with over 1 million people,Dar es Salaam,Mont Blanc,55
+Name an African city with over 1 million people,Harare,Mont Blanc,55
+Name an African city with over 1 million people,Kampala,Mont Blanc,55
+Name an African city with over 1 million people,Khartoum,Mont Blanc,55
+Name an African city with over 1 million people,Luanda,Mont Blanc,55
+Name an African city with over 1 million people,Pretoria,Mont Blanc,55
+Name an African city with over 1 million people,Tripoli,Mont Blanc,55
+Name an African city with over 1 million people,Antananarivo,Kilimanjaro,70
+Name an African city with over 1 million people,Bamako,Kilimanjaro,70
+Name an African city with over 1 million people,Brazzaville,Kilimanjaro,70
+Name an African city with over 1 million people,Conakry,Kilimanjaro,70
+Name an African city with over 1 million people,Douala,Kilimanjaro,70
+Name an African city with over 1 million people,Ibadan,Kilimanjaro,70
+Name an African city with over 1 million people,Kano,Kilimanjaro,70
+Name an African city with over 1 million people,Lusaka,Kilimanjaro,70
+Name an African city with over 1 million people,Maputo,Kilimanjaro,70
+Name an African city with over 1 million people,Mogadishu,Kilimanjaro,70
+Name an African city with over 1 million people,Ouagadougou,Kilimanjaro,70
+Name an African city with over 1 million people,Port Harcourt,Kilimanjaro,70
+Name an African city with over 1 million people,Rabat,Kilimanjaro,70
+Name an African city with over 1 million people,Yaoundé,Kilimanjaro,70
+Name an African city with over 1 million people,Benin City,Aconcagua,85
+Name an African city with over 1 million people,Kaduna,Aconcagua,85
+Name an African city with over 1 million people,Kumasi,Aconcagua,85
+Name an African city with over 1 million people,Lubumbashi,Aconcagua,85
+Name an African city with over 1 million people,Maiduguri,Aconcagua,85
+Name an African city with over 1 million people,Giza,Everest,100
+Name an African city with over 1 million people,Omdurman,Everest,100
+"Name a city of over 1 million people in a European country, not a capital",Barcelona,Wycheproof,20
+"Name a city of over 1 million people in a European country, not a capital",Milan,Wycheproof,20
+"Name a city of over 1 million people in a European country, not a capital",Hamburg,Fuji,40
+"Name a city of over 1 million people in a European country, not a capital",Munich,Fuji,40
+"Name a city of over 1 million people in a European country, not a capital",Saint Petersburg,Fuji,40
+"Name a city of over 1 million people in a European country, not a capital",Kharkiv,Mont Blanc,55
+"Name a city of over 1 million people in a European country, not a capital",Odesa,Mont Blanc,55
+"Name a city of over 1 million people in a European country, not a capital",Volgograd,Mont Blanc,55
+"Name a city of over 1 million people in a European country, not a capital",Dnipro,Kilimanjaro,70
+"Name a city of over 1 million people in a European country, not a capital",Donetsk,Kilimanjaro,70
+"Name a city of over 1 million people in a European country, not a capital",Kazan,Kilimanjaro,70
+"Name a city of over 1 million people in a European country, not a capital",Nizhny Novgorod,Kilimanjaro,70
+"Name a city of over 1 million people in a European country, not a capital",Rostov-on-Don,Kilimanjaro,70
+"Name a city of over 1 million people in a European country, not a capital",Samara,Kilimanjaro,70
+"Name a city of over 1 million people in a European country, not a capital",Yekaterinburg,Kilimanjaro,70
+"Name a city of over 1 million people in a European country, not a capital",Chelyabinsk,Aconcagua,85
+"Name a city of over 1 million people in a European country, not a capital",Ufa,Aconcagua,85
+"Name a city of over 1 million people in a European country, not a capital",Novosibirsk,Everest,100
+"Name a city of over 1 million people in a European country, not a capital",Omsk,Everest,100
+"Name an Australian city with over 100,000 people",Melbourne,Wycheproof,20
+"Name an Australian city with over 100,000 people",Sydney,Wycheproof,20
+"Name an Australian city with over 100,000 people",Adelaide,Fuji,40
+"Name an Australian city with over 100,000 people",Brisbane,Fuji,40
+"Name an Australian city with over 100,000 people",Perth,Fuji,40
+"Name an Australian city with over 100,000 people",Canberra,Mont Blanc,55
+"Name an Australian city with over 100,000 people",Darwin,Mont Blanc,55
+"Name an Australian city with over 100,000 people",Gold Coast,Mont Blanc,55
+"Name an Australian city with over 100,000 people",Hobart,Mont Blanc,55
+"Name an Australian city with over 100,000 people",Cairns,Kilimanjaro,70
+"Name an Australian city with over 100,000 people",Geelong,Kilimanjaro,70
+"Name an Australian city with over 100,000 people","Newcastle, Australia",Kilimanjaro,70
+"Name an Australian city with over 100,000 people",Townsville,Kilimanjaro,70
+"Name an Australian city with over 100,000 people",Wollongong,Kilimanjaro,70
+"Name an Australian city with over 100,000 people",Bendigo,Aconcagua,85
+"Name an Australian city with over 100,000 people",Launceston,Aconcagua,85
+"Name an Australian city with over 100,000 people",Rockingham,Aconcagua,85
+"Name an Australian city with over 100,000 people",Toowoomba,Aconcagua,85
+"Name an Australian city with over 100,000 people",Logan City,Everest,100

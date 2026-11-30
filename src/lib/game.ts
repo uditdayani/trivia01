@@ -57,6 +57,8 @@ export type DayRow = {
   result: AnswerResult | null;
   /** wrong guesses made on this question, oldest first */
   tried: string[];
+  /** what an answer to this question is: "country", "city", "player" */
+  noun: string;
   topAnswers?: { name: string; n: number }[];
   /** up to 5 example answers per tier, revealed only after the whole puzzle is done */
   examples?: { tier: string; points: number; name: string }[];
@@ -117,6 +119,33 @@ export async function getDay(
   date: string,
   playerId: string | null,
 ): Promise<DayRow[]> {
+  const rows = await getDayRows(pack, date, playerId);
+  if (rows.length === 0) return rows;
+  const { data, error } = await db()
+    .from("prompts")
+    .select("id, answer_kind")
+    .in(
+      "id",
+      rows.map((r) => r.promptId),
+    );
+  if (error) fail(error);
+  const kinds = new Map(
+    (data as { id: number; answer_kind: string }[]).map((p) => [
+      Number(p.id),
+      p.answer_kind,
+    ]),
+  );
+  return rows.map((r) => ({
+    ...r,
+    noun: kinds.get(r.promptId) ?? PACKS[pack].noun,
+  }));
+}
+
+async function getDayRows(
+  pack: PackSlug,
+  date: string,
+  playerId: string | null,
+): Promise<DayRow[]> {
   if (!playerId) {
     const { data, error } = await db().rpc("todays_prompts", {
       p_pack_slug: pack,
@@ -130,6 +159,7 @@ export async function getDay(
       text: null,
       result: null,
       tried: [],
+      noun: PACKS[pack].noun,
     }));
   }
   const { data, error } = await db().rpc("player_day", {
@@ -144,6 +174,7 @@ export async function getDay(
     status: r.status,
     text: r.prompt_text,
     tried: r.tried ?? [],
+    noun: PACKS[pack].noun,
     result:
       r.status === "answered" || r.status === "late"
         ? {

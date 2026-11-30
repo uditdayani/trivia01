@@ -58,6 +58,31 @@
 | region | Name a country in West Africa | 16 | Ghana, Nigeria | Cape Verde |
 | region | Name a country in Western Asia (Middle East and Caucasus) | 17 | Iraq, Israel, Saudi Arabia, Syria | Georgia |
 
+## City questions
+
+| Theme | Prompt | Answers | Wycheproof (20) | Everest (100) |
+| --- | --- | --- | --- | --- |
+| capital-cities | Name a capital city in Europe | 46 | London, Berlin, Madrid, Rome, Paris | Nicosia |
+| capital-cities | Name a capital city in Africa | 59 | Cairo, Nairobi | Bloemfontein, Gitega |
+| capital-cities | Name a capital city in Asia | 48 | Beijing, Tokyo | Ankara, Baku, Tbilisi |
+| capital-cities | Name a capital city in the Americas | 36 | Mexico City, Ottawa, Washington D.C. | Sucre, Belmopan |
+| capital-cities | Name a capital city in South America | 13 | Buenos Aires, Brasília | Sucre |
+| capital-cities | Name a capital city south of the equator | 44 | Wellington, Canberra | Quito, Victoria |
+| capital-cities | Name a capital city that starts with B | 26 | Beijing, Berlin | Bloemfontein, Belmopan |
+| capital-cities | Name a capital city that starts with M | 19 | Moscow, Madrid | Mbabane |
+| capital-cities | Name a capital city that starts with S | 17 | Seoul, Stockholm | South Tarawa, St. George's |
+| capital-cities | Name a capital city with two or more words in its name | 30 | Buenos Aires, Mexico City | City of San Marino |
+| capital-cities | Name a capital city that isn't its country's biggest city | 44 | Washington D.C., Canberra | Valletta, Vaduz, City of San Marino |
+| capital-cities | Name a capital city that shares its name with its country, like Mexico City | 14 | Mexico City, Singapore | Tunis, Bissau |
+| cities | Name an Indian city with over 1 million people | 36 | Mumbai, Delhi | Pimpri-Chinchwad, Kalyan, Dombivli |
+| cities | Name a US city with over 1 million people | 10 | New York City, Los Angeles | San Jose, United States |
+| cities | Name a Brazilian city with over 1 million people | 15 | São Paulo, Rio de Janeiro | Guarulhos, Nova Iguaçu |
+| cities | Name a Japanese city with over 1 million people | 12 | Tokyo, Osaka | Kawasaki, Saitama |
+| cities | Name a German city with over 500,000 people | 13 | Berlin, Munich | Duisburg |
+| cities | Name an African city with over 1 million people | 42 | Lagos, Cairo | Giza, Omdurman |
+| cities | Name a city of over 1 million people in a European country, not a capital | 19 | Barcelona, Milan | Novosibirsk, Omsk |
+| cities | Name an Australian city with over 100,000 people | 19 | Sydney, Melbourne | Logan City |
+
 ## Dropped
 
 - Name a country where Portuguese is an official language (9 answers)
@@ -169,3 +194,43 @@
 **Name a country whose capital starts with T** (10): Japan (20), Iran (20), Libya (40), Georgia (40), Tunisia (40), Estonia (40), Albania (40), Uzbekistan (55), Honduras (70), Bhutan (100)
 
 **Name a country whose capital starts with N** (10): India (20), Kenya (20), Cyprus (40), Bahamas (40), Niger (40), Chad (55), Mauritania (55), Myanmar (70), Tonga (70), Palau (100)
+
+**Name a capital city in Europe** (46): London (20), Paris (20), Rome (20), Berlin (20), Madrid (20), Moscow (40), Dublin (40), Amsterdam (40), Brussels (40), Vienna (40), Athens (40), Stockholm (40), Copenhagen (40), Prague (40), Lisbon (40), Oslo (40), Warsaw (55), Monaco (55), Luxembourg (55), Budapest (55), Kyiv (55), Vatican City (55), Helsinki (55), Bucharest (55), Bern (55), Reykjavik (55), Sofia (70), The Hague (70), Belgrade (70), Minsk (70), Sarajevo (70), Riga (70), Zagreb (70), Vilnius (70), Tallinn (70), Bratislava (70), Ljubljana (70), Tirana (70), Valletta (70), City of San Marino (85), Skopje (85), Andorra la Vella (85), Chișinău (85), Podgorica (85), Vaduz (85), Nicosia (100)
+
+**Name a capital city in Africa** (59): Cairo (20), Nairobi (20), Cape Town (40), Pretoria (40), Tripoli (40), Abuja (40), Accra (40), Algiers (40), Tunis (40), Khartoum (40), Dakar (40), Kinshasa (40), Addis Ababa (40), Rabat (40), Harare (55), Kampala (55), Mogadishu (55), Juba (55), Lusaka (55), Kigali (55), Bamako (55), Abidjan (55), Luanda (55), Maputo (55), Windhoek (55), Gaborone (55), Asmara (55), Antananarivo (55), Dodoma (55), Yamoussoukro (55), Port Louis (70), Victoria (70), Porto-Novo (70), Freetown (70), Monrovia (70), Djibouti (70), Bissau (70), Brazzaville (70), Ouagadougou (70), Conakry (70), Bangui (70), Lilongwe (70), Niamey (70), Cotonou (70), Maseru (70), Lomé (70), Libreville (70), Banjul (70), Yaoundé (70), Nouakchott (70), N'Djamena (70), Malabo (70), Mbabane (70), Praia (85), Moroni (85), São Tomé (85), Lobamba (85), Bloemfontein (100), Gitega (100)
+
+**Name a capital city in Asia** (48): Tokyo (20), Beijing (20), Seoul (40), Singapore (40), New Delhi (40), Manila (40), Bangkok (40), Jakarta (40), Baghdad (40), Tehran (40), Kabul (40), Hanoi (40), Abu Dhabi (40), Islamabad (40), Dhaka (40), Doha (40), Kuala Lumpur (40), Riyadh (40), Kathmandu (40), Malé (55), Jerusalem (55), Kuwait City (55), Damascus (55), Beirut (55), Colombo (55), Pyongyang (55), Amman (55), Sana'a (55), Muscat (55), Astana (55), Yerevan (55), Phnom Penh (55), Tashkent (55), Manama (55), Ulan Bator (55), Thimphu (55), Bishkek (70), Dili (70), Vientiane (70), Dushanbe (70), Putrajaya (70), Ashgabat (70), Naypyidaw (70), Bandar Seri Begawan (70), Ramallah (85), Ankara (100), Baku (100), Tbilisi (100)
+
+**Name a capital city in the Americas** (36): Washington D.C. (20), Mexico City (20), Ottawa (20), Santiago (40), Lima (40), Havana (40), Caracas (40), Buenos Aires (40), Bogotá (40), Brasília (40), Port-au-Prince (55), Panama City (55), Kingston (55), Guatemala City (55), San José (55), Nassau (55), La Paz (55), Santo Domingo (55), Quito (55), Montevideo (55), Asunción (55), Port of Spain (70), San Salvador (70), Georgetown (70), Managua (70), Tegucigalpa (70), Bridgetown (70), Paramaribo (70), Saint John's (85), St. George's (85), Kingstown (85), Roseau (85), Castries (85), Basseterre (85), Sucre (100), Belmopan (100)
+
+**Name a capital city in South America** (13): Buenos Aires (20), Brasília (20), Santiago (40), Lima (40), Bogotá (40), Caracas (55), Quito (55), Montevideo (55), La Paz (70), Asunción (70), Georgetown (85), Paramaribo (85), Sucre (100)
+
+**Name a capital city south of the equator** (44): Wellington (20), Canberra (20), Cape Town (40), Jakarta (40), Santiago (40), Lima (40), Nairobi (40), Pretoria (40), Buenos Aires (40), Brasília (40), Harare (55), La Paz (55), Montevideo (55), Kinshasa (55), Lusaka (55), Port Moresby (55), Suva (55), Luanda (55), Maputo (55), Windhoek (55), Gaborone (55), Antananarivo (55), Asunción (55), Port Louis (70), Port Vila (70), Kigali (70), Bloemfontein (70), Sucre (70), Dili (70), Brazzaville (70), Apia (70), Lilongwe (70), Honiara (70), Maseru (70), Dodoma (70), Mbabane (70), Nuku'alofa (70), Moroni (85), Funafuti (85), Gitega (85), Lobamba (85), Yaren (85), Victoria (100), Quito (100)
+
+**Name a capital city that starts with B** (26): Berlin (20), Beijing (20), Brussels (40), Bangkok (40), Baghdad (40), Budapest (40), Buenos Aires (40), Bern (40), Beirut (55), Belgrade (55), Bucharest (55), Bratislava (55), Bogotá (55), Brasília (55), Baku (70), Bissau (70), Bamako (70), Bishkek (70), Brazzaville (70), Bridgetown (70), Bangui (70), Banjul (85), Basseterre (85), Bandar Seri Begawan (85), Bloemfontein (100), Belmopan (100)
+
+**Name a capital city that starts with M** (19): Moscow (20), Madrid (20), Mexico City (40), Manila (40), Montevideo (40), Monaco (55), Minsk (55), Muscat (55), Mogadishu (55), Managua (55), Maputo (55), Malé (70), Monrovia (70), Manama (70), Maseru (70), Malabo (70), Moroni (85), Majuro (85), Mbabane (100)
+
+**Name a capital city that starts with S** (17): Seoul (20), Stockholm (20), Singapore (40), Sofia (40), Santiago (40), San José (40), San Salvador (55), Sarajevo (55), Santo Domingo (55), Skopje (55), Sana'a (70), Sucre (70), Suva (70), Saint John's (85), São Tomé (85), St. George's (100), South Tarawa (100)
+
+**Name a capital city with two or more words in its name** (30): Mexico City (20), Buenos Aires (20), Washington D.C. (40), New Delhi (40), Cape Town (40), Panama City (40), Abu Dhabi (40), Kuala Lumpur (40), San Salvador (55), Kuwait City (55), Guatemala City (55), San José (55), Vatican City (55), La Paz (55), Santo Domingo (55), Addis Ababa (55), Phnom Penh (55), Port Louis (70), Port of Spain (70), The Hague (70), Port Vila (70), Port Moresby (70), Ulan Bator (70), Bandar Seri Begawan (70), Saint John's (85), St. George's (85), Andorra la Vella (85), South Tarawa (85), São Tomé (85), City of San Marino (100)
+
+**Name a capital city that isn't its country's biggest city** (44): Washington D.C. (20), Canberra (20), Ottawa (40), Wellington (40), Ankara (40), Islamabad (40), Abuja (40), Bern (40), Brasília (40), New Delhi (55), Beijing (55), The Hague (55), Hanoi (55), Pretoria (55), Abu Dhabi (55), Quito (55), Astana (55), Rabat (55), Naypyidaw (55), Port of Spain (70), Manila (70), Damascus (70), La Paz (70), Porto-Novo (70), Bloemfontein (70), Sucre (70), Putrajaya (70), Yaoundé (70), Malabo (70), Dodoma (70), Belmopan (70), Yamoussoukro (70), Kuwait City (85), Ramallah (85), Banjul (85), Mbabane (85), Gitega (85), Lobamba (85), Yaren (85), Ngerulmud (85), Palikir (85), City of San Marino (100), Valletta (100), Vaduz (100)
+
+**Name a capital city that shares its name with its country, like Mexico City** (14): Mexico City (20), Singapore (20), Panama City (40), Kuwait City (40), Monaco (40), Guatemala City (40), Luxembourg (40), Vatican City (40), City of San Marino (55), Djibouti (55), Andorra la Vella (55), São Tomé (70), Tunis (100), Bissau (100)
+
+**Name an Indian city with over 1 million people** (36): Delhi (20), Mumbai (20), Bengaluru (40), Kolkata (40), Chennai (40), Hyderabad (40), Pune (55), Jaipur (55), Lucknow (55), Ahmedabad (55), Surat (55), Varanasi (70), Agra (70), Patna (70), Nagpur (70), Bhopal (70), Amritsar (70), Indore (70), Kanpur (70), Vadodara (70), Ludhiana (70), Visakhapatnam (70), Nashik (70), Thane (85), Navi Mumbai (85), Prayagraj (85), Meerut (85), Ghaziabad (85), Faridabad (85), Rajkot (85), Howrah (85), Aurangabad (85), Jabalpur (85), Kalyan (100), Pimpri-Chinchwad (100), Dombivli (100)
+
+**Name a US city with over 1 million people** (10): New York City (20), Los Angeles (20), Chicago (40), Houston (40), Philadelphia (55), Dallas (55), Phoenix (55), San Diego (70), San Antonio (70), San Jose, United States (100)
+
+**Name a Brazilian city with over 1 million people** (15): Rio de Janeiro (20), São Paulo (20), Salvador (40), Brasília (40), Recife (55), Porto Alegre (55), Fortaleza (55), Curitiba (55), Belo Horizonte (55), Manaus (55), Belém (70), Goiânia (70), Campinas (85), Guarulhos (100), Nova Iguaçu (100)
+
+**Name a Japanese city with over 1 million people** (12): Tokyo (20), Osaka (20), Kyoto (40), Hiroshima (40), Yokohama (40), Kobe (55), Nagoya (55), Sapporo (55), Fukuoka (70), Sendai (70), Kawasaki (100), Saitama (100)
+
+**Name a German city with over 500,000 people** (13): Berlin (20), Munich (20), Hamburg (40), Frankfurt (40), Cologne (40), Dortmund (55), Stuttgart (55), Düsseldorf (55), Hanover (70), Leipzig (70), Bremen (70), Essen (70), Duisburg (100)
+
+**Name an African city with over 1 million people** (42): Cairo (20), Lagos (20), Cape Town (40), Johannesburg (40), Nairobi (40), Durban (40), Casablanca (40), Kinshasa (40), Addis Ababa (40), Alexandria (55), Harare (55), Pretoria (55), Tripoli (55), Accra (55), Algiers (55), Khartoum (55), Dakar (55), Kampala (55), Dar es Salaam (55), Abidjan (55), Luanda (55), Port Harcourt (70), Kano (70), Mogadishu (70), Ibadan (70), Lusaka (70), Rabat (70), Bamako (70), Maputo (70), Brazzaville (70), Ouagadougou (70), Conakry (70), Antananarivo (70), Douala (70), Yaoundé (70), Benin City (85), Kaduna (85), Maiduguri (85), Kumasi (85), Lubumbashi (85), Giza (100), Omdurman (100)
+
+**Name a city of over 1 million people in a European country, not a capital** (19): Barcelona (20), Milan (20), Munich (40), Saint Petersburg (40), Hamburg (40), Odesa (55), Kharkiv (55), Volgograd (55), Donetsk (70), Kazan (70), Rostov-on-Don (70), Samara (70), Dnipro (70), Yekaterinburg (70), Nizhny Novgorod (70), Ufa (85), Chelyabinsk (85), Novosibirsk (100), Omsk (100)
+
+**Name an Australian city with over 100,000 people** (19): Sydney (20), Melbourne (20), Adelaide (40), Brisbane (40), Perth (40), Gold Coast (55), Darwin (55), Canberra (55), Hobart (55), Newcastle, Australia (70), Cairns (70), Geelong (70), Townsville (70), Wollongong (70), Toowoomba (85), Bendigo (85), Rockingham (85), Launceston (85), Logan City (100)

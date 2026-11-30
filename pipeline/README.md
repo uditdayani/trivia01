@@ -5,6 +5,7 @@ Builds pack content and writes SQL you run in the Supabase SQL editor.
 | Step | Command | Output |
 | --- | --- | --- |
 | Refresh raw data (optional) | `python pipeline/refresh_sources.py` | `pipeline/data/*.json` |
+| Refresh city data (optional) | `python pipeline/refresh_cities.py` | `pipeline/data/cities.json`, `pipeline/data/top_places.json` |
 | Build Geography | `python pipeline/build_geography.py` | `supabase/data/geography.sql`, `pipeline/out/geography_prompts.md` |
 | Refresh IPL data (after a season) | `python pipeline/refresh_cricket.py` | `pipeline/data/ipl_json.zip` |
 | Build Cricket (IPL) | `python pipeline/build_cricket.py` | `supabase/data/cricket.sql`, `pipeline/out/cricket_prompts.md`, `pipeline/out/cricket_tiers_review.csv` |
@@ -33,6 +34,13 @@ Python 3.10+. `pip install -r pipeline/requirements.txt` (wordfreq).
   edit it, rerun the build, and check `out/geography_tiers_review.csv`.
 - The build refuses a tiers file with a misspelt or wrong country, a country listed
   twice, a question with no obvious answer, or a question without 1 to 3 Everest answers.
+- **City questions** (in `cities.py`) are mixed into the same Geography days.
+  City names come from GeoNames; `cities.py` holds the hand fixes: old and local
+  names players type (Bombay, Kiev, Saigon), boroughs that GeoNames lists as separate places, bad population
+  figures, and capitals GeoNames lacks. The build stops if a hand fix names a
+  city that isn't in the data. Population questions use city-limits figures, so
+  thresholds are kept to where those figures are reliable (no China question).
+  A country typed into a city question is rejected, and the other way round.
 - Real player data never changes points during a day. It can be used later to
   adjust `OVERRIDES` or the tier gaps before a question is reused.
 
@@ -40,13 +48,17 @@ Python 3.10+. `pip install -r pipeline/requirements.txt` (wordfreq).
 
 - Country data: [mledoze/countries](https://github.com/mledoze/countries) via the
   `world-countries` npm package, ODbL 1.0. Attribution is shown in the app footer.
+- City data: [GeoNames](https://www.geonames.org) via the `all-the-cities` npm
+  package, CC BY 4.0. Attribution is shown in the app footer.
 - Tie-break familiarity: [wordfreq](https://github.com/rspeer/wordfreq) by Robyn Speer,
   code Apache-2.0, data CC BY-SA 4.0.
 
 ## Tests
 
 `supabase/tests/match_answer_test.sql` checks typos, alternative names and
-wrong-country cases against the loaded data. Run it in the SQL editor; it ends
+wrong-country cases against the loaded data; `city_names_test.sql` does the
+same for city questions (old names, shared names like San Jose, typos, and a
+country typed into a city question). Run it in the SQL editor; it ends
 with "all N cases passed" or stops at the first failure.
 
 ## Cricket (IPL)

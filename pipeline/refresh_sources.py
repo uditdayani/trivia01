@@ -20,7 +20,7 @@ WORLD_COUNTRIES_VERSION = "5.1.0"
 DATA = Path(__file__).parent / "data"
 
 KEEP = (
-    "name", "cca3", "altSpellings", "unMember", "independent", "region", "subregion",
+    "name", "cca2", "cca3", "altSpellings", "unMember", "independent", "region", "subregion",
     "languages", "currencies", "landlocked", "borders", "area", "capital",
 )
 

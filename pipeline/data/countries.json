@@ -14,6 +14,7 @@
     }
    }
   },
+  "cca2": "AW",
   "cca3": "ABW",
   "altSpellings": [
    "AW"
@@ -58,6 +59,7 @@
     }
    }
   },
+  "cca2": "AF",
   "cca3": "AFG",
   "altSpellings": [
    "AF",
@@ -103,6 +105,7 @@
     }
    }
   },
+  "cca2": "AO",
   "cca3": "AGO",
   "altSpellings": [
    "AO",
@@ -145,6 +148,7 @@
     }
    }
   },
+  "cca2": "AI",
   "cca3": "AIA",
   "altSpellings": [
    "AI"
@@ -180,6 +184,7 @@
     }
    }
   },
+  "cca2": "AX",
   "cca3": "ALA",
   "altSpellings": [
    "AX",
@@ -218,6 +223,7 @@
     }
    }
   },
+  "cca2": "AL",
   "cca3": "ALB",
   "altSpellings": [
    "AL",
@@ -261,6 +267,7 @@
     }
    }
   },
+  "cca2": "AD",
   "cca3": "AND",
   "altSpellings": [
    "AD",
@@ -301,6 +308,7 @@
     }
    }
   },
+  "cca2": "AE",
   "cca3": "ARE",
   "altSpellings": [
    "AE",
@@ -345,6 +353,7 @@
     }
    }
   },
+  "cca2": "AR",
   "cca3": "ARG",
   "altSpellings": [
    "AR",
@@ -389,6 +398,7 @@
     }
    }
   },
+  "cca2": "AM",
   "cca3": "ARM",
   "altSpellings": [
    "AM",
@@ -436,6 +446,7 @@
     }
    }
   },
+  "cca2": "AS",
   "cca3": "ASM",
   "altSpellings": [
    "AS",
@@ -470,6 +481,7 @@
    "official": "Antarctica",
    "native": {}
   },
+  "cca2": "AQ",
   "cca3": "ATA",
   "altSpellings": [
    "AQ"
@@ -496,6 +508,7 @@
     }
    }
   },
+  "cca2": "TF",
   "cca3": "ATF",
   "altSpellings": [
    "TF",
@@ -532,6 +545,7 @@
     }
    }
   },
+  "cca2": "AG",
   "cca3": "ATG",
   "altSpellings": [
    "AG"
@@ -567,6 +581,7 @@
     }
    }
   },
+  "cca2": "AU",
   "cca3": "AUS",
   "altSpellings": [
    "AU"
@@ -602,6 +617,7 @@
     }
    }
   },
+  "cca2": "AT",
   "cca3": "AUT",
   "altSpellings": [
    "AT",
@@ -652,6 +668,7 @@
     }
    }
   },
+  "cca2": "AZ",
   "cca3": "AZE",
   "altSpellings": [
    "AZ",
@@ -700,6 +717,7 @@
     }
    }
   },
+  "cca2": "BI",
   "cca3": "BDI",
   "altSpellings": [
    "BI",
@@ -751,6 +769,7 @@
     }
    }
   },
+  "cca2": "BE",
   "cca3": "BEL",
   "altSpellings": [
    "BE",
@@ -801,6 +820,7 @@
     }
    }
   },
+  "cca2": "BJ",
   "cca3": "BEN",
   "altSpellings": [
    "BJ",
@@ -843,6 +863,7 @@
     }
    }
   },
+  "cca2": "BF",
   "cca3": "BFA",
   "altSpellings": [
    "BF"
@@ -885,6 +906,7 @@
     }
    }
   },
+  "cca2": "BD",
   "cca3": "BGD",
   "altSpellings": [
    "BD",
@@ -925,6 +947,7 @@
     }
    }
   },
+  "cca2": "BG",
   "cca3": "BGR",
   "altSpellings": [
    "BG",
@@ -968,6 +991,7 @@
     }
    }
   },
+  "cca2": "BH",
   "cca3": "BHR",
   "altSpellings": [
    "BH",
@@ -1005,6 +1029,7 @@
     }
    }
   },
+  "cca2": "BS",
   "cca3": "BHS",
   "altSpellings": [
    "BS",
@@ -1053,6 +1078,7 @@
     }
    }
   },
+  "cca2": "BA",
   "cca3": "BIH",
   "altSpellings": [
    "BA",
@@ -1096,6 +1122,7 @@
     }
    }
   },
+  "cca2": "BL",
   "cca3": "BLM",
   "altSpellings": [
    "BL",
@@ -1134,6 +1161,7 @@
     }
    }
   },
+  "cca2": "SH",
   "cca3": "SHN",
   "altSpellings": [
    "Saint Helena",
@@ -1178,6 +1206,7 @@
     }
    }
   },
+  "cca2": "BY",
   "cca3": "BLR",
   "altSpellings": [
    "BY",
@@ -1232,6 +1261,7 @@
     }
    }
   },
+  "cca2": "BZ",
   "cca3": "BLZ",
   "altSpellings": [
    "BZ"
@@ -1272,6 +1302,7 @@
     }
    }
   },
+  "cca2": "BM",
   "cca3": "BMU",
   "altSpellings": [
    "BM",
@@ -1322,6 +1353,7 @@
     }
    }
   },
+  "cca2": "BO",
   "cca3": "BOL",
   "altSpellings": [
    "BO",
@@ -1378,6 +1410,7 @@
     }
    }
   },
+  "cca2": "BQ",
   "cca3": "BES",
   "altSpellings": [
    "BES islands",
@@ -1418,6 +1451,7 @@
     }
    }
   },
+  "cca2": "BR",
   "cca3": "BRA",
   "altSpellings": [
    "BR",
@@ -1467,6 +1501,7 @@
     }
    }
   },
+  "cca2": "BB",
   "cca3": "BRB",
   "altSpellings": [
    "BB"
@@ -1502,6 +1537,7 @@
     }
    }
   },
+  "cca2": "BN",
   "cca3": "BRN",
   "altSpellings": [
    "BN",
@@ -1546,6 +1582,7 @@
     }
    }
   },
+  "cca2": "BT",
   "cca3": "BTN",
   "altSpellings": [
    "BT",
@@ -1589,6 +1626,7 @@
     }
    }
   },
+  "cca2": "BV",
   "cca3": "BVT",
   "altSpellings": [
    "BV",
@@ -1623,6 +1661,7 @@
     }
    }
   },
+  "cca2": "BW",
   "cca3": "BWA",
   "altSpellings": [
    "BW",
@@ -1670,6 +1709,7 @@
     }
    }
   },
+  "cca2": "CF",
   "cca3": "CAF",
   "altSpellings": [
    "CF",
@@ -1719,6 +1759,7 @@
     }
    }
   },
+  "cca2": "CA",
   "cca3": "CAN",
   "altSpellings": [
    "CA"
@@ -1757,6 +1798,7 @@
     }
    }
   },
+  "cca2": "CC",
   "cca3": "CCK",
   "altSpellings": [
    "CC",
@@ -1806,6 +1848,7 @@
     }
    }
   },
+  "cca2": "CH",
   "cca3": "CHE",
   "altSpellings": [
    "CH",
@@ -1855,6 +1898,7 @@
     }
    }
   },
+  "cca2": "CL",
   "cca3": "CHL",
   "altSpellings": [
    "CL",
@@ -1896,6 +1940,7 @@
     }
    }
   },
+  "cca2": "CN",
   "cca3": "CHN",
   "altSpellings": [
    "CN",
@@ -1954,6 +1999,7 @@
     }
    }
   },
+  "cca2": "CI",
   "cca3": "CIV",
   "altSpellings": [
    "CI",
@@ -2004,6 +2050,7 @@
     }
    }
   },
+  "cca2": "CM",
   "cca3": "CMR",
   "altSpellings": [
    "CM",
@@ -2065,6 +2112,7 @@
     }
    }
   },
+  "cca2": "CD",
   "cca3": "COD",
   "altSpellings": [
    "CD",
@@ -2127,6 +2175,7 @@
     }
    }
   },
+  "cca2": "CG",
   "cca3": "COG",
   "altSpellings": [
    "CG",
@@ -2176,6 +2225,7 @@
     }
    }
   },
+  "cca2": "CK",
   "cca3": "COK",
   "altSpellings": [
    "CK",
@@ -2217,6 +2267,7 @@
     }
    }
   },
+  "cca2": "CO",
   "cca3": "COL",
   "altSpellings": [
    "CO",
@@ -2268,6 +2319,7 @@
     }
    }
   },
+  "cca2": "KM",
   "cca3": "COM",
   "altSpellings": [
    "KM",
@@ -2309,6 +2361,7 @@
     }
    }
   },
+  "cca2": "CV",
   "cca3": "CPV",
   "altSpellings": [
    "CV",
@@ -2346,6 +2399,7 @@
     }
    }
   },
+  "cca2": "CR",
   "cca3": "CRI",
   "altSpellings": [
    "CR",
@@ -2386,6 +2440,7 @@
     }
    }
   },
+  "cca2": "CU",
   "cca3": "CUB",
   "altSpellings": [
    "CU",
@@ -2435,6 +2490,7 @@
     }
    }
   },
+  "cca2": "CW",
   "cca3": "CUW",
   "altSpellings": [
    "CW",
@@ -2477,6 +2533,7 @@
     }
    }
   },
+  "cca2": "CX",
   "cca3": "CXR",
   "altSpellings": [
    "CX",
@@ -2513,6 +2570,7 @@
     }
    }
   },
+  "cca2": "KY",
   "cca3": "CYM",
   "altSpellings": [
    "KY"
@@ -2552,6 +2610,7 @@
     }
    }
   },
+  "cca2": "CY",
   "cca3": "CYP",
   "altSpellings": [
    "CY",
@@ -2597,6 +2656,7 @@
     }
    }
   },
+  "cca2": "CZ",
   "cca3": "CZE",
   "altSpellings": [
    "CZ",
@@ -2640,6 +2700,7 @@
     }
    }
   },
+  "cca2": "DE",
   "cca3": "DEU",
   "altSpellings": [
    "DE",
@@ -2691,6 +2752,7 @@
     }
    }
   },
+  "cca2": "DJ",
   "cca3": "DJI",
   "altSpellings": [
    "DJ",
@@ -2737,6 +2799,7 @@
     }
    }
   },
+  "cca2": "DM",
   "cca3": "DMA",
   "altSpellings": [
    "DM",
@@ -2775,6 +2838,7 @@
     }
    }
   },
+  "cca2": "DK",
   "cca3": "DNK",
   "altSpellings": [
    "DK",
@@ -2815,6 +2879,7 @@
     }
    }
   },
+  "cca2": "DO",
   "cca3": "DOM",
   "altSpellings": [
    "DO"
@@ -2852,6 +2917,7 @@
     }
    }
   },
+  "cca2": "DZ",
   "cca3": "DZA",
   "altSpellings": [
    "DZ",
@@ -2897,6 +2963,7 @@
     }
    }
   },
+  "cca2": "EC",
   "cca3": "ECU",
   "altSpellings": [
    "EC",
@@ -2937,6 +3004,7 @@
     }
    }
   },
+  "cca2": "EG",
   "cca3": "EGY",
   "altSpellings": [
    "EG",
@@ -2986,6 +3054,7 @@
     }
    }
   },
+  "cca2": "ER",
   "cca3": "ERI",
   "altSpellings": [
    "ER",
@@ -3040,6 +3109,7 @@
     }
    }
   },
+  "cca2": "EH",
   "cca3": "ESH",
   "altSpellings": [
    "EH",
@@ -3090,6 +3160,7 @@
     }
    }
   },
+  "cca2": "ES",
   "cca3": "ESP",
   "altSpellings": [
    "ES",
@@ -3133,6 +3204,7 @@
     }
    }
   },
+  "cca2": "EE",
   "cca3": "EST",
   "altSpellings": [
    "EE",
@@ -3174,6 +3246,7 @@
     }
    }
   },
+  "cca2": "ET",
   "cca3": "ETH",
   "altSpellings": [
    "ET",
@@ -3223,6 +3296,7 @@
     }
    }
   },
+  "cca2": "FI",
   "cca3": "FIN",
   "altSpellings": [
    "FI",
@@ -3275,6 +3349,7 @@
     }
    }
   },
+  "cca2": "FJ",
   "cca3": "FJI",
   "altSpellings": [
    "FJ",
@@ -3316,6 +3391,7 @@
     }
    }
   },
+  "cca2": "FK",
   "cca3": "FLK",
   "altSpellings": [
    "FK",
@@ -3353,6 +3429,7 @@
     }
    }
   },
+  "cca2": "FR",
   "cca3": "FRA",
   "altSpellings": [
    "FR",
@@ -3403,6 +3480,7 @@
     }
    }
   },
+  "cca2": "FO",
   "cca3": "FRO",
   "altSpellings": [
    "FO",
@@ -3446,6 +3524,7 @@
     }
    }
   },
+  "cca2": "FM",
   "cca3": "FSM",
   "altSpellings": [
    "FM",
@@ -3478,6 +3557,7 @@
     }
    }
   },
+  "cca2": "GA",
   "cca3": "GAB",
   "altSpellings": [
    "GA",
@@ -3519,6 +3599,7 @@
     }
    }
   },
+  "cca2": "GB",
   "cca3": "GBR",
   "altSpellings": [
    "GB",
@@ -3558,6 +3639,7 @@
     }
    }
   },
+  "cca2": "GE",
   "cca3": "GEO",
   "altSpellings": [
    "GE",
@@ -3607,6 +3689,7 @@
     }
    }
   },
+  "cca2": "GG",
   "cca3": "GGY",
   "altSpellings": [
    "GG",
@@ -3650,6 +3733,7 @@
     }
    }
   },
+  "cca2": "GH",
   "cca3": "GHA",
   "altSpellings": [
    "GH"
@@ -3689,6 +3773,7 @@
     }
    }
   },
+  "cca2": "GI",
   "cca3": "GIB",
   "altSpellings": [
    "GI"
@@ -3726,6 +3811,7 @@
     }
    }
   },
+  "cca2": "GN",
   "cca3": "GIN",
   "altSpellings": [
    "GN",
@@ -3770,6 +3856,7 @@
     }
    }
   },
+  "cca2": "GP",
   "cca3": "GLP",
   "altSpellings": [
    "GP",
@@ -3806,6 +3893,7 @@
     }
    }
   },
+  "cca2": "GM",
   "cca3": "GMB",
   "altSpellings": [
    "GM",
@@ -3848,6 +3936,7 @@
     }
    }
   },
+  "cca2": "GW",
   "cca3": "GNB",
   "altSpellings": [
    "GW",
@@ -3897,6 +3986,7 @@
     }
    }
   },
+  "cca2": "GQ",
   "cca3": "GNQ",
   "altSpellings": [
    "GQ",
@@ -3941,6 +4031,7 @@
     }
    }
   },
+  "cca2": "GR",
   "cca3": "GRC",
   "altSpellings": [
    "GR",
@@ -3984,6 +4075,7 @@
     }
    }
   },
+  "cca2": "GD",
   "cca3": "GRD",
   "altSpellings": [
    "GD"
@@ -4019,6 +4111,7 @@
     }
    }
   },
+  "cca2": "GL",
   "cca3": "GRL",
   "altSpellings": [
    "GL",
@@ -4055,6 +4148,7 @@
     }
    }
   },
+  "cca2": "GT",
   "cca3": "GTM",
   "altSpellings": [
    "GT"
@@ -4095,6 +4189,7 @@
     }
    }
   },
+  "cca2": "GF",
   "cca3": "GUF",
   "altSpellings": [
    "GF",
@@ -4143,6 +4238,7 @@
     }
    }
   },
+  "cca2": "GU",
   "cca3": "GUM",
   "altSpellings": [
    "GU",
@@ -4181,6 +4277,7 @@
     }
    }
   },
+  "cca2": "GY",
   "cca3": "GUY",
   "altSpellings": [
    "GY",
@@ -4225,6 +4322,7 @@
     }
    }
   },
+  "cca2": "HK",
   "cca3": "HKG",
   "altSpellings": [
    "HK"
@@ -4263,6 +4361,7 @@
     }
    }
   },
+  "cca2": "HM",
   "cca3": "HMD",
   "altSpellings": [
    "HM",
@@ -4292,6 +4391,7 @@
     }
    }
   },
+  "cca2": "HN",
   "cca3": "HND",
   "altSpellings": [
    "HN",
@@ -4333,6 +4433,7 @@
     }
    }
   },
+  "cca2": "HR",
   "cca3": "HRV",
   "altSpellings": [
    "HR",
@@ -4381,6 +4482,7 @@
     }
    }
   },
+  "cca2": "HT",
   "cca3": "HTI",
   "altSpellings": [
    "HT",
@@ -4422,6 +4524,7 @@
     }
    }
   },
+  "cca2": "HU",
   "cca3": "HUN",
   "altSpellings": [
    "HU"
@@ -4465,6 +4568,7 @@
     }
    }
   },
+  "cca2": "ID",
   "cca3": "IDN",
   "altSpellings": [
    "ID",
@@ -4510,6 +4614,7 @@
     }
    }
   },
+  "cca2": "IM",
   "cca3": "IMN",
   "altSpellings": [
    "IM",
@@ -4561,6 +4666,7 @@
     }
    }
   },
+  "cca2": "IN",
   "cca3": "IND",
   "altSpellings": [
    "IN",
@@ -4609,6 +4715,7 @@
     }
    }
   },
+  "cca2": "IO",
   "cca3": "IOT",
   "altSpellings": [
    "IO"
@@ -4648,6 +4755,7 @@
     }
    }
   },
+  "cca2": "IE",
   "cca3": "IRL",
   "altSpellings": [
    "IE",
@@ -4689,6 +4797,7 @@
     }
    }
   },
+  "cca2": "IR",
   "cca3": "IRN",
   "altSpellings": [
    "IR",
@@ -4743,6 +4852,7 @@
     }
    }
   },
+  "cca2": "IQ",
   "cca3": "IRQ",
   "altSpellings": [
    "IQ",
@@ -4789,6 +4899,7 @@
     }
    }
   },
+  "cca2": "IS",
   "cca3": "ISL",
   "altSpellings": [
    "IS",
@@ -4831,6 +4942,7 @@
     }
    }
   },
+  "cca2": "IL",
   "cca3": "ISR",
   "altSpellings": [
    "IL",
@@ -4875,6 +4987,7 @@
     }
    }
   },
+  "cca2": "IT",
   "cca3": "ITA",
   "altSpellings": [
    "IT",
@@ -4923,6 +5036,7 @@
     }
    }
   },
+  "cca2": "JM",
   "cca3": "JAM",
   "altSpellings": [
    "JM"
@@ -4967,6 +5081,7 @@
     }
    }
   },
+  "cca2": "JE",
   "cca3": "JEY",
   "altSpellings": [
    "JE",
@@ -5011,6 +5126,7 @@
     }
    }
   },
+  "cca2": "JO",
   "cca3": "JOR",
   "altSpellings": [
    "JO",
@@ -5054,6 +5170,7 @@
     }
    }
   },
+  "cca2": "JP",
   "cca3": "JPN",
   "altSpellings": [
    "JP",
@@ -5095,6 +5212,7 @@
     }
    }
   },
+  "cca2": "KZ",
   "cca3": "KAZ",
   "altSpellings": [
    "KZ",
@@ -5148,6 +5266,7 @@
     }
    }
   },
+  "cca2": "KE",
   "cca3": "KEN",
   "altSpellings": [
    "KE",
@@ -5196,6 +5315,7 @@
     }
    }
   },
+  "cca2": "KG",
   "cca3": "KGZ",
   "altSpellings": [
    "KG",
@@ -5241,6 +5361,7 @@
     }
    }
   },
+  "cca2": "KH",
   "cca3": "KHM",
   "altSpellings": [
    "KH",
@@ -5289,6 +5410,7 @@
     }
    }
   },
+  "cca2": "KI",
   "cca3": "KIR",
   "altSpellings": [
    "KI",
@@ -5331,6 +5453,7 @@
     }
    }
   },
+  "cca2": "KN",
   "cca3": "KNA",
   "altSpellings": [
    "KN",
@@ -5367,6 +5490,7 @@
     }
    }
   },
+  "cca2": "KR",
   "cca3": "KOR",
   "altSpellings": [
    "KR",
@@ -5412,6 +5536,7 @@
     }
    }
   },
+  "cca2": "XK",
   "cca3": "UNK",
   "altSpellings": [
    "XK",
@@ -5454,6 +5579,7 @@
     }
    }
   },
+  "cca2": "KW",
   "cca3": "KWT",
   "altSpellings": [
    "KW",
@@ -5494,6 +5620,7 @@
     }
    }
   },
+  "cca2": "LA",
   "cca3": "LAO",
   "altSpellings": [
    "LA",
@@ -5542,6 +5669,7 @@
     }
    }
   },
+  "cca2": "LB",
   "cca3": "LBN",
   "altSpellings": [
    "LB",
@@ -5583,6 +5711,7 @@
     }
    }
   },
+  "cca2": "LR",
   "cca3": "LBR",
   "altSpellings": [
    "LR",
@@ -5623,6 +5752,7 @@
     }
    }
   },
+  "cca2": "LY",
   "cca3": "LBY",
   "altSpellings": [
    "LY",
@@ -5667,6 +5797,7 @@
     }
    }
   },
+  "cca2": "LC",
   "cca3": "LCA",
   "altSpellings": [
    "LC"
@@ -5702,6 +5833,7 @@
     }
    }
   },
+  "cca2": "LI",
   "cca3": "LIE",
   "altSpellings": [
    "LI",
@@ -5746,6 +5878,7 @@
     }
    }
   },
+  "cca2": "LK",
   "cca3": "LKA",
   "altSpellings": [
    "LK",
@@ -5790,6 +5923,7 @@
     }
    }
   },
+  "cca2": "LS",
   "cca3": "LSO",
   "altSpellings": [
    "LS",
@@ -5834,6 +5968,7 @@
     }
    }
   },
+  "cca2": "LT",
   "cca3": "LTU",
   "altSpellings": [
    "LT",
@@ -5884,6 +6019,7 @@
     }
    }
   },
+  "cca2": "LU",
   "cca3": "LUX",
   "altSpellings": [
    "LU",
@@ -5929,6 +6065,7 @@
     }
    }
   },
+  "cca2": "LV",
   "cca3": "LVA",
   "altSpellings": [
    "LV",
@@ -5975,6 +6112,7 @@
     }
    }
   },
+  "cca2": "MO",
   "cca3": "MAC",
   "altSpellings": [
    "MO",
@@ -6016,6 +6154,7 @@
     }
    }
   },
+  "cca2": "MF",
   "cca3": "MAF",
   "altSpellings": [
    "MF",
@@ -6060,6 +6199,7 @@
     }
    }
   },
+  "cca2": "MA",
   "cca3": "MAR",
   "altSpellings": [
    "MA",
@@ -6102,6 +6242,7 @@
     }
    }
   },
+  "cca2": "MC",
   "cca3": "MCO",
   "altSpellings": [
    "MC",
@@ -6141,6 +6282,7 @@
     }
    }
   },
+  "cca2": "MD",
   "cca3": "MDA",
   "altSpellings": [
    "MD",
@@ -6186,6 +6328,7 @@
     }
    }
   },
+  "cca2": "MG",
   "cca3": "MDG",
   "altSpellings": [
    "MG",
@@ -6225,6 +6368,7 @@
     }
    }
   },
+  "cca2": "MV",
   "cca3": "MDV",
   "altSpellings": [
    "MV",
@@ -6263,6 +6407,7 @@
     }
    }
   },
+  "cca2": "MX",
   "cca3": "MEX",
   "altSpellings": [
    "MX",
@@ -6309,6 +6454,7 @@
     }
    }
   },
+  "cca2": "MH",
   "cca3": "MHL",
   "altSpellings": [
    "MH",
@@ -6347,6 +6493,7 @@
     }
    }
   },
+  "cca2": "MK",
   "cca3": "MKD",
   "altSpellings": [
    "MK",
@@ -6393,6 +6540,7 @@
     }
    }
   },
+  "cca2": "ML",
   "cca3": "MLI",
   "altSpellings": [
    "ML",
@@ -6442,6 +6590,7 @@
     }
    }
   },
+  "cca2": "MT",
   "cca3": "MLT",
   "altSpellings": [
    "MT",
@@ -6480,6 +6629,7 @@
     }
    }
   },
+  "cca2": "MM",
   "cca3": "MMR",
   "altSpellings": [
    "MM",
@@ -6524,6 +6674,7 @@
     }
    }
   },
+  "cca2": "ME",
   "cca3": "MNE",
   "altSpellings": [
    "ME",
@@ -6566,6 +6717,7 @@
     }
    }
   },
+  "cca2": "MN",
   "cca3": "MNG",
   "altSpellings": [
    "MN"
@@ -6612,6 +6764,7 @@
     }
    }
   },
+  "cca2": "MP",
   "cca3": "MNP",
   "altSpellings": [
    "MP",
@@ -6651,6 +6804,7 @@
     }
    }
   },
+  "cca2": "MZ",
   "cca3": "MOZ",
   "altSpellings": [
    "MZ",
@@ -6695,6 +6849,7 @@
     }
    }
   },
+  "cca2": "MR",
   "cca3": "MRT",
   "altSpellings": [
    "MR",
@@ -6737,6 +6892,7 @@
     }
    }
   },
+  "cca2": "MS",
   "cca3": "MSR",
   "altSpellings": [
    "MS"
@@ -6772,6 +6928,7 @@
     }
    }
   },
+  "cca2": "MQ",
   "cca3": "MTQ",
   "altSpellings": [
    "MQ"
@@ -6815,6 +6972,7 @@
     }
    }
   },
+  "cca2": "MU",
   "cca3": "MUS",
   "altSpellings": [
    "MU",
@@ -6858,6 +7016,7 @@
     }
    }
   },
+  "cca2": "MW",
   "cca3": "MWI",
   "altSpellings": [
    "MW",
@@ -6903,6 +7062,7 @@
     }
    }
   },
+  "cca2": "MY",
   "cca3": "MYS",
   "altSpellings": [
    "MY"
@@ -6943,6 +7103,7 @@
     }
    }
   },
+  "cca2": "YT",
   "cca3": "MYT",
   "altSpellings": [
    "YT",
@@ -7012,6 +7173,7 @@
     }
    }
   },
+  "cca2": "NA",
   "cca3": "NAM",
   "altSpellings": [
    "NA",
@@ -7066,6 +7228,7 @@
     }
    }
   },
+  "cca2": "NC",
   "cca3": "NCL",
   "altSpellings": [
    "NC"
@@ -7101,6 +7264,7 @@
     }
    }
   },
+  "cca2": "NE",
   "cca3": "NER",
   "altSpellings": [
    "NE",
@@ -7149,6 +7313,7 @@
     }
    }
   },
+  "cca2": "NF",
   "cca3": "NFK",
   "altSpellings": [
    "NF",
@@ -7187,6 +7352,7 @@
     }
    }
   },
+  "cca2": "NG",
   "cca3": "NGA",
   "altSpellings": [
    "NG",
@@ -7230,6 +7396,7 @@
     }
    }
   },
+  "cca2": "NI",
   "cca3": "NIC",
   "altSpellings": [
    "NI",
@@ -7274,6 +7441,7 @@
     }
    }
   },
+  "cca2": "NU",
   "cca3": "NIU",
   "altSpellings": [
    "NU"
@@ -7310,6 +7478,7 @@
     }
    }
   },
+  "cca2": "NL",
   "cca3": "NLD",
   "altSpellings": [
    "NL",
@@ -7359,6 +7528,7 @@
     }
    }
   },
+  "cca2": "NO",
   "cca3": "NOR",
   "altSpellings": [
    "NO",
@@ -7405,6 +7575,7 @@
     }
    }
   },
+  "cca2": "NP",
   "cca3": "NPL",
   "altSpellings": [
    "NP",
@@ -7449,6 +7620,7 @@
     }
    }
   },
+  "cca2": "NR",
   "cca3": "NRU",
   "altSpellings": [
    "NR",
@@ -7497,6 +7669,7 @@
     }
    }
   },
+  "cca2": "NZ",
   "cca3": "NZL",
   "altSpellings": [
    "NZ",
@@ -7535,6 +7708,7 @@
     }
    }
   },
+  "cca2": "OM",
   "cca3": "OMN",
   "altSpellings": [
    "OM",
@@ -7580,6 +7754,7 @@
     }
    }
   },
+  "cca2": "PK",
   "cca3": "PAK",
   "altSpellings": [
    "PK",
@@ -7624,6 +7799,7 @@
     }
    }
   },
+  "cca2": "PA",
   "cca3": "PAN",
   "altSpellings": [
    "PA",
@@ -7668,6 +7844,7 @@
     }
    }
   },
+  "cca2": "PN",
   "cca3": "PCN",
   "altSpellings": [
    "PN",
@@ -7713,6 +7890,7 @@
     }
    }
   },
+  "cca2": "PE",
   "cca3": "PER",
   "altSpellings": [
    "PE",
@@ -7762,6 +7940,7 @@
     }
    }
   },
+  "cca2": "PH",
   "cca3": "PHL",
   "altSpellings": [
    "PH",
@@ -7804,6 +7983,7 @@
     }
    }
   },
+  "cca2": "PW",
   "cca3": "PLW",
   "altSpellings": [
    "PW",
@@ -7850,6 +8030,7 @@
     }
    }
   },
+  "cca2": "PG",
   "cca3": "PNG",
   "altSpellings": [
    "PG",
@@ -7891,6 +8072,7 @@
     }
    }
   },
+  "cca2": "PL",
   "cca3": "POL",
   "altSpellings": [
    "PL",
@@ -7940,6 +8122,7 @@
     }
    }
   },
+  "cca2": "PR",
   "cca3": "PRI",
   "altSpellings": [
    "PR",
@@ -7978,6 +8161,7 @@
     }
    }
   },
+  "cca2": "KP",
   "cca3": "PRK",
   "altSpellings": [
    "KP",
@@ -8024,6 +8208,7 @@
     }
    }
   },
+  "cca2": "PT",
   "cca3": "PRT",
   "altSpellings": [
    "PT",
@@ -8068,6 +8253,7 @@
     }
    }
   },
+  "cca2": "PY",
   "cca3": "PRY",
   "altSpellings": [
    "PY",
@@ -8111,6 +8297,7 @@
     }
    }
   },
+  "cca2": "PS",
   "cca3": "PSE",
   "altSpellings": [
    "PS",
@@ -8161,6 +8348,7 @@
     }
    }
   },
+  "cca2": "PF",
   "cca3": "PYF",
   "altSpellings": [
    "PF",
@@ -8199,6 +8387,7 @@
     }
    }
   },
+  "cca2": "QA",
   "cca3": "QAT",
   "altSpellings": [
    "QA",
@@ -8238,6 +8427,7 @@
     }
    }
   },
+  "cca2": "RE",
   "cca3": "REU",
   "altSpellings": [
    "RE",
@@ -8274,6 +8464,7 @@
     }
    }
   },
+  "cca2": "RO",
   "cca3": "ROU",
   "altSpellings": [
    "RO",
@@ -8318,6 +8509,7 @@
     }
    }
   },
+  "cca2": "RU",
   "cca3": "RUS",
   "altSpellings": [
    "RU",
@@ -8378,6 +8570,7 @@
     }
    }
   },
+  "cca2": "RW",
   "cca3": "RWA",
   "altSpellings": [
    "RW",
@@ -8423,6 +8616,7 @@
     }
    }
   },
+  "cca2": "SA",
   "cca3": "SAU",
   "altSpellings": [
    "Saudi",
@@ -8473,6 +8667,7 @@
     }
    }
   },
+  "cca2": "SD",
   "cca3": "SDN",
   "altSpellings": [
    "SD",
@@ -8519,6 +8714,7 @@
     }
    }
   },
+  "cca2": "SN",
   "cca3": "SEN",
   "altSpellings": [
    "SN",
@@ -8574,6 +8770,7 @@
     }
    }
   },
+  "cca2": "SG",
   "cca3": "SGP",
   "altSpellings": [
    "SG",
@@ -8615,6 +8812,7 @@
     }
    }
   },
+  "cca2": "GS",
   "cca3": "SGS",
   "altSpellings": [
    "GS",
@@ -8651,6 +8849,7 @@
     }
    }
   },
+  "cca2": "SJ",
   "cca3": "SJM",
   "altSpellings": [
    "SJ",
@@ -8687,6 +8886,7 @@
     }
    }
   },
+  "cca2": "SB",
   "cca3": "SLB",
   "altSpellings": [
    "SB"
@@ -8722,6 +8922,7 @@
     }
    }
   },
+  "cca2": "SL",
   "cca3": "SLE",
   "altSpellings": [
    "SL",
@@ -8761,6 +8962,7 @@
     }
    }
   },
+  "cca2": "SV",
   "cca3": "SLV",
   "altSpellings": [
    "SV",
@@ -8801,6 +9003,7 @@
     }
    }
   },
+  "cca2": "SM",
   "cca3": "SMR",
   "altSpellings": [
    "SM",
@@ -8844,6 +9047,7 @@
     }
    }
   },
+  "cca2": "SO",
   "cca3": "SOM",
   "altSpellings": [
    "SO",
@@ -8888,6 +9092,7 @@
     }
    }
   },
+  "cca2": "PM",
   "cca3": "SPM",
   "altSpellings": [
    "PM",
@@ -8924,6 +9129,7 @@
     }
    }
   },
+  "cca2": "RS",
   "cca3": "SRB",
   "altSpellings": [
    "RS",
@@ -8973,6 +9179,7 @@
     }
    }
   },
+  "cca2": "SS",
   "cca3": "SSD",
   "altSpellings": [
    "SS"
@@ -9015,6 +9222,7 @@
     }
    }
   },
+  "cca2": "ST",
   "cca3": "STP",
   "altSpellings": [
    "ST",
@@ -9053,6 +9261,7 @@
     }
    }
   },
+  "cca2": "SR",
   "cca3": "SUR",
   "altSpellings": [
    "SR",
@@ -9096,6 +9305,7 @@
     }
    }
   },
+  "cca2": "SK",
   "cca3": "SVK",
   "altSpellings": [
    "SK",
@@ -9139,6 +9349,7 @@
     }
    }
   },
+  "cca2": "SI",
   "cca3": "SVN",
   "altSpellings": [
    "SI",
@@ -9181,6 +9392,7 @@
     }
    }
   },
+  "cca2": "SE",
   "cca3": "SWE",
   "altSpellings": [
    "SE",
@@ -9225,6 +9437,7 @@
     }
    }
   },
+  "cca2": "SZ",
   "cca3": "SWZ",
   "altSpellings": [
    "SZ",
@@ -9282,6 +9495,7 @@
     }
    }
   },
+  "cca2": "SX",
   "cca3": "SXM",
   "altSpellings": [
    "SX",
@@ -9330,6 +9544,7 @@
     }
    }
   },
+  "cca2": "SC",
   "cca3": "SYC",
   "altSpellings": [
    "SC",
@@ -9370,6 +9585,7 @@
     }
    }
   },
+  "cca2": "SY",
   "cca3": "SYR",
   "altSpellings": [
    "SY",
@@ -9413,6 +9629,7 @@
     }
    }
   },
+  "cca2": "TC",
   "cca3": "TCA",
   "altSpellings": [
    "TC"
@@ -9452,6 +9669,7 @@
     }
    }
   },
+  "cca2": "TD",
   "cca3": "TCD",
   "altSpellings": [
    "TD",
@@ -9498,6 +9716,7 @@
     }
    }
   },
+  "cca2": "TG",
   "cca3": "TGO",
   "altSpellings": [
    "TG",
@@ -9540,6 +9759,7 @@
     }
    }
   },
+  "cca2": "TH",
   "cca3": "THA",
   "altSpellings": [
    "TH",
@@ -9589,6 +9809,7 @@
     }
    }
   },
+  "cca2": "TJ",
   "cca3": "TJK",
   "altSpellings": [
    "TJ",
@@ -9642,6 +9863,7 @@
     }
    }
   },
+  "cca2": "TK",
   "cca3": "TKL",
   "altSpellings": [
    "TK"
@@ -9683,6 +9905,7 @@
     }
    }
   },
+  "cca2": "TM",
   "cca3": "TKM",
   "altSpellings": [
    "TM"
@@ -9728,6 +9951,7 @@
     }
    }
   },
+  "cca2": "TL",
   "cca3": "TLS",
   "altSpellings": [
    "TL",
@@ -9777,6 +10001,7 @@
     }
    }
   },
+  "cca2": "TO",
   "cca3": "TON",
   "altSpellings": [
    "TO"
@@ -9813,6 +10038,7 @@
     }
    }
   },
+  "cca2": "TT",
   "cca3": "TTO",
   "altSpellings": [
    "TT",
@@ -9849,6 +10075,7 @@
     }
    }
   },
+  "cca2": "TN",
   "cca3": "TUN",
   "altSpellings": [
    "TN",
@@ -9889,6 +10116,7 @@
     }
    }
   },
+  "cca2": "TR",
   "cca3": "TUR",
   "altSpellings": [
    "TR",
@@ -9940,6 +10168,7 @@
     }
    }
   },
+  "cca2": "TV",
   "cca3": "TUV",
   "altSpellings": [
    "TV"
@@ -9980,6 +10209,7 @@
     }
    }
   },
+  "cca2": "TW",
   "cca3": "TWN",
   "altSpellings": [
    "TW",
@@ -10024,6 +10254,7 @@
     }
    }
   },
+  "cca2": "TZ",
   "cca3": "TZA",
   "altSpellings": [
    "TZ",
@@ -10076,6 +10307,7 @@
     }
    }
   },
+  "cca2": "UG",
   "cca3": "UGA",
   "altSpellings": [
    "UG",
@@ -10120,6 +10352,7 @@
     }
    }
   },
+  "cca2": "UA",
   "cca3": "UKR",
   "altSpellings": [
    "UA",
@@ -10164,6 +10397,7 @@
     }
    }
   },
+  "cca2": "UM",
   "cca3": "UMI",
   "altSpellings": [
    "UM"
@@ -10197,6 +10431,7 @@
     }
    }
   },
+  "cca2": "UY",
   "cca3": "URY",
   "altSpellings": [
    "UY",
@@ -10237,6 +10472,7 @@
     }
    }
   },
+  "cca2": "US",
   "cca3": "USA",
   "altSpellings": [
    "US",
@@ -10281,6 +10517,7 @@
     }
    }
   },
+  "cca2": "UZ",
   "cca3": "UZB",
   "altSpellings": [
    "UZ",
@@ -10330,6 +10567,7 @@
     }
    }
   },
+  "cca2": "VA",
   "cca3": "VAT",
   "altSpellings": [
    "VA",
@@ -10372,6 +10610,7 @@
     }
    }
   },
+  "cca2": "VC",
   "cca3": "VCT",
   "altSpellings": [
    "VC"
@@ -10407,6 +10646,7 @@
     }
    }
   },
+  "cca2": "VE",
   "cca3": "VEN",
   "altSpellings": [
    "VE",
@@ -10449,6 +10689,7 @@
     }
    }
   },
+  "cca2": "VG",
   "cca3": "VGB",
   "altSpellings": [
    "VG",
@@ -10485,6 +10726,7 @@
     }
    }
   },
+  "cca2": "VI",
   "cca3": "VIR",
   "altSpellings": [
    "VI",
@@ -10521,6 +10763,7 @@
     }
    }
   },
+  "cca2": "VN",
   "cca3": "VNM",
   "altSpellings": [
    "VN",
@@ -10571,6 +10814,7 @@
     }
    }
   },
+  "cca2": "VU",
   "cca3": "VUT",
   "altSpellings": [
    "VU",
@@ -10611,6 +10855,7 @@
     }
    }
   },
+  "cca2": "WF",
   "cca3": "WLF",
   "altSpellings": [
    "WF",
@@ -10652,6 +10897,7 @@
     }
    }
   },
+  "cca2": "WS",
   "cca3": "WSM",
   "altSpellings": [
    "WS",
@@ -10690,6 +10936,7 @@
     }
    }
   },
+  "cca2": "YE",
   "cca3": "YEM",
   "altSpellings": [
    "YE",
@@ -10770,6 +11017,7 @@
     }
    }
   },
+  "cca2": "ZA",
   "cca3": "ZAF",
   "altSpellings": [
    "ZA",
@@ -10827,6 +11075,7 @@
     }
    }
   },
+  "cca2": "ZM",
   "cca3": "ZMB",
   "altSpellings": [
    "ZM",
@@ -10928,6 +11177,7 @@
     }
    }
   },
+  "cca2": "ZW",
   "cca3": "ZWE",
   "altSpellings": [
    "ZW",

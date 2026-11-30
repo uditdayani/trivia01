@@ -4,8 +4,8 @@
 begin;
 insert into packs (slug, name) values ('cricket', 'Cricket (IPL)') on conflict (slug) do update set name = excluded.name;
 
-insert into entities (pack_id, slug, canonical_name, popularity, initials, surname)
-select p.id, v.slug, v.name, v.pop, v.ini, v.sur from packs p, (values
+insert into entities (pack_id, slug, canonical_name, popularity, initials, surname, kind)
+select p.id, v.slug, v.name, v.pop, v.ini, v.sur, 'player' from packs p, (values
   ('1c2a64cd', 'A Ashish Reddy', 31, 'a', 'ashish reddy'),
   ('872b03f7', 'A Badoni', 66, 'a', 'badoni'),
   ('99b202b3', 'A Chandila', 12, 'a', 'chandila'),
@@ -2508,8 +2508,8 @@ select distinct e.id, normalize_answer(v.alias) from (values
 ) as v(slug, alias) join entities e on e.slug = v.slug join packs p on p.id = e.pack_id and p.slug = 'cricket'
 where normalize_answer(v.alias) <> '' on conflict do nothing;
 
-insert into prompts (pack_id, slug, theme, text, difficulty, time_limit_s, as_of_date)
-select p.id, v.slug, v.theme, v.text, v.difficulty, 30, v.as_of::date from packs p, (values
+insert into prompts (pack_id, slug, theme, text, difficulty, time_limit_s, as_of_date, answer_kind)
+select p.id, v.slug, v.theme, v.text, v.difficulty, 30, v.as_of::date, 'player' from packs p, (values
   ('ipl-century', 'batting', 'Name a player who has scored an IPL century', 1, '2026-05-31'),
   ('runs-4000', 'batting', 'Name a player with 4,000+ IPL runs', 3, '2026-05-31'),
   ('sixes-150', 'batting', 'Name a player who has hit 150+ IPL sixes', 3, '2026-05-31'),
