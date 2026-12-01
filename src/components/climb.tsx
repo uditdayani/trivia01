@@ -148,6 +148,7 @@ export function ClimbScene({
   resting = false,
   label,
   fill = false,
+  shift = 0,
 }: {
   route: Route;
   /** metres reached so far */
@@ -164,6 +165,11 @@ export function ClimbScene({
    * Otherwise the scene is a scrollable strip inside the page.
    */
   fill?: boolean;
+  /**
+   * On wide screens, move the mountain right by this share of the view, to
+   * leave room for a panel on the left.
+   */
+  shift?: number;
 }) {
   const g = geometry(route);
   const scrollRef = useRef<HTMLDivElement>(null);
@@ -175,7 +181,7 @@ export function ClimbScene({
     ? Math.min(width / (W * 0.85), height / (WORLD_H * 0.95))
     : Math.min(width / W, 0.9);
   const viewW = width / scale;
-  const viewX = -(viewW - W) / 2;
+  const viewX = -(viewW - W) / 2 - (width >= 1024 ? viewW * shift : 0);
   const viewH = fill ? height / scale : VIEW_H;
   // labels around 16px (names) and 12.5px (heights) on screen at any scale
   const nameSize = 16 / scale;
@@ -287,6 +293,16 @@ export function ClimbScene({
     }
   }
 
+  // trees on the foothills, kept clear of the mountain's own feet
+  const footRand = seeded(route.id + "foot-trees");
+  const footTrees: { x: number; y: number; kind: ZoneKind; s: number }[] = [];
+  for (let k = 0; k < 90; k++) {
+    const x = -1300 + footRand() * 3300;
+    if (x > LEFT_FOOT - 60 && x < RIGHT_FOOT + 40) continue;
+    const y = BASE_Y - 10 + footRand() * 150;
+    footTrees.push({ x, y, kind: "forest", s: 0.8 + footRand() * 0.7 });
+  }
+
   const summit = g.trail[g.trail.length - 1];
   const pick = selected === null ? null : g.trail[selected];
 
@@ -358,6 +374,17 @@ export function ClimbScene({
               <stop offset="1" stopColor="var(--color-night)" />
             </linearGradient>
           ))}
+          <linearGradient
+            id={`foothill-${route.id}`}
+            gradientUnits="userSpaceOnUse"
+            x1="0"
+            x2="0"
+            y1={BASE_Y - 110}
+            y2={WORLD_H + 300}
+          >
+            <stop offset="0" stopColor="#1a2e2c" />
+            <stop offset="1" stopColor="var(--color-night)" />
+          </linearGradient>
         </defs>
         {/* no sky box: the mountain stands on the page's own night sky */}
         {zone.kind === "deathzone" &&
@@ -390,6 +417,15 @@ export function ClimbScene({
           fill={`url(#haze-near-${route.id})`}
           transform={`translate(0 ${near})`}
         />
+        {/* forested foothills either side, so wide screens show a valley
+            rather than a lone mountain */}
+        <path
+          d={range(route.id + "foot", BASE_Y - 60, 45)}
+          fill={`url(#foothill-${route.id})`}
+        />
+        {footTrees.map((m, i) => (
+          <Mark key={i} {...m} color="#2a4c41" />
+        ))}
 
         <g>
           <g clipPath={`url(#face-${route.id})`}>

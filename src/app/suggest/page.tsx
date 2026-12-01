@@ -14,14 +14,11 @@ export default function SuggestPage() {
         Suggest a question
       </h1>
       <p className="mt-4 max-w-prose text-lg text-haze">
-        The best questions have plenty of right answers: a few everyone thinks
-        of, and many that hardly anyone does. Send one in and it may turn up on
-        a future climb.
+        Good questions have many right answers: a few obvious, most rare.
       </p>
       <p className="mt-3 max-w-prose text-haze">
-        Start it with &ldquo;Name a&hellip;&rdquo;, and make every right answer
-        something we can check. Cricket questions use IPL records from 2008 on;
-        geography questions use the 195 countries.
+        Start with &ldquo;Name a&hellip;&rdquo;. Answers must be checkable:
+        countries and cities for Geography, IPL records for Cricket.
       </p>
       <SuggestForm
         packs={Object.entries(PACKS).map(([slug, p]) => ({
@@ -30,7 +27,7 @@ export default function SuggestPage() {
         }))}
       />
       <Link href="/" className="mt-10 inline-block underline">
-        Back to the start
+        Home
       </Link>
     </main>
   );

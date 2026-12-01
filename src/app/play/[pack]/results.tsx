@@ -7,6 +7,7 @@ import { MAX_POINTS, TIERS } from "@/lib/tiers";
 import { track } from "@/lib/track";
 import { ClimbScene } from "@/components/climb";
 import { AnimalSticker } from "@/components/stickers";
+import { ClimbHud } from "./hud";
 import {
   altitudeOn,
   campAt,
@@ -22,7 +23,7 @@ import {
   pointsOf,
   statLine,
   tierOf,
-  untilNextPuzzle,
+  nextPuzzleTime,
 } from "./scoring";
 
 export function Results({
@@ -44,79 +45,77 @@ export function Results({
   const camp = campAt(route, altitude);
   const summit = summitOf(route);
   const zone = zoneAt(route, altitude);
+  const where =
+    altitude >= summit.alt
+      ? summit.name
+      : camp === route.start
+        ? `Still at ${camp.name}`
+        : camp.name;
 
   return (
     <section aria-labelledby="results-title">
-      <p className="text-haze">
-        {packName}, {formatDate(date)}
-      </p>
-      <h1
-        id="results-title"
-        className="mt-1 font-sign text-6xl font-bold leading-none tabular-nums sm:text-8xl"
-      >
-        {formatMetres(altitude)}
-      </h1>
-      <p className="mt-3 text-lg text-haze">
-        {total} of {max} points, {correct} of {rows.length} correct.{" "}
-        {altitude >= summit.alt ? (
-          <>
-            You reached <strong className="text-sign">{summit.name}</strong>.
-          </>
-        ) : camp === route.start ? (
-          <>You stayed at {camp.name}, the trailhead.</>
-        ) : (
-          <>
-            You made it to <strong className="text-ink">{camp.name}</strong> (
-            {formatMetres(camp.alt)}).
-          </>
-        )}
-      </p>
-
-      <figure className="mt-6">
-        <div className="route-bleed">
-          <ClimbScene
-            route={route}
-            altitude={altitude}
-            from={route.start.alt}
-            label={`${route.title}. You climbed from ${route.start.name} to ${formatMetres(altitude)}, in ${zone.name.toLowerCase()}.`}
-          />
-        </div>
-        <figcaption className="mt-2 text-haze">
-          {route.title}, {route.region}. {zone.name} at {formatMetres(altitude)}
-          .
-        </figcaption>
-      </figure>
-
-      <Spotted rows={rows} />
-
-      <ShareCard
-        pack={pack}
-        packName={packName}
-        date={date}
+      <ClimbScene
+        route={route}
+        altitude={altitude}
+        from={route.start.alt}
+        label={`${route.title}. You climbed from ${route.start.name} to ${formatMetres(altitude)}, in ${zone.name.toLowerCase()}.`}
+        fill
+        shift={0.17}
+      />
+      <ClimbHud
+        route={route}
+        altitude={altitude}
         rows={rows}
-        total={total}
-        max={max}
+        index={-1}
+        linkCamps
       />
 
-      <NextPuzzle />
+      {/* scrolls over the mountain: on a phone it starts low so the climb
+          shows first; on a wide screen it's a column on the left */}
+      <div className="pointer-events-none fixed inset-0 z-20 overflow-y-auto overscroll-contain px-4 pb-6 pt-[52vh] lg:right-auto lg:w-[29rem] lg:px-0 lg:pl-8 lg:pt-32">
+        <div className="pointer-events-auto space-y-3">
+          <div className="hud-panel px-5 py-5 lg:px-7 lg:py-6">
+            <p className="text-haze">
+              {packName}, {formatDate(date)}
+            </p>
+            <h1
+              id="results-title"
+              className="mt-1 font-sign text-5xl font-bold leading-[0.95]"
+            >
+              {where}
+            </h1>
+            <p className="mt-2 text-lg">
+              {correct} of {rows.length} right, {total} points
+            </p>
+            <Spotted rows={rows} />
+            <ShareCard
+              pack={pack}
+              packName={packName}
+              date={date}
+              rows={rows}
+              total={total}
+              max={max}
+            />
+          </div>
 
-      <ol className="mt-10 divide-y divide-rule border-y border-rule">
-        {rows.map((r, i) => (
-          <ResultRow key={r.promptId} row={r} n={i + 1} />
-        ))}
-      </ol>
+          <ol className="hud-panel divide-y divide-rule px-5 lg:px-7">
+            {rows.map((r, i) => (
+              <ResultRow key={r.promptId} row={r} n={i + 1} />
+            ))}
+          </ol>
 
-      <p className="mt-10 text-haze">
-        Know a question with lots of right answers?{" "}
-        <Link href="/suggest" className="text-ink underline">
-          Suggest one for a future climb
-        </Link>
-        .
-      </p>
-
-      <Link href="/" className="mt-6 inline-block underline">
-        Back to the start
-      </Link>
+          <p className="hud-panel px-5 py-4 text-haze lg:px-7">
+            Got a good question?{" "}
+            <Link href="/suggest" className="text-ink underline">
+              Suggest one
+            </Link>
+            .{" "}
+            <Link href="/" className="ml-2 text-ink underline">
+              Home
+            </Link>
+          </p>
+        </div>
+      </div>
     </section>
   );
 }
@@ -126,17 +125,14 @@ function Spotted({ rows }: { rows: DayRow[] }) {
   const seen = rows.map((r) => tierOf(r.result)).filter((t) => t !== null);
   if (seen.length === 0) return null;
   return (
-    <div className="mt-8">
-      <h2 className="font-sign text-2xl font-bold">Spotted on the way</h2>
-      <ul className="mt-3 flex flex-wrap gap-3">
-        {seen.map((t, i) => (
-          <li key={i} className="flex flex-col items-center">
-            <AnimalSticker animal={t.animal} className="h-14 w-14" />
-            <span className="sr-only">{t.label}</span>
-          </li>
-        ))}
-      </ul>
-    </div>
+    <ul className="mt-4 flex flex-wrap gap-2" aria-label="Animals spotted">
+      {seen.map((t, i) => (
+        <li key={i}>
+          <AnimalSticker animal={t.animal} className="h-12 w-12" />
+          <span className="sr-only">{t.label}</span>
+        </li>
+      ))}
+    </ul>
   );
 }
 
@@ -144,7 +140,10 @@ function ResultRow({ row, n }: { row: DayRow; n: number }) {
   const tier = tierOf(row.result);
   const r = row.result;
   return (
-    <li className="grid grid-cols-[1.75rem_1fr_auto] gap-x-3 py-4">
+    <li
+      id={`q${n}`}
+      className="grid scroll-mt-24 grid-cols-[1.5rem_1fr_auto] gap-x-3 py-4 target:bg-sign/5"
+    >
       <span className="font-sign text-lg font-semibold text-haze tabular-nums">
         {n}
       </span>
@@ -161,7 +160,7 @@ function ResultRow({ row, n }: { row: DayRow; n: number }) {
         )}
         {row.topAnswers && row.topAnswers.length > 0 && (
           <p className="text-sm text-haze">
-            Most given: {row.topAnswers.map((t) => t.name).join(", ")}
+            Most said: {row.topAnswers.map((t) => t.name).join(", ")}
           </p>
         )}
         <BetterAnswers row={row} />
@@ -204,8 +203,8 @@ function BetterAnswers({ row }: { row: DayRow }) {
   return (
     <details className="group mt-2">
       <summary className="cursor-pointer list-none text-sm text-glacier underline-offset-2 hover:underline">
-        <span className="group-open:hidden">See better answers</span>
-        <span className="hidden group-open:inline">Hide better answers</span>
+        <span className="group-open:hidden">Better answers</span>
+        <span className="hidden group-open:inline">Hide</span>
       </summary>
       <dl className="mt-2 space-y-1 text-sm">
         {higher.map(({ tier, names }) => (
@@ -223,34 +222,27 @@ function BetterAnswers({ row }: { row: DayRow }) {
 }
 
 function NextPuzzle() {
-  // recomputed on render; a minute-level countdown is enough here
+  // the next midnight UTC, in the player's own clock ("5:30 am" in India)
   const label = useSyncExternalStore(
-    (cb) => {
-      const id = window.setInterval(cb, 30_000);
-      return () => window.clearInterval(id);
-    },
-    () => untilNextPuzzle(),
+    noSubscribe,
+    () => nextPuzzleTime(),
     () => "",
   );
   if (!label) return null;
-  return (
-    <p className="mt-4 text-haze">Next puzzle in {label} (midnight UTC).</p>
-  );
+  return <span className="text-haze">Next climb at {label}</span>;
 }
 
 function describe(row: DayRow): string {
   const r = row.result;
   const tried = row.tried?.length ?? 0;
   if (row.status === "expired" || (r && !r.input && !r.name)) {
-    return tried > 0
-      ? `No correct answer (${tried} wrong ${tried === 1 ? "guess" : "guesses"})`
-      : "No answer";
+    return tried > 0 ? "No right answer" : "No answer";
   }
-  if (row.status === "late") return `“${r?.input}” arrived after time ran out`;
+  if (row.status === "late") return "Too late";
   if (!r) return "No answer";
   if (r.correct) return `✓ ${r.name}`;
-  if (r.name) return `✗ ${r.name}: not a correct answer here`;
-  return `✗ “${r.input}” wasn't recognised`;
+  if (r.name) return `✗ ${r.name}`;
+  return `✗ “${r.input}”`;
 }
 
 function ShareCard({
@@ -300,23 +292,21 @@ function ShareCard({
   }
 
   return (
-    <div className="mt-8 border-y border-dashed border-haze/40 py-5">
-      <pre
-        className="whitespace-pre-wrap font-sans text-lg leading-snug"
-        aria-label="Your result to share"
-      >
-        {text}
-      </pre>
-      <div className="mt-4 flex items-center gap-4">
+    <div className="mt-5">
+      <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
         <button type="button" onClick={copy} className="btn btn-sign">
-          Copy result
+          {state === "copied" ? "Copied" : "Copy result"}
         </button>
-        <span role="status" className="text-haze">
-          {state === "copied" && "Copied. Paste it anywhere."}
-          {state === "manual" &&
-            "Copying was blocked. Select the text above and copy it."}
-        </span>
+        <NextPuzzle />
       </div>
+      <p role="status" className="text-haze">
+        {state === "manual" && "Copying was blocked. Copy this instead:"}
+      </p>
+      {state === "manual" && (
+        <pre className="mt-2 whitespace-pre-wrap font-sans leading-snug">
+          {text}
+        </pre>
+      )}
     </div>
   );
 }

@@ -6,13 +6,13 @@ export const PACKS = {
     name: "Geography",
     live: true,
     noun: "country",
-    blurb: "195 countries, a new set of questions every day",
+    blurb: "Countries and cities",
   },
   cricket: {
     name: "Cricket (IPL)",
     live: true,
     noun: "player",
-    blurb: "Every IPL season, 2008 to the 2026 final",
+    blurb: "Every IPL season since 2008",
   },
 } as const;
 

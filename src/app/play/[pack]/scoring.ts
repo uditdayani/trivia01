@@ -18,12 +18,15 @@ export function colorOf(result: AnswerResult | null): string {
   return tierOf(result)?.color ?? WRONG_COLOR;
 }
 
-/** "5h 12m" until the next puzzle (midnight UTC). */
-export function untilNextPuzzle(now = new Date()): string {
-  const next = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() + 1);
-  const mins = Math.max(0, Math.ceil((next - now.getTime()) / 60_000));
-  const h = Math.floor(mins / 60);
-  return h > 0 ? `${h}h ${mins % 60}m` : `${mins}m`;
+/** When the next puzzle opens (midnight UTC) on the player's clock: "5:30 am". */
+export function nextPuzzleTime(now = new Date()): string {
+  const next = new Date(
+    Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() + 1),
+  );
+  if (next.getHours() === 0 && next.getMinutes() === 0) return "midnight";
+  return next
+    .toLocaleTimeString(undefined, { hour: "numeric", minute: "2-digit" })
+    .toLowerCase();
 }
 
 export function formatDate(iso: string, style: "long" | "short" = "long") {
@@ -35,10 +38,11 @@ export function formatDate(iso: string, style: "long" | "short" = "long") {
   });
 }
 
-/** "1 of 4 players who got it right today gave this answer" */
+/** How common this answer was today: "Said by 3 of 12." */
 export function statLine(result: AnswerResult | null): string | null {
-  if (!result?.correct || result.nAnswer == null || result.nCorrect == null) return null;
-  if (result.nCorrect <= 1) return "You're the first to give a correct answer today.";
-  if (result.nAnswer <= 1) return `Nobody else gave it among ${result.nCorrect} correct answers so far today.`;
-  return `${result.nAnswer} of ${result.nCorrect} correct answers today were this one.`;
+  if (!result?.correct || result.nAnswer == null || result.nCorrect == null)
+    return null;
+  if (result.nCorrect <= 1) return "First right answer today.";
+  if (result.nAnswer <= 1) return "Nobody else said it today.";
+  return `Said by ${result.nAnswer} of ${result.nCorrect} today.`;
 }

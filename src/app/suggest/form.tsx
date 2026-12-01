@@ -53,9 +53,7 @@ export function SuggestForm({
     return (
       <div className="mt-8" role="status">
         <p className="font-sign text-3xl font-bold text-sign">Question sent</p>
-        <p className="mt-2 text-lg">
-          Thanks. It&apos;s in the review pile with the others.
-        </p>
+        <p className="mt-2 text-lg">Thanks, it&apos;s in the review pile.</p>
         <button
           type="button"
           onClick={() => setState({ kind: "idle" })}
@@ -129,9 +127,7 @@ export function SuggestForm({
           placeholder="Separate them with commas"
           className={`${FIELD} mt-1`}
         />
-        <p className="mt-1 text-sm text-haze">
-          Up to five. It helps us check the question works.
-        </p>
+        <p className="mt-1 text-sm text-haze">Up to five.</p>
       </div>
 
       <div>
@@ -145,11 +141,9 @@ export function SuggestForm({
           onChange={(e) => setCredit(e.target.value)}
           maxLength={40}
           autoComplete="nickname"
-          className={`${FIELD} mt-1 max-w-sm`}
+          className={`${FIELD} mt-1 block max-w-sm`}
         />
-        <p className="mt-1 text-sm text-haze">
-          If we use your question, we may show this name with it.
-        </p>
+        <p className="mt-1 text-sm text-haze">Shown if we use it.</p>
       </div>
 
       {/* left empty by people; bots fill it in */}

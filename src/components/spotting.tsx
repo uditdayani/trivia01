@@ -38,7 +38,7 @@ export function SpottingGuide() {
   return (
     <ol className="grid grid-cols-2 gap-x-6 gap-y-7 sm:grid-cols-3">
       {COMMON_FIRST.map((t) => (
-        <li key={t.name} className="flex items-start gap-3">
+        <li key={t.name} className="flex flex-col gap-2 sm:flex-row sm:gap-3">
           <AnimalSticker animal={t.animal} className="h-16 w-16 shrink-0" />
           <div>
             <p
