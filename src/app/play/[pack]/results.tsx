@@ -6,6 +6,7 @@ import type { DayRow } from "@/lib/game";
 import { MAX_POINTS, TIERS } from "@/lib/tiers";
 import { track } from "@/lib/track";
 import { ClimbScene } from "@/components/climb";
+import { AnimalSticker } from "@/components/stickers";
 import {
   altitudeOn,
   campAt,
@@ -86,6 +87,8 @@ export function Results({
         </figcaption>
       </figure>
 
+      <Spotted rows={rows} />
+
       <ShareCard
         pack={pack}
         packName={packName}
@@ -118,6 +121,25 @@ export function Results({
   );
 }
 
+/** The animals spotted today, in question order. */
+function Spotted({ rows }: { rows: DayRow[] }) {
+  const seen = rows.map((r) => tierOf(r.result)).filter((t) => t !== null);
+  if (seen.length === 0) return null;
+  return (
+    <div className="mt-8">
+      <h2 className="font-sign text-2xl font-bold">Spotted on the way</h2>
+      <ul className="mt-3 flex flex-wrap gap-3">
+        {seen.map((t, i) => (
+          <li key={i} className="flex flex-col items-center">
+            <AnimalSticker animal={t.animal} className="h-14 w-14" />
+            <span className="sr-only">{t.label}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
 function ResultRow({ row, n }: { row: DayRow; n: number }) {
   const tier = tierOf(row.result);
   const r = row.result;
@@ -132,7 +154,7 @@ function ResultRow({ row, n }: { row: DayRow; n: number }) {
         {tier && (
           <p className="text-sm text-haze">
             <span className="font-semibold" style={{ color: tier.color }}>
-              {tier.name}
+              {tier.label}
             </span>
             . {statLine(r)}
           </p>
@@ -151,7 +173,14 @@ function ResultRow({ row, n }: { row: DayRow; n: number }) {
         >
           {pointsOf(r)}
         </span>
-        <span aria-hidden="true">{emojiOf(r)}</span>
+        {tier ? (
+          <AnimalSticker
+            animal={tier.animal}
+            className="ml-auto mt-0.5 block h-9 w-9"
+          />
+        ) : (
+          <span aria-hidden="true">{emojiOf(r)}</span>
+        )}
       </span>
     </li>
   );
@@ -180,9 +209,9 @@ function BetterAnswers({ row }: { row: DayRow }) {
       </summary>
       <dl className="mt-2 space-y-1 text-sm">
         {higher.map(({ tier, names }) => (
-          <div key={tier.name} className="grid grid-cols-[6.5rem_1fr] gap-2">
+          <div key={tier.name} className="grid grid-cols-[8.5rem_1fr] gap-2">
             <dt className="font-semibold" style={{ color: tier.color }}>
-              {tier.name}{" "}
+              {tier.label}{" "}
               <span className="font-normal text-haze">{tier.points}</span>
             </dt>
             <dd>{names.map((n) => n.name).join(", ")}</dd>

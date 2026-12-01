@@ -5,7 +5,8 @@ import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { AnswerResult, DayRow, RowStatus } from "@/lib/game";
 import { Results } from "./results";
-import { PeakStrip } from "@/components/mountains";
+import { AnimalSticker } from "@/components/stickers";
+import { SpottingStrip } from "@/components/spotting";
 import { ClimbScene } from "@/components/climb";
 import { Clouds, CompassTimer } from "@/components/compass";
 import {
@@ -647,11 +648,8 @@ function Feedback({
               className="flex items-center gap-2 font-sign text-2xl font-bold leading-none"
               style={{ color: tier.color }}
             >
-              <svg viewBox="0 0 24 16" className="h-4 w-6" aria-hidden="true">
-                <path d="M1 15 L12 2 L23 15 Z" fill="currentColor" />
-                <path d="M12 2 L23 15 L15 15 Z" fill="#000" opacity="0.25" />
-              </svg>
-              {tier.name}
+              <AnimalSticker animal={tier.animal} className="-my-2 h-12 w-12" />
+              {tier.label}
             </p>
             <p className="mt-1.5 text-lg">
               <strong>{result.name}</strong> is correct.
@@ -659,7 +657,7 @@ function Feedback({
           </div>
         </div>
         <div className="mt-4">
-          <PeakStrip reached={tier.name} />
+          <SpottingStrip reached={tier} />
         </div>
         {stat && <p className="mt-2 text-sm text-haze">{stat}</p>}
       </div>
@@ -706,7 +704,7 @@ function Route({ rows, index }: { rows: DayRow[]; index: number }) {
         const current = i === index && !done;
         const label = done
           ? tier
-            ? `${tier.name}, ${r.result?.points} points`
+            ? `${tier.label}, ${r.result?.points} points`
             : "no points"
           : current
             ? "you are here"

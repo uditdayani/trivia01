@@ -1,7 +1,8 @@
 import { Suspense } from "react";
 import Link from "next/link";
 import { connection } from "next/server";
-import { MountainRange, PeakLadder } from "@/components/mountains";
+import { MountainRange } from "@/components/mountains";
+import { SpottingGuide } from "@/components/spotting";
 import { PACKS, puzzleDate } from "@/lib/game";
 import { routeFor } from "@/lib/routes";
 
@@ -101,15 +102,16 @@ export default function Home() {
 
         <section aria-labelledby="summits" className="mt-20 pb-6">
           <h2 id="summits" className="font-sign text-3xl font-bold">
-            Six summits
+            What did you spot?
           </h2>
           <p className="mt-2 max-w-prose text-haze">
-            Each answer&apos;s tier is set for that question before the day
-            starts, so your points never change once you&apos;ve answered. The
-            peaks are drawn to their real heights.
+            Every correct answer is graded like wildlife on a trek: the answer
+            everyone gives is a yak, the one almost nobody thinks of is a snow
+            leopard. Grades are set for each question before the day starts, so
+            your points never change once you&apos;ve answered.
           </p>
-          <div className="mt-6">
-            <PeakLadder />
+          <div className="mt-8">
+            <SpottingGuide />
           </div>
         </section>
       </div>

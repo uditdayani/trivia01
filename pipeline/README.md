@@ -24,6 +24,11 @@ Python 3.10+. `pip install -r pipeline/requirements.txt` (wordfreq).
   "landlocked" prompt is recognised as a real country that doesn't fit.
 - Name-based prompts ("starts with C") accept any common English name:
   Cote d'Ivoire counts for C, Turkey for T.
+- **Players see tiers as animals**, by how rarely you'd spot one on a trek:
+  Yak (Wycheproof, 20), Mountain goat (Fuji, 40), Bear (Mont Blanc, 55), Musk
+  deer (Kilimanjaro, 70), Red panda (Aconcagua, 85), Snow leopard (Everest, 100).
+  The pipeline, tier files and database keep the mountain names as ids; the
+  animal names and stickers live only in the app (`src/lib/tiers.ts`).
 - **Points are fixed per question, before anyone plays.** `data/geography_tiers.json`
   lists, for every question, which answers players are expected to say (Wycheproof)
   through to correct-but-unexpected answers (Everest). The same country scores

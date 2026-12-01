@@ -1,13 +1,22 @@
-// Rarity tiers, shortest mountain to tallest.
+// Rarity tiers, rarest first. Players see each tier as an animal you might
+// spot on a trek, from the yak everyone sees to the snow leopard almost nobody
+// does. `name` is the tier's id: it's what the database, the pipeline and the
+// tier files store, so it keeps the original mountain names.
 // Each answer's tier is fixed per question before anyone plays
 // (pipeline/data/<pack>_tiers.json) and stored with its points on the answer.
 // Keep names and points in sync with pipeline/tiers.py.
+import type { Animal } from "@/components/stickers";
+
 export type Tier = {
+  /** stored id ("Everest"); never shown to players */
   name: string;
+  /** what players see ("Snow leopard") */
+  label: string;
+  animal: Animal;
   points: number;
   /** what kind of answer lands here */
   blurb: string;
-  /** summit height in metres, used for the elevation ladder */
+  /** height in metres this tier is worth on the climb */
   elevation: number;
   emoji: string;
   /** the tier's colour (CSS variable from globals.css), matching its emoji square */
@@ -15,12 +24,66 @@ export type Tier = {
 };
 
 export const TIERS: readonly Tier[] = [
-  { name: "Everest", points: 100, blurb: "Correct, but nobody expects it here", elevation: 8849, emoji: "🟪", color: "var(--color-everest)" },
-  { name: "Aconcagua", points: 85, blurb: "Few players think of it", elevation: 6961, emoji: "🟦", color: "var(--color-aconcagua)" },
-  { name: "Kilimanjaro", points: 70, blurb: "Known, but rarely said first", elevation: 5895, emoji: "🟩", color: "var(--color-kilimanjaro)" },
-  { name: "Mont Blanc", points: 55, blurb: "Familiar, a step past obvious", elevation: 4806, emoji: "🟨", color: "var(--color-montblanc)" },
-  { name: "Fuji", points: 40, blurb: "Close to obvious", elevation: 3776, emoji: "🟧", color: "var(--color-fuji)" },
-  { name: "Wycheproof", points: 20, blurb: "What everyone says first", elevation: 148, emoji: "🟫", color: "var(--color-wycheproof)" },
+  {
+    name: "Everest",
+    label: "Snow leopard",
+    animal: "snowleopard",
+    points: 100,
+    blurb: "Correct, and almost nobody says it",
+    elevation: 8849,
+    emoji: "🟪",
+    color: "var(--color-everest)",
+  },
+  {
+    name: "Aconcagua",
+    label: "Red panda",
+    animal: "redpanda",
+    points: 85,
+    blurb: "Few players think of it",
+    elevation: 6961,
+    emoji: "🟦",
+    color: "var(--color-aconcagua)",
+  },
+  {
+    name: "Kilimanjaro",
+    label: "Musk deer",
+    animal: "muskdeer",
+    points: 70,
+    blurb: "Known, but rarely said first",
+    elevation: 5895,
+    emoji: "🟩",
+    color: "var(--color-kilimanjaro)",
+  },
+  {
+    name: "Mont Blanc",
+    label: "Bear",
+    animal: "bear",
+    points: 55,
+    blurb: "A step past the obvious",
+    elevation: 4806,
+    emoji: "🟨",
+    color: "var(--color-montblanc)",
+  },
+  {
+    name: "Fuji",
+    label: "Mountain goat",
+    animal: "goat",
+    points: 40,
+    blurb: "Close to the obvious",
+    elevation: 3776,
+    emoji: "🟧",
+    color: "var(--color-fuji)",
+  },
+  {
+    name: "Wycheproof",
+    label: "Yak",
+    animal: "yak",
+    points: 20,
+    blurb: "The answer everyone gives",
+    elevation: 148,
+    emoji: "🟫",
+    color: "var(--color-wycheproof)",
+  },
 ] as const;
 
 export const WRONG_EMOJI = "⬛";
