@@ -190,6 +190,9 @@ def main() -> None:
     L += [f") as v(slug, theme, text, difficulty, as_of) where p.slug = {q(PACK)}",
           "on conflict (slug) do update set theme = excluded.theme, text = excluded.text,",
           "  difficulty = excluded.difficulty, as_of_date = excluded.as_of_date;",
+          "-- questions no longer built are retired: kept for past results, never scheduled again",
+          f"update prompts set retired = (slug not in ({', '.join(q(pr.slug) for pr, _, _ in kept)}))",
+          f"where pack_id = (select id from packs where slug = {q(PACK)});",
           "",
           "create temp table _new_answers (prompt_slug text, entity_slug text, w real, tier text, points smallint) on commit drop;",
           "insert into _new_answers values"]

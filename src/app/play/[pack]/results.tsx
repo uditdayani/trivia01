@@ -8,10 +8,12 @@ import { track } from "@/lib/track";
 import { ClimbScene } from "@/components/climb";
 import { AnimalSticker } from "@/components/stickers";
 import { ClimbHud } from "./hud";
+import { ScoreSpread } from "./spread";
 import {
   altitudeOn,
   campAt,
   formatMetres,
+  nextCamp,
   routeFor,
   summitOf,
   zoneAt,
@@ -49,7 +51,9 @@ export function Results({
     altitude >= summit.alt
       ? summit.name
       : camp === route.start
-        ? `Still at ${camp.name}`
+        ? altitude > camp.alt
+          ? `Heading for ${nextCamp(route, altitude)?.name ?? summit.name}`
+          : `Still at ${camp.name}`
         : camp.name;
 
   return (
@@ -87,6 +91,7 @@ export function Results({
             <p className="mt-2 text-lg">
               {correct} of {rows.length} right, {total} points
             </p>
+            <ScoreSpread pack={pack} date={date} mine={total} />
             <Spotted rows={rows} />
             <ShareCard
               pack={pack}
@@ -110,6 +115,9 @@ export function Results({
               Suggest one
             </Link>
             .{" "}
+            <Link href="/journey" className="ml-2 text-ink underline">
+              Your journey log
+            </Link>{" "}
             <Link href="/" className="ml-2 text-ink underline">
               Home
             </Link>

@@ -14,9 +14,9 @@
 | bowling | Name a bowler with 100+ IPL wickets | 31 | B Kumar, PP Chawla, SP Narine, YS Chahal | R Vinay Kumar |
 | bowling | Name a bowler who took a wicket with their first ball in the IPL | 17 | I Sharma, M Pathirana | AC Gilchrist, KP Pietersen |
 | bowling | Name a bowler who has taken 25+ wickets in one IPL season | 17 | DJ Bravo, HV Patel | JP Faulkner |
-| awards | Name a player who has won the IPL Orange Cap (most runs in a season) | 15 | DA Warner, V Kohli | RV Uthappa |
-| awards | Name a player who has won the IPL Purple Cap (most wickets in a season) | 15 | B Kumar, YS Chahal | MM Sharma |
-| awards | Name a player with 15+ IPL Player of the Match awards | 12 | AB de Villiers | YK Pathan |
+| awards | Name a player who finished in the top 3 run-scorers of an IPL season | 32 | AM Rahane, S Dhawan, SK Raina, V Kohli | RV Uthappa |
+| awards | Name a player who finished in the top 3 wicket-takers of an IPL season | 40 | A Mishra, B Kumar, Harbhajan Singh, SP Narine, YS Chahal | MM Sharma |
+| awards | Name a player with 10+ IPL Player of the Match awards | 33 | AB de Villiers, CH Gayle, RG Sharma, V Kohli | YK Pathan |
 | finals | Name a player who was Player of the Match in an IPL final | 18 | RG Sharma, V Kohli | BCJ Cutting, MS Bisla |
 | finals | Name a player who has scored a fifty in an IPL final | 28 | MS Dhoni, RG Sharma, V Kohli | WP Saha |
 | finals | Name a player who has won the IPL 3+ times (played in the final) | 17 | MS Dhoni, RG Sharma | JR Hazlewood |
@@ -29,11 +29,11 @@
 | teams | Name a player who has played for Kolkata Knight Riders | 153 | AD Russell, CV Varun, EJG Morgan, G Gambhir, JH Kallis, KD Karthik, MK Pandey, MK Tiwary, N Rana, PP Chawla, RK Singh, RV Uthappa, SA Yadav, SP Narine, Shubman Gill, UT Yadav, VR Iyer, YK Pathan | Harbhajan Singh, Mohammed Shami |
 | teams | Name a player who has played for Sunrisers Hyderabad | 126 | Abdul Samad, Abhishek Sharma, B Kumar, DA Warner, DJ Hooda, H Klaasen, KS Williamson, KV Sharma, MK Pandey, NV Ojha, Rashid Khan, S Dhawan, S Kaul, Sandeep Sharma, T Natarajan | Mohammed Siraj, PA Patel |
 | teams | Name a player who has played for Gujarat Titans | 49 | B Sai Sudharsan, DA Miller, R Tewatia, Rashid Khan, Shubman Gill, WP Saha | I Sharma, UT Yadav |
-| milestones | Name a player with 200+ IPL matches | 13 | V Kohli | AT Rayudu |
+| milestones | Name a player with 150+ IPL matches | 35 | MS Dhoni, RA Jadeja, RG Sharma, V Kohli | AT Rayudu |
 | milestones | Name a player who has played in 15+ IPL seasons | 20 | RG Sharma, V Kohli | A Mishra |
 | milestones | Name a player with 90+ IPL catches (keepers included) | 14 | KD Karthik, MS Dhoni | DA Miller |
 | milestones | Name a player who has made a stumping in the IPL | 49 | KD Karthik, MS Dhoni, RR Pant, RV Uthappa, SV Samson, WP Saha | AT Rayudu |
-| milestones | Name a player with 1,000+ IPL runs and 50+ IPL wickets | 11 | RA Jadeja | IK Pathan |
+| milestones | Name a player with 500+ IPL runs and 25+ IPL wickets | 35 | R Ashwin, RA Jadeja, SK Raina, SP Narine | IK Pathan |
 | matchups | Name a bowler who has dismissed Virat Kohli in the IPL | 134 | A Mishra, A Nehra, Avesh Khan, B Kumar, DS Kulkarni, JJ Bumrah, JO Holder, K Rabada, MJ McClenaghan, Mohammed Shami, PP Chawla, RA Jadeja, SP Narine, Sandeep Sharma, UT Yadav, YS Chahal | N Rana, SK Raina |
 | matchups | Name a bowler who has dismissed MS Dhoni in the IPL | 89 | CV Varun, HV Patel, JJ Bumrah, MM Sharma, PP Chawla, PP Ojha, RA Jadeja, SP Narine, SR Watson, YS Chahal, Z Khan | MR Marsh |
 | matchups | Name a bowler who has dismissed Rohit Sharma in the IPL | 136 | A Mishra, AR Patel, DJ Bravo, DS Kulkarni, HV Patel, Mohammed Shami, PJ Cummins, R Ashwin, R Vinay Kumar, RA Jadeja, Rashid Khan, SK Trivedi, SP Narine, Sandeep Sharma, TA Boult, UT Yadav | R Parag, SK Raina |

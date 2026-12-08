@@ -54,6 +54,7 @@ Name a country with no land borders,Madagascar,Fuji,40
 Name a country with no land borders,Maldives,Fuji,40
 Name a country with no land borders,Malta,Fuji,40
 Name a country with no land borders,Philippines,Fuji,40
+Name a country with no land borders,Sri Lanka,Fuji,40
 Name a country with no land borders,Bahamas,Mont Blanc,55
 Name a country with no land borders,Barbados,Mont Blanc,55
 Name a country with no land borders,Cyprus,Mont Blanc,55
@@ -424,20 +425,22 @@ Name a country in Northern Europe,Latvia,Mont Blanc,55
 Name a country in Northern Europe,Lithuania,Kilimanjaro,70
 Name a country in Northern Europe,Ireland,Everest,100
 Name a country in Northern Europe,United Kingdom,Everest,100
-Name a country that borders China,India,Wycheproof,20
-Name a country that borders China,Mongolia,Wycheproof,20
-Name a country that borders China,North Korea,Wycheproof,20
-Name a country that borders China,Russia,Wycheproof,20
-Name a country that borders China,Kazakhstan,Fuji,40
-Name a country that borders China,Nepal,Fuji,40
-Name a country that borders China,Pakistan,Fuji,40
-Name a country that borders China,Vietnam,Fuji,40
-Name a country that borders China,Laos,Mont Blanc,55
-Name a country that borders China,Myanmar,Mont Blanc,55
-Name a country that borders China,Bhutan,Kilimanjaro,70
-Name a country that borders China,Kyrgyzstan,Aconcagua,85
-Name a country that borders China,Tajikistan,Aconcagua,85
-Name a country that borders China,Afghanistan,Everest,100
+Name a country that borders China or India,India,Wycheproof,20
+Name a country that borders China or India,Mongolia,Wycheproof,20
+Name a country that borders China or India,North Korea,Wycheproof,20
+Name a country that borders China or India,Russia,Wycheproof,20
+Name a country that borders China or India,Bangladesh,Fuji,40
+Name a country that borders China or India,Kazakhstan,Fuji,40
+Name a country that borders China or India,Nepal,Fuji,40
+Name a country that borders China or India,Pakistan,Fuji,40
+Name a country that borders China or India,Vietnam,Fuji,40
+Name a country that borders China or India,Laos,Mont Blanc,55
+Name a country that borders China or India,Myanmar,Mont Blanc,55
+Name a country that borders China or India,Bhutan,Kilimanjaro,70
+Name a country that borders China or India,Kyrgyzstan,Aconcagua,85
+Name a country that borders China or India,Tajikistan,Aconcagua,85
+Name a country that borders China or India,Afghanistan,Everest,100
+Name a country that borders China or India,China,Everest,100
 Name a country that borders Russia,China,Wycheproof,20
 Name a country that borders Russia,Finland,Wycheproof,20
 Name a country that borders Russia,Kazakhstan,Wycheproof,20
@@ -517,7 +520,6 @@ Name a country that borders exactly one other country,Brunei,Aconcagua,85
 Name a country that borders exactly one other country,Papua New Guinea,Aconcagua,85
 Name a country that borders exactly one other country,Timor-Leste,Aconcagua,85
 Name a country that borders exactly one other country,Denmark,Everest,100
-Name a country that borders exactly one other country,Sri Lanka,Everest,100
 Name a country where English is an official language,Australia,Wycheproof,20
 Name a country where English is an official language,Canada,Wycheproof,20
 Name a country where English is an official language,Ireland,Wycheproof,20
@@ -1136,48 +1138,48 @@ Name a country whose capital starts with P,Benin,Aconcagua,85
 Name a country whose capital starts with P,Cape Verde,Aconcagua,85
 Name a country whose capital starts with P,Vanuatu,Aconcagua,85
 Name a country whose capital starts with P,Micronesia,Everest,100
-Name a country whose capital starts with K,Afghanistan,Wycheproof,20
-Name a country whose capital starts with K,Nepal,Wycheproof,20
-Name a country whose capital starts with K,Ukraine,Wycheproof,20
-Name a country whose capital starts with K,DR Congo,Fuji,40
-Name a country whose capital starts with K,Jamaica,Fuji,40
-Name a country whose capital starts with K,Kuwait,Fuji,40
-Name a country whose capital starts with K,Malaysia,Fuji,40
-Name a country whose capital starts with K,Rwanda,Fuji,40
-Name a country whose capital starts with K,Sudan,Fuji,40
-Name a country whose capital starts with K,Uganda,Fuji,40
-Name a country whose capital starts with K,Saint Vincent and the Grenadines,Everest,100
-Name a country whose capital starts with L,Peru,Wycheproof,20
-Name a country whose capital starts with L,Portugal,Wycheproof,20
-Name a country whose capital starts with L,United Kingdom,Wycheproof,20
-Name a country whose capital starts with L,Angola,Fuji,40
-Name a country whose capital starts with L,Luxembourg,Fuji,40
-Name a country whose capital starts with L,Slovenia,Fuji,40
-Name a country whose capital starts with L,Zambia,Fuji,40
-Name a country whose capital starts with L,Malawi,Mont Blanc,55
-Name a country whose capital starts with L,Togo,Mont Blanc,55
-Name a country whose capital starts with L,Gabon,Kilimanjaro,70
-Name a country whose capital starts with L,Eswatini,Everest,100
-Name a country whose capital starts with T,Iran,Wycheproof,20
-Name a country whose capital starts with T,Japan,Wycheproof,20
-Name a country whose capital starts with T,Albania,Fuji,40
-Name a country whose capital starts with T,Estonia,Fuji,40
-Name a country whose capital starts with T,Georgia,Fuji,40
-Name a country whose capital starts with T,Libya,Fuji,40
-Name a country whose capital starts with T,Tunisia,Fuji,40
-Name a country whose capital starts with T,Uzbekistan,Mont Blanc,55
-Name a country whose capital starts with T,Honduras,Kilimanjaro,70
-Name a country whose capital starts with T,Bhutan,Everest,100
-Name a country whose capital starts with N,India,Wycheproof,20
-Name a country whose capital starts with N,Kenya,Wycheproof,20
-Name a country whose capital starts with N,Bahamas,Fuji,40
-Name a country whose capital starts with N,Cyprus,Fuji,40
-Name a country whose capital starts with N,Niger,Fuji,40
-Name a country whose capital starts with N,Chad,Mont Blanc,55
-Name a country whose capital starts with N,Mauritania,Mont Blanc,55
-Name a country whose capital starts with N,Myanmar,Kilimanjaro,70
-Name a country whose capital starts with N,Tonga,Kilimanjaro,70
-Name a country whose capital starts with N,Palau,Everest,100
+Name a country whose capital starts with K or L,Peru,Wycheproof,20
+Name a country whose capital starts with K or L,Portugal,Wycheproof,20
+Name a country whose capital starts with K or L,Ukraine,Wycheproof,20
+Name a country whose capital starts with K or L,United Kingdom,Wycheproof,20
+Name a country whose capital starts with K or L,Afghanistan,Fuji,40
+Name a country whose capital starts with K or L,Angola,Fuji,40
+Name a country whose capital starts with K or L,DR Congo,Fuji,40
+Name a country whose capital starts with K or L,Jamaica,Fuji,40
+Name a country whose capital starts with K or L,Kuwait,Fuji,40
+Name a country whose capital starts with K or L,Luxembourg,Fuji,40
+Name a country whose capital starts with K or L,Malaysia,Fuji,40
+Name a country whose capital starts with K or L,Nepal,Fuji,40
+Name a country whose capital starts with K or L,Rwanda,Fuji,40
+Name a country whose capital starts with K or L,Slovenia,Fuji,40
+Name a country whose capital starts with K or L,Sudan,Fuji,40
+Name a country whose capital starts with K or L,Uganda,Fuji,40
+Name a country whose capital starts with K or L,Zambia,Fuji,40
+Name a country whose capital starts with K or L,Malawi,Mont Blanc,55
+Name a country whose capital starts with K or L,Togo,Mont Blanc,55
+Name a country whose capital starts with K or L,Gabon,Kilimanjaro,70
+Name a country whose capital starts with K or L,Eswatini,Everest,100
+Name a country whose capital starts with K or L,Saint Vincent and the Grenadines,Everest,100
+Name a country whose capital starts with N or T,India,Wycheproof,20
+Name a country whose capital starts with N or T,Iran,Wycheproof,20
+Name a country whose capital starts with N or T,Japan,Wycheproof,20
+Name a country whose capital starts with N or T,Kenya,Wycheproof,20
+Name a country whose capital starts with N or T,Albania,Fuji,40
+Name a country whose capital starts with N or T,Bahamas,Fuji,40
+Name a country whose capital starts with N or T,Cyprus,Fuji,40
+Name a country whose capital starts with N or T,Estonia,Fuji,40
+Name a country whose capital starts with N or T,Georgia,Fuji,40
+Name a country whose capital starts with N or T,Libya,Fuji,40
+Name a country whose capital starts with N or T,Niger,Fuji,40
+Name a country whose capital starts with N or T,Tunisia,Fuji,40
+Name a country whose capital starts with N or T,Chad,Mont Blanc,55
+Name a country whose capital starts with N or T,Mauritania,Mont Blanc,55
+Name a country whose capital starts with N or T,Uzbekistan,Mont Blanc,55
+Name a country whose capital starts with N or T,Honduras,Kilimanjaro,70
+Name a country whose capital starts with N or T,Myanmar,Kilimanjaro,70
+Name a country whose capital starts with N or T,Tonga,Kilimanjaro,70
+Name a country whose capital starts with N or T,Bhutan,Everest,100
+Name a country whose capital starts with N or T,Palau,Everest,100
 Name a capital city in Europe,Berlin,Wycheproof,20
 Name a capital city in Europe,London,Wycheproof,20
 Name a capital city in Europe,Madrid,Wycheproof,20

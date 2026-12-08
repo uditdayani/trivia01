@@ -61,7 +61,7 @@ begin
       ('borders-china',         'Korea',                  'North Korea',     true),
       ('capital-starts-s',      'Korea',                  'South Korea',     true),
       ('capital-starts-b',      'Congo',                  'Republic of the Congo', true),
-      ('capital-starts-k',      'Congo',                  'DR Congo',        true),
+      ('capital-starts-k-or-l', 'Congo',                  'DR Congo',        true),
       ('borders-china',         'Congo',                  'DR Congo',        false)
     ) as v(prompt_slug, input, expected, correct)
   loop

@@ -92,6 +92,11 @@ export default function Home() {
             <Link href="/suggest" className="text-ink underline">
               Suggest one
             </Link>
+            .{" "}
+            Your past climbs are in your{" "}
+            <Link href="/journey" className="text-ink underline">
+              journey log
+            </Link>
             .
           </p>
         </section>

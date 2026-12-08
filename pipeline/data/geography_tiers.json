@@ -10,7 +10,7 @@
   },
   "no-land-borders": {
     "Wycheproof": ["Australia", "Japan", "New Zealand", "Iceland"],
-    "Fuji": ["Madagascar", "Philippines", "Cuba", "Jamaica", "Fiji", "Malta", "Maldives"],
+    "Fuji": ["Sri Lanka", "Madagascar", "Philippines", "Cuba", "Jamaica", "Fiji", "Malta", "Maldives"],
     "Mont Blanc": ["Cyprus", "Bahamas", "Barbados", "Mauritius", "Seychelles", "Samoa"],
     "Kilimanjaro": ["Tonga", "Trinidad and Tobago", "Cape Verde", "Tuvalu", "Nauru"],
     "Aconcagua": ["Vanuatu", "Solomon Islands", "Marshall Islands", "Palau", "Micronesia", "Grenada", "Saint Lucia", "Antigua and Barbuda", "Dominica", "Saint Kitts and Nevis", "Saint Vincent and the Grenadines", "Comoros", "São Tomé and Príncipe", "Kiribati"],
@@ -137,11 +137,11 @@
   },
   "borders-china": {
     "Wycheproof": ["India", "Russia", "Mongolia", "North Korea"],
-    "Fuji": ["Vietnam", "Pakistan", "Nepal", "Kazakhstan"],
+    "Fuji": ["Vietnam", "Pakistan", "Nepal", "Kazakhstan", "Bangladesh"],
     "Mont Blanc": ["Myanmar", "Laos"],
     "Kilimanjaro": ["Bhutan"],
     "Aconcagua": ["Kyrgyzstan", "Tajikistan"],
-    "Everest": ["Afghanistan"]
+    "Everest": ["Afghanistan", "China"]
   },
   "borders-russia": {
     "Wycheproof": ["China", "Ukraine", "Finland", "Kazakhstan", "Mongolia"],
@@ -172,7 +172,7 @@
     "Mont Blanc": ["Vatican City", "San Marino", "Monaco"],
     "Kilimanjaro": ["Lesotho", "Gambia", "Qatar"],
     "Aconcagua": ["Brunei", "Papua New Guinea", "Timor-Leste"],
-    "Everest": ["Sri Lanka", "Denmark"]
+    "Everest": ["Denmark"]
   },
   "language-english": {
     "Wycheproof": ["United States", "United Kingdom", "Australia", "Canada", "New Zealand", "Ireland"],
@@ -386,31 +386,19 @@
     "Aconcagua": ["Benin", "Cape Verde", "Vanuatu"],
     "Everest": ["Micronesia"]
   },
-  "capital-starts-k": {
-    "Wycheproof": ["Ukraine", "Afghanistan", "Nepal"],
-    "Fuji": ["Malaysia", "Jamaica", "Kuwait", "Uganda", "Sudan", "DR Congo", "Rwanda"],
-    "Everest": ["Saint Vincent and the Grenadines"]
-  },
-  "capital-starts-l": {
-    "Wycheproof": ["United Kingdom", "Portugal", "Peru"],
-    "Fuji": ["Angola", "Zambia", "Slovenia", "Luxembourg"],
+  "capital-starts-k-or-l": {
+    "Wycheproof": ["United Kingdom", "Portugal", "Ukraine", "Peru"],
+    "Fuji": ["Afghanistan", "Nepal", "Malaysia", "Jamaica", "Kuwait", "Uganda", "Sudan", "DR Congo", "Rwanda", "Angola", "Zambia", "Slovenia", "Luxembourg"],
     "Mont Blanc": ["Malawi", "Togo"],
     "Kilimanjaro": ["Gabon"],
-    "Everest": ["Eswatini"]
+    "Everest": ["Saint Vincent and the Grenadines", "Eswatini"]
   },
-  "capital-starts-t": {
-    "Wycheproof": ["Japan", "Iran"],
-    "Fuji": ["Tunisia", "Georgia", "Albania", "Estonia", "Libya"],
-    "Mont Blanc": ["Uzbekistan"],
-    "Kilimanjaro": ["Honduras"],
-    "Everest": ["Bhutan"]
-  },
-  "capital-starts-n": {
-    "Wycheproof": ["India", "Kenya"],
-    "Fuji": ["Cyprus", "Bahamas", "Niger"],
-    "Mont Blanc": ["Chad", "Mauritania"],
-    "Kilimanjaro": ["Myanmar", "Tonga"],
-    "Everest": ["Palau"]
+  "capital-starts-n-or-t": {
+    "Wycheproof": ["Japan", "India", "Iran", "Kenya"],
+    "Fuji": ["Cyprus", "Bahamas", "Niger", "Tunisia", "Georgia", "Albania", "Estonia", "Libya"],
+    "Mont Blanc": ["Chad", "Mauritania", "Uzbekistan"],
+    "Kilimanjaro": ["Myanmar", "Tonga", "Honduras"],
+    "Everest": ["Palau", "Bhutan"]
   },
   "capitals-europe": {
     "Wycheproof": ["London", "Paris", "Berlin", "Rome", "Madrid"],

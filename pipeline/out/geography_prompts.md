@@ -1,23 +1,21 @@
 # Geography prompts (generated)
 
-195 countries, 765 accepted spellings, 53 prompts kept, 1 dropped (< 10 answers).
+195 countries, 765 accepted spellings, 51 prompts kept, 1 dropped (< 10 answers).
 
 | Theme | Prompt | Answers | Wycheproof (20) | Everest (100) |
 | --- | --- | --- | --- | --- |
 | borders | Name a country that borders at least 6 other countries | 34 | Brazil, China, Russia | France, Italy |
-| borders | Name a country that borders China | 14 | India, Mongolia, North Korea, Russia | Afghanistan |
-| borders | Name a country that borders exactly one other country | 18 | Canada, Dominican Republic, Haiti, Portugal | Denmark, Sri Lanka |
+| borders | Name a country that borders China or India | 16 | India, Mongolia, North Korea, Russia | Afghanistan, China |
+| borders | Name a country that borders exactly one other country | 17 | Canada, Dominican Republic, Haiti, Portugal | Denmark |
 | borders | Name a country that borders Germany or France | 14 | Belgium, France, Germany, Italy, Spain, Switzerland | Denmark |
 | borders | Name a country that borders Russia | 14 | China, Finland, Kazakhstan, Mongolia, Ukraine | North Korea |
 | capital | Name a country whose capital starts with A | 16 | Greece, Netherlands, Türkiye | Samoa |
 | capital | Name a country whose capital starts with B | 25 | Belgium, China, Germany | Brazil |
-| capital | Name a country whose capital starts with K | 11 | Afghanistan, Nepal, Ukraine | Saint Vincent and the Grenadines |
-| capital | Name a country whose capital starts with L | 11 | Peru, Portugal, United Kingdom | Eswatini |
+| capital | Name a country whose capital starts with K or L | 22 | Peru, Portugal, Ukraine, United Kingdom | Eswatini, Saint Vincent and the Grenadines |
 | capital | Name a country whose capital starts with M | 18 | Mexico, Russia, Spain | Equatorial Guinea |
-| capital | Name a country whose capital starts with N | 10 | India, Kenya | Palau |
+| capital | Name a country whose capital starts with N or T | 20 | India, Iran, Japan, Kenya | Bhutan, Palau |
 | capital | Name a country whose capital starts with P | 16 | Czechia, France | Micronesia |
 | capital | Name a country whose capital starts with S | 17 | Chile, South Korea, Sweden | Kiribati |
-| capital | Name a country whose capital starts with T | 10 | Iran, Japan | Bhutan |
 | currency | Name a country whose currency is called a dollar | 34 | Australia, Canada, United States | Cambodia, Timor-Leste |
 | currency | Name a country that uses the euro | 26 | France, Germany, Italy, Spain | Montenegro, Zimbabwe |
 | currency | Name a country whose currency is called a franc | 22 | Switzerland | Guinea-Bissau |
@@ -43,7 +41,7 @@
 | physical | Name a country larger than 1,000,000 km² | 29 | Australia, Brazil, Canada, China, Russia, United States | Bolivia, Mauritania |
 | physical | Name a country smaller than 1,000 km² | 25 | Liechtenstein, Monaco, San Marino, Vatican City | Kiribati, Micronesia |
 | physical | Name a landlocked country | 44 | Austria, Switzerland | Azerbaijan, Turkmenistan |
-| physical | Name a country with no land borders | 38 | Australia, Iceland, Japan, New Zealand | Bahrain, Singapore |
+| physical | Name a country with no land borders | 39 | Australia, Iceland, Japan, New Zealand | Bahrain, Singapore |
 | region | Name a country in Africa | 54 | Egypt, Kenya, Morocco, Nigeria, South Africa | Cape Verde, Comoros |
 | region | Name a country in Asia | 47 | China, India, Japan, South Korea, Thailand | Armenia, Georgia |
 | region | Name a country in the Caribbean | 13 | Cuba, Jamaica | Saint Vincent and the Grenadines |
@@ -91,7 +89,7 @@
 
 **Name a landlocked country** (44): Switzerland (20), Austria (20), Afghanistan (40), Hungary (40), Czechia (40), Nepal (40), Bolivia (40), Mongolia (40), Paraguay (40), Uganda (55), Ethiopia (55), Zimbabwe (55), Serbia (55), Kazakhstan (55), Luxembourg (55), Zambia (55), Slovakia (55), Vatican City (55), Liechtenstein (55), Rwanda (70), Belarus (70), Laos (70), Chad (70), Mali (70), Niger (70), Botswana (70), San Marino (70), Andorra (70), Armenia (85), South Sudan (85), Malawi (85), Central African Republic (85), Uzbekistan (85), Moldova (85), Kyrgyzstan (85), Tajikistan (85), North Macedonia (85), Bhutan (85), Burundi (85), Burkina Faso (85), Lesotho (85), Eswatini (85), Azerbaijan (100), Turkmenistan (100)
 
-**Name a country with no land borders** (38): Australia (20), Japan (20), New Zealand (20), Iceland (20), Philippines (40), Cuba (40), Jamaica (40), Fiji (40), Malta (40), Madagascar (40), Maldives (40), Cyprus (55), Bahamas (55), Barbados (55), Samoa (55), Mauritius (55), Seychelles (55), Trinidad and Tobago (70), Tonga (70), Nauru (70), Cape Verde (70), Tuvalu (70), Grenada (85), Marshall Islands (85), Saint Lucia (85), Solomon Islands (85), Antigua and Barbuda (85), Vanuatu (85), Saint Vincent and the Grenadines (85), Palau (85), Micronesia (85), Dominica (85), Saint Kitts and Nevis (85), Kiribati (85), São Tomé and Príncipe (85), Comoros (85), Singapore (100), Bahrain (100)
+**Name a country with no land borders** (39): Australia (20), Japan (20), New Zealand (20), Iceland (20), Philippines (40), Cuba (40), Jamaica (40), Sri Lanka (40), Fiji (40), Malta (40), Madagascar (40), Maldives (40), Cyprus (55), Bahamas (55), Barbados (55), Samoa (55), Mauritius (55), Seychelles (55), Trinidad and Tobago (70), Tonga (70), Nauru (70), Cape Verde (70), Tuvalu (70), Grenada (85), Marshall Islands (85), Saint Lucia (85), Solomon Islands (85), Antigua and Barbuda (85), Vanuatu (85), Saint Vincent and the Grenadines (85), Palau (85), Micronesia (85), Dominica (85), Saint Kitts and Nevis (85), Kiribati (85), São Tomé and Príncipe (85), Comoros (85), Singapore (100), Bahrain (100)
 
 **Name a country larger than 1,000,000 km²** (29): United States (20), China (20), Australia (20), Canada (20), Russia (20), Brazil (20), India (40), Argentina (40), Algeria (40), Kazakhstan (40), Mexico (55), Indonesia (55), Saudi Arabia (55), DR Congo (55), Iran (70), Egypt (70), Sudan (70), Libya (70), South Africa (85), Colombia (85), Peru (85), Ethiopia (85), Angola (85), Mongolia (85), Chad (85), Mali (85), Niger (85), Bolivia (100), Mauritania (100)
 
@@ -123,7 +121,7 @@
 
 **Name a country in Northern Europe** (10): Sweden (20), Norway (20), Denmark (20), Finland (20), Iceland (40), Estonia (55), Latvia (55), Lithuania (70), United Kingdom (100), Ireland (100)
 
-**Name a country that borders China** (14): India (20), Russia (20), North Korea (20), Mongolia (20), Pakistan (40), Vietnam (40), Nepal (40), Kazakhstan (40), Myanmar (55), Laos (55), Bhutan (70), Kyrgyzstan (85), Tajikistan (85), Afghanistan (100)
+**Name a country that borders China or India** (16): India (20), Russia (20), North Korea (20), Mongolia (20), Pakistan (40), Vietnam (40), Bangladesh (40), Nepal (40), Kazakhstan (40), Myanmar (55), Laos (55), Bhutan (70), Kyrgyzstan (85), Tajikistan (85), China (100), Afghanistan (100)
 
 **Name a country that borders Russia** (14): China (20), Ukraine (20), Finland (20), Kazakhstan (20), Mongolia (20), Norway (40), Georgia (40), Estonia (40), Belarus (40), Latvia (40), Azerbaijan (55), Poland (85), Lithuania (85), North Korea (100)
 
@@ -131,7 +129,7 @@
 
 **Name a country that borders at least 6 other countries** (34): China (20), Russia (20), Brazil (20), India (40), Germany (40), DR Congo (40), Ukraine (55), Türkiye (55), Poland (55), Austria (55), Hungary (55), Sudan (55), Serbia (55), Tanzania (55), Zambia (55), Iran (70), Iraq (70), Afghanistan (70), Saudi Arabia (70), Libya (70), Algeria (70), Chad (70), Mali (70), Niger (70), South Africa (85), Ethiopia (85), Cameroon (85), South Sudan (85), Central African Republic (85), Mozambique (85), Guinea (85), Burkina Faso (85), France (100), Italy (100)
 
-**Name a country that borders exactly one other country** (18): Canada (20), Portugal (20), Haiti (20), Dominican Republic (20), United Kingdom (40), Ireland (40), South Korea (40), Monaco (55), Vatican City (55), San Marino (55), Qatar (70), Gambia (70), Lesotho (70), Papua New Guinea (85), Brunei (85), Timor-Leste (85), Denmark (100), Sri Lanka (100)
+**Name a country that borders exactly one other country** (17): Canada (20), Portugal (20), Haiti (20), Dominican Republic (20), United Kingdom (40), Ireland (40), South Korea (40), Monaco (55), Vatican City (55), San Marino (55), Qatar (70), Gambia (70), Lesotho (70), Papua New Guinea (85), Brunei (85), Timor-Leste (85), Denmark (100)
 
 **Name a country where English is an official language** (59): United States (20), Australia (20), Canada (20), United Kingdom (20), Ireland (20), New Zealand (20), India (40), South Africa (40), Singapore (40), Nigeria (40), Philippines (40), Kenya (40), Jamaica (40), Ghana (40), Malta (40), Bahamas (40), Barbados (40), Pakistan (55), Uganda (55), Zimbabwe (55), Fiji (55), Liberia (55), Zambia (55), Trinidad and Tobago (55), Sierra Leone (55), Guyana (55), Namibia (55), Belize (55), Botswana (55), Malaysia (70), Tanzania (70), Cameroon (70), Samoa (70), Malawi (70), Papua New Guinea (70), Mauritius (70), Tonga (70), Gambia (70), Grenada (70), Saint Lucia (70), Seychelles (70), Sudan (85), South Sudan (85), Marshall Islands (85), Solomon Islands (85), Nauru (85), Antigua and Barbuda (85), Lesotho (85), Eswatini (85), Vanuatu (85), Saint Vincent and the Grenadines (85), Palau (85), Micronesia (85), Dominica (85), Saint Kitts and Nevis (85), Kiribati (85), Tuvalu (85), Rwanda (100), Eritrea (100)
 
@@ -187,13 +185,9 @@
 
 **Name a country whose capital starts with P** (16): France (20), Czechia (20), South Africa (40), North Korea (40), Haiti (40), Cambodia (40), Panama (40), Trinidad and Tobago (55), Mauritius (55), Montenegro (55), Papua New Guinea (70), Suriname (70), Benin (85), Cape Verde (85), Vanuatu (85), Micronesia (100)
 
-**Name a country whose capital starts with K** (11): Ukraine (20), Afghanistan (20), Nepal (20), Malaysia (40), Jamaica (40), Sudan (40), Uganda (40), Kuwait (40), DR Congo (40), Rwanda (40), Saint Vincent and the Grenadines (100)
+**Name a country whose capital starts with K or L** (22): United Kingdom (20), Ukraine (20), Portugal (20), Peru (20), Malaysia (40), Afghanistan (40), Jamaica (40), Sudan (40), Nepal (40), Uganda (40), Kuwait (40), DR Congo (40), Luxembourg (40), Rwanda (40), Zambia (40), Slovenia (40), Angola (40), Malawi (55), Togo (55), Gabon (70), Eswatini (100), Saint Vincent and the Grenadines (100)
 
-**Name a country whose capital starts with L** (11): United Kingdom (20), Portugal (20), Peru (20), Luxembourg (40), Zambia (40), Slovenia (40), Angola (40), Malawi (55), Togo (55), Gabon (70), Eswatini (100)
-
-**Name a country whose capital starts with T** (10): Japan (20), Iran (20), Libya (40), Georgia (40), Tunisia (40), Estonia (40), Albania (40), Uzbekistan (55), Honduras (70), Bhutan (100)
-
-**Name a country whose capital starts with N** (10): India (20), Kenya (20), Cyprus (40), Bahamas (40), Niger (40), Chad (55), Mauritania (55), Myanmar (70), Tonga (70), Palau (100)
+**Name a country whose capital starts with N or T** (20): India (20), Japan (20), Iran (20), Kenya (20), Libya (40), Georgia (40), Cyprus (40), Tunisia (40), Bahamas (40), Estonia (40), Albania (40), Niger (40), Chad (55), Uzbekistan (55), Mauritania (55), Myanmar (70), Honduras (70), Tonga (70), Bhutan (100), Palau (100)
 
 **Name a capital city in Europe** (46): London (20), Paris (20), Rome (20), Berlin (20), Madrid (20), Moscow (40), Dublin (40), Amsterdam (40), Brussels (40), Vienna (40), Athens (40), Stockholm (40), Copenhagen (40), Prague (40), Lisbon (40), Oslo (40), Warsaw (55), Monaco (55), Luxembourg (55), Budapest (55), Kyiv (55), Vatican City (55), Helsinki (55), Bucharest (55), Bern (55), Reykjavik (55), Sofia (70), The Hague (70), Belgrade (70), Minsk (70), Sarajevo (70), Riga (70), Zagreb (70), Vilnius (70), Tallinn (70), Bratislava (70), Ljubljana (70), Tirana (70), Valletta (70), City of San Marino (85), Skopje (85), Andorra la Vella (85), Chișinău (85), Podgorica (85), Vaduz (85), Nicosia (100)
 

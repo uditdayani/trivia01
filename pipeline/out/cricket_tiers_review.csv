@@ -313,48 +313,111 @@ Name a bowler who has taken 25+ wickets in one IPL season,M Morkel,Aconcagua,85,
 Name a bowler who has taken 25+ wickets in one IPL season,M Prasidh Krishna,Aconcagua,85,78
 Name a bowler who has taken 25+ wickets in one IPL season,TA Boult,Aconcagua,85,124
 Name a bowler who has taken 25+ wickets in one IPL season,JP Faulkner,Everest,100,60
-Name a player who has won the IPL Orange Cap (most runs in a season),V Kohli,Wycheproof,20,282
-Name a player who has won the IPL Orange Cap (most runs in a season),DA Warner,Wycheproof,20,184
-Name a player who has won the IPL Orange Cap (most runs in a season),KL Rahul,Fuji,40,160
-Name a player who has won the IPL Orange Cap (most runs in a season),CH Gayle,Fuji,40,141
-Name a player who has won the IPL Orange Cap (most runs in a season),JC Buttler,Fuji,40,138
-Name a player who has won the IPL Orange Cap (most runs in a season),Shubman Gill,Mont Blanc,55,134
-Name a player who has won the IPL Orange Cap (most runs in a season),RD Gaikwad,Mont Blanc,55,85
-Name a player who has won the IPL Orange Cap (most runs in a season),KS Williamson,Mont Blanc,55,79
-Name a player who has won the IPL Orange Cap (most runs in a season),SR Tendulkar,Kilimanjaro,70,78
-Name a player who has won the IPL Orange Cap (most runs in a season),SE Marsh,Kilimanjaro,70,71
-Name a player who has won the IPL Orange Cap (most runs in a season),MEK Hussey,Kilimanjaro,70,59
-Name a player who has won the IPL Orange Cap (most runs in a season),B Sai Sudharsan,Aconcagua,85,57
-Name a player who has won the IPL Orange Cap (most runs in a season),ML Hayden,Aconcagua,85,32
-Name a player who has won the IPL Orange Cap (most runs in a season),V Suryavanshi,Aconcagua,85,23
-Name a player who has won the IPL Orange Cap (most runs in a season),RV Uthappa,Everest,100,205
-Name a player who has won the IPL Purple Cap (most wickets in a season),B Kumar,Wycheproof,20,206
-Name a player who has won the IPL Purple Cap (most wickets in a season),YS Chahal,Wycheproof,20,189
-Name a player who has won the IPL Purple Cap (most wickets in a season),DJ Bravo,Fuji,40,160
-Name a player who has won the IPL Purple Cap (most wickets in a season),Mohammed Shami,Fuji,40,132
-Name a player who has won the IPL Purple Cap (most wickets in a season),HV Patel,Fuji,40,123
-Name a player who has won the IPL Purple Cap (most wickets in a season),SL Malinga,Mont Blanc,55,122
-Name a player who has won the IPL Purple Cap (most wickets in a season),K Rabada,Mont Blanc,55,101
-Name a player who has won the IPL Purple Cap (most wickets in a season),PP Ojha,Mont Blanc,55,92
-Name a player who has won the IPL Purple Cap (most wickets in a season),RP Singh,Kilimanjaro,70,82
-Name a player who has won the IPL Purple Cap (most wickets in a season),M Prasidh Krishna,Kilimanjaro,70,78
-Name a player who has won the IPL Purple Cap (most wickets in a season),M Morkel,Kilimanjaro,70,70
-Name a player who has won the IPL Purple Cap (most wickets in a season),Imran Tahir,Aconcagua,85,59
-Name a player who has won the IPL Purple Cap (most wickets in a season),AJ Tye,Aconcagua,85,30
-Name a player who has won the IPL Purple Cap (most wickets in a season),Sohail Tanvir,Aconcagua,85,11
-Name a player who has won the IPL Purple Cap (most wickets in a season),MM Sharma,Everest,100,120
-Name a player with 15+ IPL Player of the Match awards,AB de Villiers,Wycheproof,20,183
-Name a player with 15+ IPL Player of the Match awards,CH Gayle,Fuji,40,141
-Name a player with 15+ IPL Player of the Match awards,V Kohli,Fuji,40,282
-Name a player with 15+ IPL Player of the Match awards,RG Sharma,Mont Blanc,55,281
-Name a player with 15+ IPL Player of the Match awards,DA Warner,Mont Blanc,55,184
-Name a player with 15+ IPL Player of the Match awards,MS Dhoni,Kilimanjaro,70,277
-Name a player with 15+ IPL Player of the Match awards,SP Narine,Kilimanjaro,70,201
-Name a player with 15+ IPL Player of the Match awards,KL Rahul,Aconcagua,85,160
-Name a player with 15+ IPL Player of the Match awards,RA Jadeja,Aconcagua,85,267
-Name a player with 15+ IPL Player of the Match awards,AD Russell,Aconcagua,85,139
-Name a player with 15+ IPL Player of the Match awards,SR Watson,Aconcagua,85,145
-Name a player with 15+ IPL Player of the Match awards,YK Pathan,Everest,100,174
+Name a player who finished in the top 3 run-scorers of an IPL season,V Kohli,Wycheproof,20,282
+Name a player who finished in the top 3 run-scorers of an IPL season,S Dhawan,Wycheproof,20,222
+Name a player who finished in the top 3 run-scorers of an IPL season,AM Rahane,Wycheproof,20,212
+Name a player who finished in the top 3 run-scorers of an IPL season,SK Raina,Wycheproof,20,204
+Name a player who finished in the top 3 run-scorers of an IPL season,DA Warner,Fuji,40,184
+Name a player who finished in the top 3 run-scorers of an IPL season,AB de Villiers,Fuji,40,183
+Name a player who finished in the top 3 run-scorers of an IPL season,SA Yadav,Fuji,40,179
+Name a player who finished in the top 3 run-scorers of an IPL season,KL Rahul,Fuji,40,160
+Name a player who finished in the top 3 run-scorers of an IPL season,F du Plessis,Fuji,40,154
+Name a player who finished in the top 3 run-scorers of an IPL season,G Gambhir,Fuji,40,154
+Name a player who finished in the top 3 run-scorers of an IPL season,CH Gayle,Mont Blanc,55,141
+Name a player who finished in the top 3 run-scorers of an IPL season,GJ Maxwell,Mont Blanc,55,141
+Name a player who finished in the top 3 run-scorers of an IPL season,RR Pant,Mont Blanc,55,139
+Name a player who finished in the top 3 run-scorers of an IPL season,JC Buttler,Mont Blanc,55,138
+Name a player who finished in the top 3 run-scorers of an IPL season,Shubman Gill,Mont Blanc,55,134
+Name a player who finished in the top 3 run-scorers of an IPL season,Q de Kock,Mont Blanc,55,118
+Name a player who finished in the top 3 run-scorers of an IPL season,JH Kallis,Kilimanjaro,70,98
+Name a player who finished in the top 3 run-scorers of an IPL season,R Parag,Kilimanjaro,70,97
+Name a player who finished in the top 3 run-scorers of an IPL season,DR Smith,Kilimanjaro,70,91
+Name a player who finished in the top 3 run-scorers of an IPL season,RD Gaikwad,Kilimanjaro,70,85
+Name a player who finished in the top 3 run-scorers of an IPL season,AC Gilchrist,Kilimanjaro,70,80
+Name a player who finished in the top 3 run-scorers of an IPL season,KS Williamson,Kilimanjaro,70,79
+Name a player who finished in the top 3 run-scorers of an IPL season,SR Tendulkar,Aconcagua,85,78
+Name a player who finished in the top 3 run-scorers of an IPL season,SE Marsh,Aconcagua,85,71
+Name a player who finished in the top 3 run-scorers of an IPL season,MEK Hussey,Aconcagua,85,59
+Name a player who finished in the top 3 run-scorers of an IPL season,B Sai Sudharsan,Aconcagua,85,57
+Name a player who finished in the top 3 run-scorers of an IPL season,ML Hayden,Aconcagua,85,32
+Name a player who finished in the top 3 run-scorers of an IPL season,ST Jayasuriya,Aconcagua,85,30
+Name a player who finished in the top 3 run-scorers of an IPL season,DP Conway,Aconcagua,85,29
+Name a player who finished in the top 3 run-scorers of an IPL season,LMP Simmons,Aconcagua,85,29
+Name a player who finished in the top 3 run-scorers of an IPL season,V Suryavanshi,Aconcagua,85,23
+Name a player who finished in the top 3 run-scorers of an IPL season,RV Uthappa,Everest,100,205
+Name a player who finished in the top 3 wicket-takers of an IPL season,B Kumar,Wycheproof,20,206
+Name a player who finished in the top 3 wicket-takers of an IPL season,SP Narine,Wycheproof,20,201
+Name a player who finished in the top 3 wicket-takers of an IPL season,YS Chahal,Wycheproof,20,189
+Name a player who finished in the top 3 wicket-takers of an IPL season,Harbhajan Singh,Wycheproof,20,163
+Name a player who finished in the top 3 wicket-takers of an IPL season,A Mishra,Wycheproof,20,162
+Name a player who finished in the top 3 wicket-takers of an IPL season,DJ Bravo,Fuji,40,160
+Name a player who finished in the top 3 wicket-takers of an IPL season,JJ Bumrah,Fuji,40,158
+Name a player who finished in the top 3 wicket-takers of an IPL season,Rashid Khan,Fuji,40,153
+Name a player who finished in the top 3 wicket-takers of an IPL season,SR Watson,Fuji,40,145
+Name a player who finished in the top 3 wicket-takers of an IPL season,Mohammed Shami,Fuji,40,132
+Name a player who finished in the top 3 wicket-takers of an IPL season,TA Boult,Fuji,40,124
+Name a player who finished in the top 3 wicket-takers of an IPL season,HV Patel,Fuji,40,123
+Name a player who finished in the top 3 wicket-takers of an IPL season,SL Malinga,Mont Blanc,55,122
+Name a player who finished in the top 3 wicket-takers of an IPL season,JD Unadkat,Mont Blanc,55,116
+Name a player who finished in the top 3 wicket-takers of an IPL season,SN Thakur,Mont Blanc,55,114
+Name a player who finished in the top 3 wicket-takers of an IPL season,DL Chahar,Mont Blanc,55,103
+Name a player who finished in the top 3 wicket-takers of an IPL season,K Rabada,Mont Blanc,55,101
+Name a player who finished in the top 3 wicket-takers of an IPL season,CV Varun,Mont Blanc,55,94
+Name a player who finished in the top 3 wicket-takers of an IPL season,PP Ojha,Mont Blanc,55,92
+Name a player who finished in the top 3 wicket-takers of an IPL season,A Nehra,Mont Blanc,55,88
+Name a player who finished in the top 3 wicket-takers of an IPL season,Avesh Khan,Kilimanjaro,70,82
+Name a player who finished in the top 3 wicket-takers of an IPL season,RP Singh,Kilimanjaro,70,82
+Name a player who finished in the top 3 wicket-takers of an IPL season,M Prasidh Krishna,Kilimanjaro,70,78
+Name a player who finished in the top 3 wicket-takers of an IPL season,M Morkel,Kilimanjaro,70,70
+Name a player who finished in the top 3 wicket-takers of an IPL season,JC Archer,Kilimanjaro,70,68
+Name a player who finished in the top 3 wicket-takers of an IPL season,MM Patel,Kilimanjaro,70,63
+Name a player who finished in the top 3 wicket-takers of an IPL season,JP Faulkner,Kilimanjaro,70,60
+Name a player who finished in the top 3 wicket-takers of an IPL season,Imran Tahir,Kilimanjaro,70,59
+Name a player who finished in the top 3 wicket-takers of an IPL season,S Kaul,Aconcagua,85,55
+Name a player who finished in the top 3 wicket-takers of an IPL season,SK Warne,Aconcagua,85,55
+Name a player who finished in the top 3 wicket-takers of an IPL season,MG Johnson,Aconcagua,85,54
+Name a player who finished in the top 3 wicket-takers of an IPL season,JR Hazlewood,Aconcagua,85,52
+Name a player who finished in the top 3 wicket-takers of an IPL season,Noor Ahmad,Aconcagua,85,51
+Name a player who finished in the top 3 wicket-takers of an IPL season,S Sreesanth,Aconcagua,85,44
+Name a player who finished in the top 3 wicket-takers of an IPL season,A Kumble,Aconcagua,85,42
+Name a player who finished in the top 3 wicket-takers of an IPL season,S Aravind,Aconcagua,85,38
+Name a player who finished in the top 3 wicket-takers of an IPL season,PWH de Silva,Aconcagua,85,37
+Name a player who finished in the top 3 wicket-takers of an IPL season,AJ Tye,Aconcagua,85,30
+Name a player who finished in the top 3 wicket-takers of an IPL season,Sohail Tanvir,Aconcagua,85,11
+Name a player who finished in the top 3 wicket-takers of an IPL season,MM Sharma,Everest,100,120
+Name a player with 10+ IPL Player of the Match awards,AB de Villiers,Wycheproof,20,183
+Name a player with 10+ IPL Player of the Match awards,CH Gayle,Wycheproof,20,141
+Name a player with 10+ IPL Player of the Match awards,V Kohli,Wycheproof,20,282
+Name a player with 10+ IPL Player of the Match awards,RG Sharma,Wycheproof,20,281
+Name a player with 10+ IPL Player of the Match awards,DA Warner,Fuji,40,184
+Name a player with 10+ IPL Player of the Match awards,MS Dhoni,Fuji,40,277
+Name a player with 10+ IPL Player of the Match awards,SP Narine,Fuji,40,201
+Name a player with 10+ IPL Player of the Match awards,KL Rahul,Fuji,40,160
+Name a player with 10+ IPL Player of the Match awards,RA Jadeja,Fuji,40,267
+Name a player with 10+ IPL Player of the Match awards,AD Russell,Fuji,40,139
+Name a player with 10+ IPL Player of the Match awards,SR Watson,Mont Blanc,55,145
+Name a player with 10+ IPL Player of the Match awards,JC Buttler,Mont Blanc,55,138
+Name a player with 10+ IPL Player of the Match awards,KA Pollard,Mont Blanc,55,189
+Name a player with 10+ IPL Player of the Match awards,Rashid Khan,Mont Blanc,55,153
+Name a player with 10+ IPL Player of the Match awards,SK Raina,Mont Blanc,55,204
+Name a player with 10+ IPL Player of the Match awards,SV Samson,Mont Blanc,55,190
+Name a player with 10+ IPL Player of the Match awards,Shubman Gill,Kilimanjaro,70,134
+Name a player with 10+ IPL Player of the Match awards,AM Rahane,Kilimanjaro,70,212
+Name a player with 10+ IPL Player of the Match awards,G Gambhir,Kilimanjaro,70,154
+Name a player with 10+ IPL Player of the Match awards,A Mishra,Kilimanjaro,70,162
+Name a player with 10+ IPL Player of the Match awards,MEK Hussey,Kilimanjaro,70,59
+Name a player with 10+ IPL Player of the Match awards,RD Gaikwad,Kilimanjaro,70,85
+Name a player with 10+ IPL Player of the Match awards,S Dhawan,Aconcagua,85,222
+Name a player with 10+ IPL Player of the Match awards,DR Smith,Aconcagua,85,91
+Name a player with 10+ IPL Player of the Match awards,SS Iyer,Aconcagua,85,147
+Name a player with 10+ IPL Player of the Match awards,V Sehwag,Aconcagua,85,104
+Name a player with 10+ IPL Player of the Match awards,AT Rayudu,Aconcagua,85,204
+Name a player with 10+ IPL Player of the Match awards,F du Plessis,Aconcagua,85,154
+Name a player with 10+ IPL Player of the Match awards,JH Kallis,Aconcagua,85,98
+Name a player with 10+ IPL Player of the Match awards,JJ Bumrah,Aconcagua,85,158
+Name a player with 10+ IPL Player of the Match awards,SA Yadav,Aconcagua,85,179
+Name a player with 10+ IPL Player of the Match awards,UT Yadav,Aconcagua,85,148
+Name a player with 10+ IPL Player of the Match awards,YK Pathan,Everest,100,174
 Name a player who was Player of the Match in an IPL final,V Kohli,Wycheproof,20,282
 Name a player who was Player of the Match in an IPL final,RG Sharma,Wycheproof,20,281
 Name a player who was Player of the Match in an IPL final,SK Raina,Fuji,40,204
@@ -1194,19 +1257,41 @@ Name a player who has played for Gujarat Titans,Kartik Tyagi,Aconcagua,85,34
 Name a player who has played for Gujarat Titans,Kumar Kushagra,Aconcagua,85,5
 Name a player who has played for Gujarat Titans,I Sharma,Everest,100,117
 Name a player who has played for Gujarat Titans,UT Yadav,Everest,100,148
-Name a player with 200+ IPL matches,V Kohli,Wycheproof,20,282
-Name a player with 200+ IPL matches,RG Sharma,Fuji,40,281
-Name a player with 200+ IPL matches,MS Dhoni,Fuji,40,277
-Name a player with 200+ IPL matches,RA Jadeja,Mont Blanc,55,267
-Name a player with 200+ IPL matches,KD Karthik,Mont Blanc,55,257
-Name a player with 200+ IPL matches,S Dhawan,Kilimanjaro,70,222
-Name a player with 200+ IPL matches,R Ashwin,Kilimanjaro,70,219
-Name a player with 200+ IPL matches,AM Rahane,Aconcagua,85,212
-Name a player with 200+ IPL matches,B Kumar,Aconcagua,85,206
-Name a player with 200+ IPL matches,RV Uthappa,Aconcagua,85,205
-Name a player with 200+ IPL matches,SK Raina,Aconcagua,85,204
-Name a player with 200+ IPL matches,SP Narine,Aconcagua,85,201
-Name a player with 200+ IPL matches,AT Rayudu,Everest,100,204
+Name a player with 150+ IPL matches,V Kohli,Wycheproof,20,282
+Name a player with 150+ IPL matches,RG Sharma,Wycheproof,20,281
+Name a player with 150+ IPL matches,MS Dhoni,Wycheproof,20,277
+Name a player with 150+ IPL matches,RA Jadeja,Wycheproof,20,267
+Name a player with 150+ IPL matches,KD Karthik,Fuji,40,257
+Name a player with 150+ IPL matches,S Dhawan,Fuji,40,222
+Name a player with 150+ IPL matches,R Ashwin,Fuji,40,219
+Name a player with 150+ IPL matches,AM Rahane,Fuji,40,212
+Name a player with 150+ IPL matches,B Kumar,Fuji,40,206
+Name a player with 150+ IPL matches,RV Uthappa,Fuji,40,205
+Name a player with 150+ IPL matches,SK Raina,Mont Blanc,55,204
+Name a player with 150+ IPL matches,SP Narine,Mont Blanc,55,201
+Name a player with 150+ IPL matches,PP Chawla,Mont Blanc,55,192
+Name a player with 150+ IPL matches,SV Samson,Mont Blanc,55,190
+Name a player with 150+ IPL matches,KA Pollard,Mont Blanc,55,189
+Name a player with 150+ IPL matches,YS Chahal,Mont Blanc,55,189
+Name a player with 150+ IPL matches,DA Warner,Mont Blanc,55,184
+Name a player with 150+ IPL matches,AB de Villiers,Kilimanjaro,70,183
+Name a player with 150+ IPL matches,MK Pandey,Kilimanjaro,70,180
+Name a player with 150+ IPL matches,SA Yadav,Kilimanjaro,70,179
+Name a player with 150+ IPL matches,AR Patel,Kilimanjaro,70,177
+Name a player with 150+ IPL matches,YK Pathan,Kilimanjaro,70,174
+Name a player with 150+ IPL matches,WP Saha,Kilimanjaro,70,169
+Name a player with 150+ IPL matches,Harbhajan Singh,Kilimanjaro,70,163
+Name a player with 150+ IPL matches,A Mishra,Aconcagua,85,162
+Name a player with 150+ IPL matches,HH Pandya,Aconcagua,85,162
+Name a player with 150+ IPL matches,DJ Bravo,Aconcagua,85,160
+Name a player with 150+ IPL matches,KL Rahul,Aconcagua,85,160
+Name a player with 150+ IPL matches,JJ Bumrah,Aconcagua,85,158
+Name a player with 150+ IPL matches,KH Pandya,Aconcagua,85,158
+Name a player with 150+ IPL matches,F du Plessis,Aconcagua,85,154
+Name a player with 150+ IPL matches,G Gambhir,Aconcagua,85,154
+Name a player with 150+ IPL matches,Rashid Khan,Aconcagua,85,153
+Name a player with 150+ IPL matches,DA Miller,Aconcagua,85,152
+Name a player with 150+ IPL matches,AT Rayudu,Everest,100,204
 Name a player who has played in 15+ IPL seasons,V Kohli,Wycheproof,20,282
 Name a player who has played in 15+ IPL seasons,RG Sharma,Wycheproof,20,281
 Name a player who has played in 15+ IPL seasons,MS Dhoni,Fuji,40,277
@@ -1290,17 +1375,41 @@ Name a player who has made a stumping in the IPL,SW Billings,Aconcagua,85,30
 Name a player who has made a stumping in the IPL,T Stubbs,Aconcagua,85,47
 Name a player who has made a stumping in the IPL,TL Seifert,Aconcagua,85,6
 Name a player who has made a stumping in the IPL,AT Rayudu,Everest,100,204
-"Name a player with 1,000+ IPL runs and 50+ IPL wickets",RA Jadeja,Wycheproof,20,267
-"Name a player with 1,000+ IPL runs and 50+ IPL wickets",SP Narine,Fuji,40,201
-"Name a player with 1,000+ IPL runs and 50+ IPL wickets",KA Pollard,Fuji,40,189
-"Name a player with 1,000+ IPL runs and 50+ IPL wickets",AR Patel,Mont Blanc,55,177
-"Name a player with 1,000+ IPL runs and 50+ IPL wickets",HH Pandya,Mont Blanc,55,162
-"Name a player with 1,000+ IPL runs and 50+ IPL wickets",DJ Bravo,Kilimanjaro,70,160
-"Name a player with 1,000+ IPL runs and 50+ IPL wickets",KH Pandya,Kilimanjaro,70,158
-"Name a player with 1,000+ IPL runs and 50+ IPL wickets",SR Watson,Aconcagua,85,145
-"Name a player with 1,000+ IPL runs and 50+ IPL wickets",AD Russell,Aconcagua,85,139
-"Name a player with 1,000+ IPL runs and 50+ IPL wickets",JH Kallis,Aconcagua,85,98
-"Name a player with 1,000+ IPL runs and 50+ IPL wickets",IK Pathan,Everest,100,103
+Name a player with 500+ IPL runs and 25+ IPL wickets,RA Jadeja,Wycheproof,20,267
+Name a player with 500+ IPL runs and 25+ IPL wickets,R Ashwin,Wycheproof,20,219
+Name a player with 500+ IPL runs and 25+ IPL wickets,SK Raina,Wycheproof,20,204
+Name a player with 500+ IPL runs and 25+ IPL wickets,SP Narine,Wycheproof,20,201
+Name a player with 500+ IPL runs and 25+ IPL wickets,PP Chawla,Fuji,40,192
+Name a player with 500+ IPL runs and 25+ IPL wickets,KA Pollard,Fuji,40,189
+Name a player with 500+ IPL runs and 25+ IPL wickets,AR Patel,Fuji,40,177
+Name a player with 500+ IPL runs and 25+ IPL wickets,YK Pathan,Fuji,40,174
+Name a player with 500+ IPL runs and 25+ IPL wickets,Harbhajan Singh,Fuji,40,163
+Name a player with 500+ IPL runs and 25+ IPL wickets,HH Pandya,Fuji,40,162
+Name a player with 500+ IPL runs and 25+ IPL wickets,DJ Bravo,Mont Blanc,55,160
+Name a player with 500+ IPL runs and 25+ IPL wickets,KH Pandya,Mont Blanc,55,158
+Name a player with 500+ IPL runs and 25+ IPL wickets,Rashid Khan,Mont Blanc,55,153
+Name a player with 500+ IPL runs and 25+ IPL wickets,SR Watson,Mont Blanc,55,145
+Name a player with 500+ IPL runs and 25+ IPL wickets,GJ Maxwell,Mont Blanc,55,141
+Name a player with 500+ IPL runs and 25+ IPL wickets,AD Russell,Mont Blanc,55,139
+Name a player with 500+ IPL runs and 25+ IPL wickets,Yuvraj Singh,Mont Blanc,55,132
+Name a player with 500+ IPL runs and 25+ IPL wickets,R Tewatia,Kilimanjaro,70,124
+Name a player with 500+ IPL runs and 25+ IPL wickets,MP Stoinis,Kilimanjaro,70,123
+Name a player with 500+ IPL runs and 25+ IPL wickets,JH Kallis,Kilimanjaro,70,98
+Name a player with 500+ IPL runs and 25+ IPL wickets,DR Smith,Kilimanjaro,70,91
+Name a player with 500+ IPL runs and 25+ IPL wickets,JA Morkel,Kilimanjaro,70,90
+Name a player with 500+ IPL runs and 25+ IPL wickets,Washington Sundar,Kilimanjaro,70,83
+Name a player with 500+ IPL runs and 25+ IPL wickets,CH Morris,Kilimanjaro,70,81
+Name a player with 500+ IPL runs and 25+ IPL wickets,PJ Cummins,Aconcagua,85,80
+Name a player with 500+ IPL runs and 25+ IPL wickets,MM Ali,Aconcagua,85,73
+Name a player with 500+ IPL runs and 25+ IPL wickets,Shakib Al Hasan,Aconcagua,85,71
+Name a player with 500+ IPL runs and 25+ IPL wickets,MR Marsh,Aconcagua,85,68
+Name a player with 500+ IPL runs and 25+ IPL wickets,SM Curran,Aconcagua,85,64
+Name a player with 500+ IPL runs and 25+ IPL wickets,Shahbaz Ahmed,Aconcagua,85,63
+Name a player with 500+ IPL runs and 25+ IPL wickets,MC Henriques,Aconcagua,85,62
+Name a player with 500+ IPL runs and 25+ IPL wickets,JP Faulkner,Aconcagua,85,60
+Name a player with 500+ IPL runs and 25+ IPL wickets,AD Mathews,Aconcagua,85,49
+Name a player with 500+ IPL runs and 25+ IPL wickets,BA Stokes,Aconcagua,85,45
+Name a player with 500+ IPL runs and 25+ IPL wickets,IK Pathan,Everest,100,103
 Name a bowler who has dismissed Virat Kohli in the IPL,Sandeep Sharma,Wycheproof,20,142
 Name a bowler who has dismissed Virat Kohli in the IPL,A Nehra,Wycheproof,20,88
 Name a bowler who has dismissed Virat Kohli in the IPL,JJ Bumrah,Wycheproof,20,158

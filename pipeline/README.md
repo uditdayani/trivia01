@@ -20,6 +20,9 @@ Python 3.10+. `pip install -r pipeline/requirements.txt` (wordfreq).
 
 - Countries in scope: 193 UN members + Vatican City + Palestine (195).
 - A prompt needs at least 10 correct answers, otherwise it's dropped.
+- A question removed from the build is **retired**, not deleted: past results keep it,
+  but the scheduler never picks it again. Each day's 7 questions run easiest first
+  (most possible answers) to hardest.
 - Accepted spellings live on the country, not the prompt, so "Nigeria" on a
   "landlocked" prompt is recognised as a real country that doesn't fit.
 - Name-based prompts ("starts with C") accept any common English name:

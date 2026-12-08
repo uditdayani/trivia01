@@ -118,6 +118,10 @@ class Country:
         return list(self.raw.get("languages", {}).values())
 
 
+# Pairs the source lists as neighbours that share no land border (only sea).
+NOT_LAND_BORDERS = {frozenset({"IND", "LKA"})}
+
+
 def load() -> list[Country]:
     raw = json.loads((DATA / "countries.json").read_text(encoding="utf-8"))
     chosen = [c for c in raw if c.get("unMember") or c["cca3"] in OBSERVERS]
@@ -125,7 +129,11 @@ def load() -> list[Country]:
     out = []
     for c in chosen:
         c = dict(c)
-        c["borders"] = [b for b in c.get("borders", []) if b in codes]  # drop non-sovereign neighbours
+        c["borders"] = [
+            b for b in c.get("borders", [])
+            if b in codes  # drop non-sovereign neighbours
+            and frozenset({c["cca3"], b}) not in NOT_LAND_BORDERS
+        ]
         out.append(Country(c["cca3"], c["name"]["common"], c))
     return sorted(out, key=lambda c: c.name)
 
@@ -193,7 +201,8 @@ def build_prompts(countries: list[Country]) -> list[PromptDef]:
         add(f"region-{slug}", "region", text, test)
 
     # borders
-    add("borders-china", "borders", "Name a country that borders China", lambda c: "CHN" in c.borders)
+    add("borders-china", "borders", "Name a country that borders China or India",
+        lambda c: "CHN" in c.borders or "IND" in c.borders)
     add("borders-russia", "borders", "Name a country that borders Russia", lambda c: "RUS" in c.borders)
     add("borders-germany-france", "borders", "Name a country that borders Germany or France",
         lambda c: "DEU" in c.borders or "FRA" in c.borders)
@@ -227,9 +236,11 @@ def build_prompts(countries: list[Country]) -> list[PromptDef]:
         lambda c: c.any_name(lambda n: len(n.replace(" ", "")) <= 5))
 
     # capitals
-    for letter in "BMSAPKLTN":
-        add(f"capital-starts-{letter.lower()}", "capital", f"Name a country whose capital starts with {letter}",
-            lambda c, l=letter.lower(): norm(c.capital).startswith(l))
+    # letters with 16+ answers stand alone; rarer pairs are merged so each has 20+
+    for letters in ["B", "M", "S", "A", "P", "KL", "NT"]:
+        slug = "capital-starts-" + "-or-".join(letters.lower())
+        text = "Name a country whose capital starts with " + " or ".join(letters)
+        add(slug, "capital", text, lambda c, ls=letters.lower(): norm(c.capital)[:1] in ls)
 
     _ = by_code
     return P
@@ -319,6 +330,10 @@ def main() -> None:
     L.append(f") as v(slug, theme, text, difficulty, kind) where p.slug = {q(PACK)}")
     L.append("on conflict (slug) do update set theme = excluded.theme, text = excluded.text,")
     L.append("  difficulty = excluded.difficulty, answer_kind = excluded.answer_kind;")
+    L.append("-- questions no longer built are retired: kept for past results, never scheduled again")
+    live = ", ".join(q(s) for s in [p.slug for p, _ in kept] + [cp.slug for cp in city_kept])
+    L.append(f"update prompts set retired = (slug not in ({live}))")
+    L.append(f"where pack_id = (select id from packs where slug = {q(PACK)});")
     L.append("")
     L.append("create temp table _new_answers (prompt_slug text, entity_slug text, w real, tier text, points smallint) on commit drop;")
     L.append("insert into _new_answers values")

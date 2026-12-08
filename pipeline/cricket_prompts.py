@@ -9,7 +9,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 from typing import Callable
 
-from cricket_stats import DEFUNCT, Player, Stats, season_leaders
+from cricket_stats import DEFUNCT, Player, Stats
 
 
 @dataclass
@@ -25,10 +25,23 @@ class CricketPrompt:
     surprise: str = ""
 
 
+def season_top(stats: Stats, key: str, n: int) -> set[str]:
+    """Players who finished in a season's top n for runs or wickets (ties included)."""
+    out: set[str] = set()
+    seasons = sorted({s for p in stats.players.values() for s in p.seasons})
+    for yr in seasons:
+        value = (lambda p: p.runs_by_season[yr]) if key == "runs" else (lambda p: p.wickets_by_season[yr])
+        ranked = sorted((value(p) for p in stats.players.values()), reverse=True)
+        cutoff = ranked[n - 1]
+        if cutoff > 0:
+            out |= {p.pid for p in stats.players.values() if value(p) >= cutoff}
+    return out
+
+
 def build(stats: Stats) -> list[CricketPrompt]:
     by_name = {p.name: p for p in stats.players.values()}
-    orange = {pid for ids in season_leaders(stats, "runs").values() for pid in ids}
-    purple = {pid for ids in season_leaders(stats, "wickets").values() for pid in ids}
+    top_runs = season_top(stats, "runs", 3)
+    top_wkts = season_top(stats, "wickets", 3)
     latest = max(stats.finals)
     kohli, dhoni, rohit = by_name["V Kohli"].pid, by_name["MS Dhoni"].pid, by_name["RG Sharma"].pid
 
@@ -60,11 +73,11 @@ def build(stats: Stats) -> list[CricketPrompt]:
         lambda p: max(p.wickets_by_season.values(), default=0) >= 25, lambda p: max(p.wickets_by_season.values(), default=0), "batter")
 
     # awards
-    add("orange-cap", "awards", "Name a player who has won the IPL Orange Cap (most runs in a season)",
-        lambda p: p.pid in orange)
-    add("purple-cap", "awards", "Name a player who has won the IPL Purple Cap (most wickets in a season)",
-        lambda p: p.pid in purple)
-    add("pom-15", "awards", "Name a player with 15+ IPL Player of the Match awards", lambda p: p.pom >= 15, lambda p: p.pom)
+    add("orange-cap", "awards", "Name a player who finished in the top 3 run-scorers of an IPL season",
+        lambda p: p.pid in top_runs)
+    add("purple-cap", "awards", "Name a player who finished in the top 3 wicket-takers of an IPL season",
+        lambda p: p.pid in top_wkts)
+    add("pom-15", "awards", "Name a player with 10+ IPL Player of the Match awards", lambda p: p.pom >= 10, lambda p: p.pom)
 
     # finals
     add("final-pom", "finals", "Name a player who was Player of the Match in an IPL final", lambda p: p.final_pom >= 1)
@@ -93,12 +106,12 @@ def build(stats: Stats) -> list[CricketPrompt]:
         lambda p: p.franchise_matches["Gujarat Titans"], "team:Gujarat Titans")
 
     # milestones
-    add("matches-200", "milestones", "Name a player with 200+ IPL matches", lambda p: p.matches >= 200)
+    add("matches-200", "milestones", "Name a player with 150+ IPL matches", lambda p: p.matches >= 150)
     add("seasons-15", "milestones", "Name a player who has played in 15+ IPL seasons", lambda p: len(p.seasons) >= 15)
     add("catches-90", "milestones", "Name a player with 90+ IPL catches (keepers included)", lambda p: p.catches >= 90, lambda p: p.catches, "bowler")
     add("stumping", "milestones", "Name a player who has made a stumping in the IPL", lambda p: p.stumpings >= 1, lambda p: p.stumpings)
-    add("allrounder-1000-50", "milestones", "Name a player with 1,000+ IPL runs and 50+ IPL wickets",
-        lambda p: p.runs >= 1000 and p.wickets >= 50)
+    add("allrounder-1000-50", "milestones", "Name a player with 500+ IPL runs and 25+ IPL wickets",
+        lambda p: p.runs >= 500 and p.wickets >= 25)
 
     # match-ups
     add("dismissed-kohli", "matchups", "Name a bowler who has dismissed Virat Kohli in the IPL",

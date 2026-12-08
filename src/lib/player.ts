@@ -15,6 +15,12 @@ export async function ensurePlayerId(): Promise<string> {
   const existing = await readPlayerId();
   if (existing) return existing;
   const id = crypto.randomUUID();
+  await setPlayerId(id);
+  return id;
+}
+
+/** Points this browser at a player, e.g. after a restore code. Route handlers only. */
+export async function setPlayerId(id: string): Promise<void> {
   (await cookies()).set(COOKIE, id, {
     httpOnly: true,
     sameSite: "lax",
@@ -22,5 +28,4 @@ export async function ensurePlayerId(): Promise<string> {
     path: "/",
     maxAge: 60 * 60 * 24 * 400,
   });
-  return id;
 }

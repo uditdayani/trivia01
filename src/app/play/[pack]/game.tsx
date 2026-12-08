@@ -31,7 +31,6 @@ type Phase =
   | "error";
 
 // long enough to watch the climber move; "Next question" skips it
-const FEEDBACK_MS = 3200;
 const DONE: RowStatus[] = ["expired", "answered", "late"];
 
 export function Game({
@@ -281,12 +280,6 @@ export function Game({
     return () => window.clearInterval(id);
   }, [phase, submit]);
 
-  useEffect(() => {
-    if (phase !== "feedback") return;
-    const id = window.setTimeout(next, FEEDBACK_MS);
-    return () => window.clearTimeout(id);
-  }, [phase, next]);
-
   const climbing = !["finishing", "error"].includes(phase);
   useEffect(() => {
     document.documentElement.classList.toggle("climbing", climbing);
@@ -498,6 +491,7 @@ export function Game({
             <button
               type="button"
               onClick={next}
+              autoFocus
               className="btn btn-sign w-full py-4 text-xl"
             >
               {more

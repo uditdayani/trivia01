@@ -309,3 +309,78 @@ export async function submitAnswer(
     sameName: r.same_name,
   };
 }
+
+/** Finished players' totals for a pack's day: points, and how many players scored exactly that. */
+export async function getScoreSpread(
+  pack: PackSlug,
+  date: string,
+): Promise<{ total: number; players: number }[]> {
+  const { data, error } = await db().rpc("score_spread", {
+    p_pack_slug: pack,
+    p_date: date,
+  });
+  if (error) fail(error);
+  return (data as { total: number; players: number }[]).map((r) => ({
+    total: Number(r.total),
+    players: Number(r.players),
+  }));
+}
+
+export type JourneyDay = {
+  date: string;
+  pack: PackSlug;
+  total: number;
+  correct: number;
+  /** questions finished (answered or timed out) out of `questions` */
+  done: number;
+  questions: number;
+  /** tier id per question in puzzle order, null where no points */
+  tiers: (string | null)[];
+};
+
+/** Every day this player opened a question, newest first. */
+export async function getJourney(playerId: string): Promise<JourneyDay[]> {
+  const { data, error } = await db().rpc("player_journey", {
+    p_player_id: playerId,
+  });
+  if (error) fail(error);
+  return (
+    data as {
+      puzzle_date: string;
+      pack_slug: string;
+      total: number;
+      correct: number;
+      done: number;
+      questions: number;
+      tiers: (string | null)[];
+    }[]
+  )
+    .filter((r) => isPackSlug(r.pack_slug))
+    .map((r) => ({
+      date: r.puzzle_date,
+      pack: r.pack_slug as PackSlug,
+      total: Number(r.total),
+      correct: Number(r.correct),
+      done: Number(r.done),
+      questions: Number(r.questions),
+      tiers: r.tiers ?? [],
+    }));
+}
+
+/** The player's restore code, made the first time it's asked for. */
+export async function getRestoreCode(playerId: string): Promise<string> {
+  const { data, error } = await db().rpc("player_restore_code", {
+    p_player_id: playerId,
+  });
+  if (error) fail(error);
+  return data as string;
+}
+
+/** The player a restore code belongs to, or null. */
+export async function findPlayerByCode(code: string): Promise<string | null> {
+  const { data, error } = await db().rpc("player_by_restore_code", {
+    p_code: code,
+  });
+  if (error) fail(error);
+  return (data as string | null) ?? null;
+}
