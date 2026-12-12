@@ -100,5 +100,24 @@
     "Mont Blanc": ["Lovlina Borgohain", "Ravi Kumar Dahiya", "Vijender Singh", "Yogeshwar Dutt", "Karnam Malleswari", "Rajyavardhan Singh Rathore", "Aman Sehrawat", "Swapnil Kusale", "Gagan Narang"],
     "Kilimanjaro": ["Vijay Kumar", "K. D. Jadhav"],
     "Everest": ["Norman Pritchard", "Leander Paes"]
-  }
+  },
+  "mb-cities-maharashtra": {"Everest": ["Ichalkaranji", "Bhiwandi"]},
+  "mb-cities-uttar-pradesh": {"Everest": ["Ghaziabad", "Noida"]},
+  "mb-cities-madhya-pradesh": {"Everest": ["Singrauli"]},
+  "mb-cities-gujarat": {"Everest": ["Gandhidham", "Morbi"]},
+  "mb-cities-karnataka": {"Everest": ["Kolar Gold Fields"]},
+  "mb-cities-tamil-nadu": {"Everest": ["Hosur"]},
+  "mb-cities-rajasthan": {"Everest": ["Kishangarh"]},
+  "mb-cities-telangana": {"Everest": ["Secunderabad"]},
+  "mb-cities-andhra-pradesh": {"Everest": ["Proddatur"]},
+  "mb-cities-west-bengal": {"Everest": ["Dum Dum"]},
+  "mb-cities-bihar": {"Everest": ["Danapur"]},
+  "mb-cities-punjab": {"Everest": ["Mohali"]},
+  "mb-cities-haryana": {"Everest": ["Panchkula"]},
+  "mb-filmfare-best-film": {"Everest": ["Do Bigha Zamin"]},
+  "mb-national-award-film": {"Everest": ["Shyamchi Aai", "Ship of Theseus"]},
+  "mb-films-srk": {"Everest": ["Rocketry: The Nambi Effect", "Hey Ram"]},
+  "mb-films-aamir": {"Everest": ["Holi"]},
+  "mb-films-amitabh": {"Everest": ["The Great Gatsby", "Bhuvan Shome"]},
+  "mb-films-rajinikanth": {"Everest": ["Bloodstone", "Andhaa Kaanoon"]}
 }

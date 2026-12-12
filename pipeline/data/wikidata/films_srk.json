@@ -1,0 +1,622 @@
+{
+ "fetched": "2026-12-12",
+ "source": "Wikidata (CC0)",
+ "items": [
+  {
+   "id": "Q623336",
+   "name": "Kuch Kuch Hota Hai",
+   "aliases": [
+    "KKHH",
+    "K2H2"
+   ],
+   "fame": 50,
+   "year": 1998
+  },
+  {
+   "id": "Q466443",
+   "name": "Sometimes Happiness Sometimes Sadness...",
+   "aliases": [
+    "k3g",
+    "Happiness and Tears",
+    "Kabhi Khush Kabhie Gham",
+    "Kabhi Khushi Kabhie Gham..."
+   ],
+   "fame": 50,
+   "year": 2001
+  },
+  {
+   "id": "Q247854",
+   "name": "Devdas",
+   "aliases": [],
+   "fame": 48,
+   "year": 2002
+  },
+  {
+   "id": "Q849343",
+   "name": "Dilwale Dulhania Le Jayenge",
+   "aliases": [
+    "DDLJ",
+    "The Bravehearted Will Take the Bride",
+    "Bravehearted Will Take the Bride"
+   ],
+   "fame": 47,
+   "year": 1995
+  },
+  {
+   "id": "Q330663",
+   "name": "My Name Is Khan",
+   "aliases": [
+    "MNIK",
+    "My name is khan",
+    "My Name is Khan"
+   ],
+   "fame": 45,
+   "year": 2010
+  },
+  {
+   "id": "Q2962658",
+   "name": "Chennai Express",
+   "aliases": [],
+   "fame": 42,
+   "year": 2013
+  },
+  {
+   "id": "Q507490",
+   "name": "Kal Ho Naa Ho",
+   "aliases": [],
+   "fame": 39,
+   "year": 2003
+  },
+  {
+   "id": "Q330468",
+   "name": "Om Shanti Om",
+   "aliases": [
+    "OSO"
+   ],
+   "fame": 39,
+   "year": 2007
+  },
+  {
+   "id": "Q106819",
+   "name": "Veer-Zaara",
+   "aliases": [],
+   "fame": 36,
+   "year": 2004
+  },
+  {
+   "id": "Q1029548",
+   "name": "Chak De! India",
+   "aliases": [
+    "Chak De India"
+   ],
+   "fame": 35,
+   "year": 2007
+  },
+  {
+   "id": "Q944356",
+   "name": "Dil Se..",
+   "aliases": [
+    "Dil Se"
+   ],
+   "fame": 35,
+   "year": 1998
+  },
+  {
+   "id": "Q662436",
+   "name": "Don",
+   "aliases": [
+    "Don - The Chase Begins Again"
+   ],
+   "fame": 32,
+   "year": 2006
+  },
+  {
+   "id": "Q284184",
+   "name": "Ra.One",
+   "aliases": [
+    "RA. One"
+   ],
+   "fame": 32,
+   "year": 2011
+  },
+  {
+   "id": "Q1759650",
+   "name": "Swades",
+   "aliases": [],
+   "fame": 31,
+   "year": 2004
+  },
+  {
+   "id": "Q1203252",
+   "name": "Don 2",
+   "aliases": [],
+   "fame": 30,
+   "year": 2011
+  },
+  {
+   "id": "Q3127192",
+   "name": "Happy New Year",
+   "aliases": [],
+   "fame": 30,
+   "year": 2014
+  },
+  {
+   "id": "Q1135349",
+   "name": "Mohabbatein",
+   "aliases": [],
+   "fame": 30,
+   "year": 2000
+  },
+  {
+   "id": "Q603082",
+   "name": "Baazigar",
+   "aliases": [
+    "Bazigar",
+    "Bazigaar"
+   ],
+   "fame": 29,
+   "year": 1993
+  },
+  {
+   "id": "Q19264035",
+   "name": "Dilwale",
+   "aliases": [],
+   "fame": 29,
+   "year": 2015
+  },
+  {
+   "id": "Q905417",
+   "name": "Dil To Pagal Hai",
+   "aliases": [
+    "Dil Toh Pagal Hai"
+   ],
+   "fame": 28,
+   "year": 1997
+  },
+  {
+   "id": "Q1503700",
+   "name": "Main Hoon Na",
+   "aliases": [],
+   "fame": 28,
+   "year": 2004
+  },
+  {
+   "id": "Q1130343",
+   "name": "Rab Ne Bana Di Jodi",
+   "aliases": [],
+   "fame": 28,
+   "year": 2008
+  },
+  {
+   "id": "Q734008",
+   "name": "Aśoka",
+   "aliases": [
+    "Asoka",
+    "As̄oka"
+   ],
+   "fame": 27,
+   "year": 2001
+  },
+  {
+   "id": "Q44280",
+   "name": "Jab Tak Hai Jaan",
+   "aliases": [
+    "As Long As I Live",
+    "JTHJ"
+   ],
+   "fame": 27,
+   "year": 2012
+  },
+  {
+   "id": "Q865989",
+   "name": "Kabhi Alvida Naa Kehna",
+   "aliases": [],
+   "fame": 27,
+   "year": 2006
+  },
+  {
+   "id": "Q788520",
+   "name": "Paheli",
+   "aliases": [],
+   "fame": 27,
+   "year": 2005
+  },
+  {
+   "id": "Q19833751",
+   "name": "Raees",
+   "aliases": [],
+   "fame": 27,
+   "year": 2017
+  },
+  {
+   "id": "Q1659542",
+   "name": "Deewana",
+   "aliases": [],
+   "fame": 26,
+   "year": 1992
+  },
+  {
+   "id": "Q114620212",
+   "name": "Pathaan",
+   "aliases": [],
+   "fame": 26,
+   "year": 2023
+  },
+  {
+   "id": "Q551343",
+   "name": "Anjaam",
+   "aliases": [],
+   "fame": 24,
+   "year": 1994
+  },
+  {
+   "id": "Q17606382",
+   "name": "FAN",
+   "aliases": [
+    "Fan"
+   ],
+   "fame": 24,
+   "year": 2016
+  },
+  {
+   "id": "Q965313",
+   "name": "Koyla",
+   "aliases": [],
+   "fame": 24,
+   "year": 1997
+  },
+  {
+   "id": "Q113493289",
+   "name": "Jawan",
+   "aliases": [
+    "Majhar"
+   ],
+   "fame": 23,
+   "year": 2023
+  },
+  {
+   "id": "Q979279",
+   "name": "Karan Arjun",
+   "aliases": [],
+   "fame": 23,
+   "year": 1995
+  },
+  {
+   "id": "Q1445622",
+   "name": "Pardes",
+   "aliases": [],
+   "fame": 23,
+   "year": 1997
+  },
+  {
+   "id": "Q1427204",
+   "name": "Josh",
+   "aliases": [],
+   "fame": 22,
+   "year": 2000
+  },
+  {
+   "id": "Q1166556",
+   "name": "Darr",
+   "aliases": [
+    "Fear"
+   ],
+   "fame": 21,
+   "year": 1993
+  },
+  {
+   "id": "Q1121918",
+   "name": "Duplicate",
+   "aliases": [],
+   "fame": 21,
+   "year": 1998
+  },
+  {
+   "id": "Q26720624",
+   "name": "Jab Harry Met Sejal",
+   "aliases": [],
+   "fame": 21,
+   "year": 2017
+  },
+  {
+   "id": "Q606493",
+   "name": "Kabhi Haan Kabhi Naa",
+   "aliases": [],
+   "fame": 21,
+   "year": 1993
+  },
+  {
+   "id": "Q1311363",
+   "name": "King Uncle",
+   "aliases": [],
+   "fame": 21,
+   "year": 1993
+  },
+  {
+   "id": "Q1060293",
+   "name": "Chalte Chalte",
+   "aliases": [],
+   "fame": 20,
+   "year": 2003
+  },
+  {
+   "id": "Q1060540",
+   "name": "Chamatkar",
+   "aliases": [],
+   "fame": 20,
+   "year": 1992
+  },
+  {
+   "id": "Q760266",
+   "name": "Hey Ram",
+   "aliases": [],
+   "fame": 20,
+   "year": 2000
+  },
+  {
+   "id": "Q30327528",
+   "name": "Zero",
+   "aliases": [],
+   "fame": 19,
+   "year": 2018
+  },
+  {
+   "id": "Q678761",
+   "name": "Baadshah",
+   "aliases": [],
+   "fame": 17,
+   "year": 1999
+  },
+  {
+   "id": "Q1183244",
+   "name": "Dil Aashna Hai",
+   "aliases": [],
+   "fame": 17,
+   "year": 1992
+  },
+  {
+   "id": "Q1656251",
+   "name": "Hum Tumhare Hain Sanam",
+   "aliases": [],
+   "fame": 17,
+   "year": 2002
+  },
+  {
+   "id": "Q1192353",
+   "name": "One 2 Ka 4",
+   "aliases": [],
+   "fame": 17,
+   "year": 2001
+  },
+  {
+   "id": "Q1255514",
+   "name": "Phir Bhi Dil Hai Hindustani",
+   "aliases": [],
+   "fame": 17,
+   "year": 2000
+  },
+  {
+   "id": "Q1248795",
+   "name": "Raju Ban Gaya Gentleman",
+   "aliases": [],
+   "fame": 17,
+   "year": 1992
+  },
+  {
+   "id": "Q1974609",
+   "name": "Ram Jaane",
+   "aliases": [],
+   "fame": 17,
+   "year": 1995
+  },
+  {
+   "id": "Q1471937",
+   "name": "Saathiya",
+   "aliases": [],
+   "fame": 17,
+   "year": 2002
+  },
+  {
+   "id": "Q855020",
+   "name": "Bhoothnath",
+   "aliases": [],
+   "fame": 16,
+   "year": 2008
+  },
+  {
+   "id": "Q1058193",
+   "name": "Chaahat",
+   "aliases": [],
+   "fame": 16,
+   "year": 1996
+  },
+  {
+   "id": "Q1423563",
+   "name": "Yes Boss",
+   "aliases": [],
+   "fame": 16,
+   "year": 1997
+  },
+  {
+   "id": "Q145331",
+   "name": "Zamaana Deewana",
+   "aliases": [],
+   "fame": 16,
+   "year": 1995
+  },
+  {
+   "id": "Q1659322",
+   "name": "Army",
+   "aliases": [],
+   "fame": 15,
+   "year": 1996
+  },
+  {
+   "id": "Q1342796",
+   "name": "English Babu Desi Mem",
+   "aliases": [],
+   "fame": 15,
+   "year": 1996
+  },
+  {
+   "id": "Q1500930",
+   "name": "Har Dil Jo Pyar Karega",
+   "aliases": [],
+   "fame": 15,
+   "year": 2000
+  },
+  {
+   "id": "Q127129",
+   "name": "Kismat Konnection",
+   "aliases": [],
+   "fame": 15,
+   "year": 2008
+  },
+  {
+   "id": "Q1762413",
+   "name": "Shakti: The Power",
+   "aliases": [],
+   "fame": 15,
+   "year": 2002
+  },
+  {
+   "id": "Q961286",
+   "name": "Alag",
+   "aliases": [],
+   "fame": 14,
+   "year": 2006
+  },
+  {
+   "id": "Q122341144",
+   "name": "Dunki",
+   "aliases": [
+    "Interview with Shah Rukh Khan: Dunki Special"
+   ],
+   "fame": 14,
+   "year": 2023
+  },
+  {
+   "id": "Q1700308",
+   "name": "Maya Memsaab",
+   "aliases": [],
+   "fame": 14,
+   "year": 1993
+  },
+  {
+   "id": "Q998048",
+   "name": "Trimurti",
+   "aliases": [],
+   "fame": 14,
+   "year": 1995
+  },
+  {
+   "id": "Q862951",
+   "name": "Billu",
+   "aliases": [
+    "Billu Barber"
+   ],
+   "fame": 13,
+   "year": 2009
+  },
+  {
+   "id": "Q1553024",
+   "name": "Guddu",
+   "aliases": [],
+   "fame": 13,
+   "year": 1995
+  },
+  {
+   "id": "Q3180946",
+   "name": "Oh Darling! Yeh Hai India!",
+   "aliases": [
+    "Oh Darling! Yeh Hai India"
+   ],
+   "fame": 13,
+   "year": 1995
+  },
+  {
+   "id": "Q58034627",
+   "name": "Rocketry: The Nambi Effect",
+   "aliases": [],
+   "fame": 13,
+   "year": 2022
+  },
+  {
+   "id": "Q2822991",
+   "name": "Achanak",
+   "aliases": [],
+   "fame": 12,
+   "year": 1998
+  },
+  {
+   "id": "Q1896527",
+   "name": "Dulha Mil Gaya",
+   "aliases": [],
+   "fame": 12,
+   "year": 2010
+  },
+  {
+   "id": "Q3115782",
+   "name": "Silsiilay",
+   "aliases": [],
+   "fame": 12,
+   "year": 2005
+  },
+  {
+   "id": "Q1694230",
+   "name": "Yeh Lamhe Judaai Ke",
+   "aliases": [],
+   "fame": 12,
+   "year": 2004
+  },
+  {
+   "id": "Q3349588",
+   "name": "Kuch Meetha Ho Jaye",
+   "aliases": [],
+   "fame": 10,
+   "year": 2005
+  },
+  {
+   "id": "Q5988954",
+   "name": "Idiot",
+   "aliases": [],
+   "fame": 9,
+   "year": 1992
+  },
+  {
+   "id": "Q3031312",
+   "name": "Gudgudee",
+   "aliases": [],
+   "fame": 8,
+   "year": 1997
+  },
+  {
+   "id": "Q131178539",
+   "name": "King",
+   "aliases": [],
+   "fame": 7,
+   "year": 2026
+  },
+  {
+   "id": "Q3198814",
+   "name": "Koochie Koochie Hota Hai",
+   "aliases": [],
+   "fame": 7,
+   "year": 2011
+  },
+  {
+   "id": "Q20729073",
+   "name": "Larger than life",
+   "aliases": [],
+   "fame": 2,
+   "year": 2003
+  },
+  {
+   "id": "Q21646525",
+   "name": "Jaadu",
+   "aliases": [],
+   "fame": 1,
+   "year": 1995
+  }
+ ]
+}

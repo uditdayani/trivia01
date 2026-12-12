@@ -202,7 +202,8 @@ const noSubscribe = () => () => {};
 
 /** Example answers from every tier above what the player scored, grouped by tier. */
 function BetterAnswers({ row }: { row: DayRow }) {
-  const scored = pointsOf(row.result);
+  // the answer's own tier value: a boost multiplies points, not how rare the answer was
+  const scored = row.result?.correct ? row.result.points : 0;
   const mine = row.result?.name;
   const higher = TIERS.filter((t) => t.points > scored)
     .map((t) => ({

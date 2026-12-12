@@ -431,3 +431,77 @@ QUESTIONS: list[tuple[str, str, str, str, str]] = [
     ("mb-prime-minister", "people", "person", "Name a Prime Minister of India (acting PMs count)", "pms"),
     ("mb-olympic-individual", "people", "person", "Name an Indian who won an Olympic medal in an individual event", "olympics"),
 ]
+
+# ---------------------------------------------------------------- cities by state
+# "Name a city in <state> with 100,000+ people", from GeoNames. GeoNames gives
+# each city a numbered region; a well-known city in each state names that number.
+STATE_ANCHORS = {
+    "Mumbai": "Maharashtra", "Lucknow": "Uttar Pradesh", "Bhopal": "Madhya Pradesh",
+    "Ahmedabad": "Gujarat", "Bengaluru": "Karnataka", "Chennai": "Tamil Nadu", "Jaipur": "Rajasthan",
+    "Hyderabad": "Telangana", "Visakhapatnam": "Andhra Pradesh", "Kolkata": "West Bengal",
+    "Patna": "Bihar", "Ludhiana": "Punjab", "Faridabad": "Haryana",
+}
+# states with enough 100,000+ cities for a question of their own
+STATE_CITY_QUESTIONS = list(STATE_ANCHORS.values())
+# neighbourhoods GeoNames lists as cities: real places, but not answers
+SUBURBS = {
+    "Borivli", "Airoli", "Kukatpalli", "Lal Bahadur Nagar", "Malkajgiri", "Quthbullapur",
+    "Ambattur", "Alandur", "Pallavaram", "Karol Bagh", "Rohini", "Narela", "Nangloi Jat", "Deoli",
+    "Gajuwaka", "Bhayandar", "Serilingampalle", "Rajendranagar", "Uppal Kalan", "Tiruvottiyur",
+    "Madhavaram", "Avadi", "Kirari Suleman Nagar", "Sultan Pur Majra", "Bhalswa Jahangir Pur",
+    "Dallo Pura", "Hastsal", "Karawal Nagar", "Burari", "Sultanpur Majra", "Vejalpur",
+    # GeoNames gives these a whole block's population, not the town's
+    "Gosaba", "Kultali", "Punasa",
+}
+# current official names for places GeoNames knows by an older form; the old
+# form stays an accepted spelling
+CITY_RENAMES = {
+    "Chanda": "Chandrapur", "Dhulia": "Dhule", "Fyzabad": "Ayodhya", "Ellore": "Eluru",
+    "Cuddapah": "Kadapa", "Monghyr": "Munger", "Belgaum": "Belagavi", "Gulbarga": "Kalaburagi",
+    "Bijapur": "Vijayapura", "Bellary": "Ballari", "Palghat": "Palakkad", "Ferozepore": "Firozpur",
+    "Barddhaman": "Bardhaman", "Ahmadnagar": "Ahilyanagar", "Hoshangabad": "Narmadapuram",
+    "Amarnath": "Ambernath", "Dinapore": "Danapur", "Chapra": "Chhapra", "Shimoga": "Shivamogga",
+    "Tumkur": "Tumakuru", "Hubli": "Hubballi", "Mangalore": "Mangaluru", "Tuticorin": "Thoothukudi",
+    "Trichinopoly": "Tiruchirappalli", "Murwara": "Katni", "Chittaurgarh": "Chittorgarh",
+    "Jhunjhunun": "Jhunjhunu", "Ganganagar": "Sri Ganganagar",
+    "Dam Dam": "Dum Dum", "Darjiling": "Darjeeling", "Saugor": "Sagar", "Tanjore": "Thanjavur",
+    "Gonda City": "Gonda", "Mothihari": "Motihari", "Ramgundam": "Ramagundam",
+    "Mirialguda": "Miryalaguda", "Suriapet": "Suryapet", "Chanduasi": "Chandausi",
+    "Bahraigh": "Bahraich", "Robertsonpet": "Kolar Gold Fields", "Rajapalaiyam": "Rajapalayam",
+    "Ingraj Bazar": "English Bazar", "Puruliya": "Purulia",
+}
+CITY_EXTRA_ALIASES = {
+    "Aurangabad": ["Chhatrapati Sambhajinagar", "Sambhajinagar"], "Bardhaman": ["Burdwan"],
+    "Ayodhya": ["Faizabad"], "Bihar Sharif": ["Biharsharif"], "Kolar Gold Fields": ["KGF"],
+    "Thanjavur": ["Tanjore"], "Darjeeling": ["Darjiling"], "English Bazar": ["Malda", "Ingraj Bazar"],
+    "Hugli": ["Hooghly", "Chinsurah", "Hugli-Chinsurah"],
+}
+
+# ---------------------------------------------------------------- Wikidata lists
+# (slug, theme, kind, text, file in data/wikidata, expected size range). A list
+# outside its range is skipped with a warning: Wikidata may be incomplete.
+WIKIDATA_QUESTIONS = [
+    ("mb-filmfare-best-film", "films", "film", "Name a film that won the Filmfare Award for Best Film", "filmfare_best_film", (50, 85)),
+    ("mb-national-award-film", "films", "film", "Name a film that won the National Film Award for Best Feature Film", "national_award_best_film", (50, 85)),
+    ("mb-films-srk", "films", "film", "Name a film starring Shah Rukh Khan", "films_srk", (60, 140)),
+    ("mb-films-aamir", "films", "film", "Name a film starring Aamir Khan", "films_aamir", (30, 90)),
+    ("mb-films-amitabh", "films", "film", "Name a film starring Amitabh Bachchan", "films_amitabh", (120, 260)),
+    ("mb-films-rajinikanth", "films", "film", "Name a film starring Rajinikanth", "films_rajinikanth", (100, 220)),
+    ("mb-national-park", "nature", "place", "Name a national park in India", "national_parks", (80, 125)),
+    ("mb-tiger-reserve", "nature", "place", "Name a tiger reserve in India", "tiger_reserves", (40, 70)),
+    ("mb-param-vir-chakra", "awards", "person", "Name a Param Vir Chakra recipient", "param_vir_chakra", (21, 21)),
+    ("mb-president", "people", "person", "Name a President of India", "presidents", (14, 16)),
+    ("mb-phalke-award", "awards", "person", "Name a Dadasaheb Phalke Award winner", "phalke_award", (45, 60)),
+    ("mb-jnanpith-award", "awards", "person", "Name a Jnanpith Award winner", "jnanpith_award", (50, 75)),
+]
+
+# Wikidata's English label is sometimes a translation; players use the title the
+# film was released under. The Wikidata label stays an accepted spelling.
+FILM_TITLES = {
+    "Sometimes Happiness Sometimes Sadness...": "Kabhi Khushi Kabhie Gham",
+    "Fear is necessary": "Darna Zaroori Hai",
+    "The Stranger": "Agantuk",
+}
+# not feature films, or not released yet
+FILM_EXCLUDE = {"Madness in the Desert", "King", "Jailer 3", "Khabardar", "Larger than life"}
+FILM_LAST_YEAR = 2025

@@ -1,0 +1,502 @@
+{
+ "fetched": "2026-12-12",
+ "source": "Wikidata (CC0)",
+ "items": [
+  {
+   "id": "Q229633",
+   "name": "3 Idiots",
+   "aliases": [],
+   "fame": 65,
+   "year": 2009
+  },
+  {
+   "id": "Q1043614",
+   "name": "Taare Zameen Par",
+   "aliases": [
+    "Like Stars on Earth",
+    "Stars on Earth"
+   ],
+   "fame": 53,
+   "year": 2007
+  },
+  {
+   "id": "Q623336",
+   "name": "Kuch Kuch Hota Hai",
+   "aliases": [
+    "KKHH",
+    "K2H2"
+   ],
+   "fame": 50,
+   "year": 1998
+  },
+  {
+   "id": "Q247854",
+   "name": "Devdas",
+   "aliases": [],
+   "fame": 48,
+   "year": 2002
+  },
+  {
+   "id": "Q849343",
+   "name": "Dilwale Dulhania Le Jayenge",
+   "aliases": [
+    "DDLJ",
+    "The Bravehearted Will Take the Bride",
+    "Bravehearted Will Take the Bride"
+   ],
+   "fame": 47,
+   "year": 1995
+  },
+  {
+   "id": "Q843949",
+   "name": "Lagaan",
+   "aliases": [
+    "Land Tax",
+    "Lagaan: Once Upon a Time in India"
+   ],
+   "fame": 46,
+   "year": 2001
+  },
+  {
+   "id": "Q20762668",
+   "name": "Dangal",
+   "aliases": [
+    "Dangal Yuddham"
+   ],
+   "fame": 41,
+   "year": 2016
+  },
+  {
+   "id": "Q1411238",
+   "name": "Mother India",
+   "aliases": [],
+   "fame": 38,
+   "year": 1957
+  },
+  {
+   "id": "Q924135",
+   "name": "Rang De Basanti",
+   "aliases": [],
+   "fame": 37,
+   "year": 2006
+  },
+  {
+   "id": "Q1094839",
+   "name": "Koi... Mil Gaya",
+   "aliases": [
+    "Koi ... Mil Gaya"
+   ],
+   "fame": 36,
+   "year": 2003
+  },
+  {
+   "id": "Q106819",
+   "name": "Veer-Zaara",
+   "aliases": [],
+   "fame": 36,
+   "year": 2004
+  },
+  {
+   "id": "Q573112",
+   "name": "Jodhaa Akbar",
+   "aliases": [],
+   "fame": 34,
+   "year": 2008
+  },
+  {
+   "id": "Q1367294",
+   "name": "Mughal-e-Azam",
+   "aliases": [
+    "The Emperor of the Mughals"
+   ],
+   "fame": 34,
+   "year": 1960
+  },
+  {
+   "id": "Q2558109",
+   "name": "Barfi!",
+   "aliases": [],
+   "fame": 33,
+   "year": 2012
+  },
+  {
+   "id": "Q733065",
+   "name": "Dabangg",
+   "aliases": [],
+   "fame": 33,
+   "year": 2010
+  },
+  {
+   "id": "Q16837125",
+   "name": "Bajirao Mastani",
+   "aliases": [],
+   "fame": 32,
+   "year": 2015
+  },
+  {
+   "id": "Q515416",
+   "name": "Black",
+   "aliases": [],
+   "fame": 32,
+   "year": 2005
+  },
+  {
+   "id": "Q905417",
+   "name": "Dil To Pagal Hai",
+   "aliases": [
+    "Dil Toh Pagal Hai"
+   ],
+   "fame": 28,
+   "year": 1997
+  },
+  {
+   "id": "Q3067642",
+   "name": "Zindagi Na Milegi Dobara",
+   "aliases": [],
+   "fame": 27,
+   "year": 2011
+  },
+  {
+   "id": "Q15907466",
+   "name": "Queen",
+   "aliases": [],
+   "fame": 26,
+   "year": 2014
+  },
+  {
+   "id": "Q1497594",
+   "name": "Hum Aapke Hain Koun..!",
+   "aliases": [
+    "Hum Aapke Hain Koun!"
+   ],
+   "fame": 25,
+   "year": 1994
+  },
+  {
+   "id": "Q1326725",
+   "name": "Hum Dil De Chuke Sanam",
+   "aliases": [],
+   "fame": 24,
+   "year": 1999
+  },
+  {
+   "id": "Q777296",
+   "name": "Qayamat Se Qayamat Tak",
+   "aliases": [
+    "QSQT"
+   ],
+   "fame": 24,
+   "year": 1988
+  },
+  {
+   "id": "Q485676",
+   "name": "Anand",
+   "aliases": [],
+   "fame": 23,
+   "year": 1971
+  },
+  {
+   "id": "Q2698933",
+   "name": "Raja Hindustani",
+   "aliases": [],
+   "fame": 23,
+   "year": 1996
+  },
+  {
+   "id": "Q787034",
+   "name": "Deewaar",
+   "aliases": [
+    "Deewar"
+   ],
+   "fame": 22,
+   "year": 1975
+  },
+  {
+   "id": "Q4900468",
+   "name": "Bhaag Milkha Bhaag",
+   "aliases": [],
+   "fame": 21,
+   "year": 2013
+  },
+  {
+   "id": "Q624722",
+   "name": "Aradhana",
+   "aliases": [],
+   "fame": 20,
+   "year": 1969
+  },
+  {
+   "id": "Q23089",
+   "name": "Do Bigha Zamin",
+   "aliases": [
+    "Two Acres of Land",
+    "Do Bigha Zameen"
+   ],
+   "fame": 20,
+   "year": 1953
+  },
+  {
+   "id": "Q27957931",
+   "name": "Hindi Medium",
+   "aliases": [],
+   "fame": 19,
+   "year": 2017
+  },
+  {
+   "id": "Q1645003",
+   "name": "Kaho Naa... Pyaar Hai",
+   "aliases": [
+    "Kaho Naa Pyaar Hai"
+   ],
+   "fame": 19,
+   "year": 2000
+  },
+  {
+   "id": "Q1801544",
+   "name": "Lamhe",
+   "aliases": [
+    "Moments"
+   ],
+   "fame": 19,
+   "year": 1991
+  },
+  {
+   "id": "Q1798105",
+   "name": "Maine Pyar Kiya",
+   "aliases": [],
+   "fame": 18,
+   "year": 1989
+  },
+  {
+   "id": "Q841019",
+   "name": "Sahib Bibi Aur Ghulam",
+   "aliases": [
+    "Sahib Biwi aur Ghulam"
+   ],
+   "fame": 18,
+   "year": 1962
+  },
+  {
+   "id": "Q2900709",
+   "name": "Bhumika",
+   "aliases": [
+    "Bhumika: The Role"
+   ],
+   "fame": 17,
+   "year": 1977
+  },
+  {
+   "id": "Q1549103",
+   "name": "Boot Polish",
+   "aliases": [],
+   "fame": 17,
+   "year": 1954
+  },
+  {
+   "id": "Q848664",
+   "name": "Guide",
+   "aliases": [],
+   "fame": 17,
+   "year": 1965
+  },
+  {
+   "id": "Q3235297",
+   "name": "Jo Jeeta Wohi Sikandar",
+   "aliases": [],
+   "fame": 17,
+   "year": 1992
+  },
+  {
+   "id": "Q3764866",
+   "name": "Madhumati",
+   "aliases": [],
+   "fame": 17,
+   "year": 1958
+  },
+  {
+   "id": "Q12457804",
+   "name": "Sujata",
+   "aliases": [],
+   "fame": 17,
+   "year": 1959
+  },
+  {
+   "id": "Q77892452",
+   "name": "Thappad",
+   "aliases": [
+    "Slap"
+   ],
+   "fame": 16,
+   "year": 2020
+  },
+  {
+   "id": "Q806318",
+   "name": "Bandini",
+   "aliases": [],
+   "fame": 15,
+   "year": 1963
+  },
+  {
+   "id": "Q2060167",
+   "name": "Hum Hain Rahi Pyar Ke",
+   "aliases": [],
+   "fame": 14,
+   "year": 1993
+  },
+  {
+   "id": "Q367046",
+   "name": "Khubsoorat",
+   "aliases": [],
+   "fame": 14,
+   "year": 1980
+  },
+  {
+   "id": "Q639269",
+   "name": "Ardh Satya",
+   "aliases": [],
+   "fame": 13,
+   "year": 1983
+  },
+  {
+   "id": "Q3429760",
+   "name": "Dosti",
+   "aliases": [],
+   "fame": 13,
+   "year": 1964
+  },
+  {
+   "id": "Q1678478",
+   "name": "Jagriti",
+   "aliases": [],
+   "fame": 13,
+   "year": 1954
+  },
+  {
+   "id": "Q1349873",
+   "name": "Jis Desh Men Ganga Behti Hai",
+   "aliases": [],
+   "fame": 13,
+   "year": 1960
+  },
+  {
+   "id": "Q6314288",
+   "name": "Junoon",
+   "aliases": [],
+   "fame": 13,
+   "year": 1978
+  },
+  {
+   "id": "Q7288607",
+   "name": "Ram Teri Ganga Maili",
+   "aliases": [
+    "God, Your River Is Tainted"
+   ],
+   "fame": 13,
+   "year": 1985
+  },
+  {
+   "id": "Q4752749",
+   "name": "Shakti",
+   "aliases": [],
+   "fame": 13,
+   "year": 1982
+  },
+  {
+   "id": "Q5555971",
+   "name": "Ghayal",
+   "aliases": [],
+   "fame": 12,
+   "year": 1990
+  },
+  {
+   "id": "Q848658",
+   "name": "Jhanak Jhanak Payal Baaje",
+   "aliases": [],
+   "fame": 12,
+   "year": 1955
+  },
+  {
+   "id": "Q10998279",
+   "name": "Mausam",
+   "aliases": [],
+   "fame": 12,
+   "year": 1975
+  },
+  {
+   "id": "Q3066507",
+   "name": "Sparsh",
+   "aliases": [],
+   "fame": 12,
+   "year": 1980
+  },
+  {
+   "id": "Q6355050",
+   "name": "Kalyug",
+   "aliases": [
+    "The Machine Age"
+   ],
+   "fame": 11,
+   "year": 1981
+  },
+  {
+   "id": "Q3444291",
+   "name": "Main Tulsi Tere Aangan Ki",
+   "aliases": [],
+   "fame": 11,
+   "year": 1978
+  },
+  {
+   "id": "Q3418011",
+   "name": "Rajnigandha",
+   "aliases": [],
+   "fame": 11,
+   "year": 1974
+  },
+  {
+   "id": "Q4777860",
+   "name": "Anuraag",
+   "aliases": [],
+   "fame": 10,
+   "year": 1972
+  },
+  {
+   "id": "Q82321",
+   "name": "Be-Imaan",
+   "aliases": [
+    "Dishonest"
+   ],
+   "fame": 10,
+   "year": 1972
+  },
+  {
+   "id": "Q897304",
+   "name": "Brahmachari",
+   "aliases": [],
+   "fame": 10,
+   "year": 1968
+  },
+  {
+   "id": "Q5764942",
+   "name": "Himalay Ki Godmein",
+   "aliases": [
+    "Himalay Ki God Mein"
+   ],
+   "fame": 10,
+   "year": 1965
+  },
+  {
+   "id": "Q3417213",
+   "name": "Upkar",
+   "aliases": [],
+   "fame": 10,
+   "year": 1967
+  },
+  {
+   "id": "Q6401630",
+   "name": "Khilona",
+   "aliases": [],
+   "fame": 9,
+   "year": 1970
+  }
+ ]
+}

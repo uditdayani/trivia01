@@ -162,6 +162,7 @@ const NOUNS: Record<string, string> = {
   place: "place",
   language: "language",
   person: "name",
+  film: "film",
 };
 function nounFor(kind: string | undefined): string | undefined {
   return kind ? (NOUNS[kind] ?? kind) : undefined;

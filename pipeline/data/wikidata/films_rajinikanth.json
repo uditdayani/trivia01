@@ -1,0 +1,1163 @@
+{
+ "fetched": "2026-12-12",
+ "source": "Wikidata (CC0)",
+ "items": [
+  {
+   "id": "Q283490",
+   "name": "Enthiran",
+   "aliases": [
+    "Robot",
+    "Robo",
+    "Endhiran"
+   ],
+   "fame": 33,
+   "year": 2010
+  },
+  {
+   "id": "Q21095433",
+   "name": "2.0",
+   "aliases": [
+    "2.0 The Movie",
+    "Enthiran2Movie"
+   ],
+   "fame": 27,
+   "year": 2018
+  },
+  {
+   "id": "Q763144",
+   "name": "Sivaji",
+   "aliases": [
+    "Sivaji: The Boss"
+   ],
+   "fame": 20,
+   "year": 2007
+  },
+  {
+   "id": "Q20900127",
+   "name": "Kabali",
+   "aliases": [],
+   "fame": 19,
+   "year": 2016
+  },
+  {
+   "id": "Q1193810",
+   "name": "Chandramukhi",
+   "aliases": [],
+   "fame": 18,
+   "year": 2005
+  },
+  {
+   "id": "Q113625011",
+   "name": "Jailer",
+   "aliases": [],
+   "fame": 16,
+   "year": 2023
+  },
+  {
+   "id": "Q4754318",
+   "name": "Andhaa Kaanoon",
+   "aliases": [],
+   "fame": 15,
+   "year": 1983
+  },
+  {
+   "id": "Q6424778",
+   "name": "Kochadaiyaan",
+   "aliases": [],
+   "fame": 15,
+   "year": 2014
+  },
+  {
+   "id": "Q63064236",
+   "name": "Darbar",
+   "aliases": [],
+   "fame": 11,
+   "year": 2020
+  },
+  {
+   "id": "Q30048306",
+   "name": "Kaala",
+   "aliases": [],
+   "fame": 11,
+   "year": 2018
+  },
+  {
+   "id": "Q3429938",
+   "name": "Hum",
+   "aliases": [],
+   "fame": 10,
+   "year": 1991
+  },
+  {
+   "id": "Q56523863",
+   "name": "Petta",
+   "aliases": [],
+   "fame": 10,
+   "year": 2019
+  },
+  {
+   "id": "Q122931574",
+   "name": "Vettiyan",
+   "aliases": [
+    "Thalaivar 170"
+   ],
+   "fame": 10,
+   "year": null
+  },
+  {
+   "id": "Q3424327",
+   "name": "Baashha",
+   "aliases": [
+    "Basha"
+   ],
+   "fame": 9,
+   "year": 1995
+  },
+  {
+   "id": "Q5065965",
+   "name": "ChaalBaaz",
+   "aliases": [
+    "Chaalbaaz"
+   ],
+   "fame": 9,
+   "year": 1989
+  },
+  {
+   "id": "Q4552081",
+   "name": "16 Vayathinile",
+   "aliases": [],
+   "fame": 8,
+   "year": 1977
+  },
+  {
+   "id": "Q127118132",
+   "name": "Coolie",
+   "aliases": [],
+   "fame": 8,
+   "year": 2025
+  },
+  {
+   "id": "Q5548792",
+   "name": "Geraftaar",
+   "aliases": [],
+   "fame": 8,
+   "year": 1985
+  },
+  {
+   "id": "Q3569096",
+   "name": "Moondru Mudichu",
+   "aliases": [],
+   "fame": 8,
+   "year": 1976
+  },
+  {
+   "id": "Q3523295",
+   "name": "Muthu",
+   "aliases": [],
+   "fame": 8,
+   "year": 1998
+  },
+  {
+   "id": "Q3411599",
+   "name": "Padayappa",
+   "aliases": [],
+   "fame": 8,
+   "year": 1999
+  },
+  {
+   "id": "Q3536854",
+   "name": "Thalapathi",
+   "aliases": [],
+   "fame": 8,
+   "year": 1991
+  },
+  {
+   "id": "Q4662761",
+   "name": "Aatank Hi Aatank",
+   "aliases": [],
+   "fame": 7,
+   "year": 1995
+  },
+  {
+   "id": "Q4731182",
+   "name": "Allauddinum Albhutha Vilakkum",
+   "aliases": [],
+   "fame": 7,
+   "year": 1979
+  },
+  {
+   "id": "Q4773931",
+   "name": "Anthuleni Katha",
+   "aliases": [
+    "Antuleni Katha"
+   ],
+   "fame": 7,
+   "year": 1976
+  },
+  {
+   "id": "Q4780488",
+   "name": "Apoorva Raagangal",
+   "aliases": [],
+   "fame": 7,
+   "year": 1975
+  },
+  {
+   "id": "Q3418065",
+   "name": "Arunachalam",
+   "aliases": [],
+   "fame": 7,
+   "year": 1997
+  },
+  {
+   "id": "Q5435349",
+   "name": "Farishtay",
+   "aliases": [],
+   "fame": 7,
+   "year": 1991
+  },
+  {
+   "id": "Q5517319",
+   "name": "Gair Kanooni",
+   "aliases": [
+    "Ghair Khanooni"
+   ],
+   "fame": 7,
+   "year": 1989
+  },
+  {
+   "id": "Q17068890",
+   "name": "Lingaa",
+   "aliases": [],
+   "fame": 7,
+   "year": 2014
+  },
+  {
+   "id": "Q86753703",
+   "name": "Annaatthe",
+   "aliases": [],
+   "fame": 6,
+   "year": null
+  },
+  {
+   "id": "Q4827749",
+   "name": "Avargal",
+   "aliases": [],
+   "fame": 6,
+   "year": 1977
+  },
+  {
+   "id": "Q4987214",
+   "name": "Bulandi",
+   "aliases": [],
+   "fame": 6,
+   "year": 2000
+  },
+  {
+   "id": "Q133255153",
+   "name": "Jailer 3",
+   "aliases": [],
+   "fame": 6,
+   "year": 2026
+  },
+  {
+   "id": "Q3523843",
+   "name": "Kuselan",
+   "aliases": [],
+   "fame": 6,
+   "year": 2008
+  },
+  {
+   "id": "Q11051242",
+   "name": "Tyagi",
+   "aliases": [],
+   "fame": 6,
+   "year": 1992
+  },
+  {
+   "id": "Q7903322",
+   "name": "Uttar Dakshin",
+   "aliases": [],
+   "fame": 6,
+   "year": 1987
+  },
+  {
+   "id": "Q3532119",
+   "name": "Adutha Varisu",
+   "aliases": [],
+   "fame": 5,
+   "year": 1983
+  },
+  {
+   "id": "Q4731184",
+   "name": "Allauddin Adhbhuta Deepam",
+   "aliases": [
+    "Alavudinum Arbutha Vilakkum"
+   ],
+   "fame": 5,
+   "year": 1957
+  },
+  {
+   "id": "Q4807364",
+   "name": "Asli Naqli",
+   "aliases": [],
+   "fame": 5,
+   "year": 1986
+  },
+  {
+   "id": "Q4813683",
+   "name": "Athisaya Piravi",
+   "aliases": [],
+   "fame": 5,
+   "year": 1990
+  },
+  {
+   "id": "Q5269225",
+   "name": "Dharma Dorai",
+   "aliases": [],
+   "fame": 5,
+   "year": 1991
+  },
+  {
+   "id": "Q5299344",
+   "name": "Dosti Dushmani",
+   "aliases": [],
+   "fame": 5,
+   "year": 1986
+  },
+  {
+   "id": "Q5521274",
+   "name": "Gangvaa",
+   "aliases": [],
+   "fame": 5,
+   "year": 1984
+  },
+  {
+   "id": "Q7187337",
+   "name": "Phool Bane Angaray",
+   "aliases": [
+    "Phool Bane Angare"
+   ],
+   "fame": 5,
+   "year": 1991
+  },
+  {
+   "id": "Q7246451",
+   "name": "Priya",
+   "aliases": [],
+   "fame": 5,
+   "year": 1978
+  },
+  {
+   "id": "Q7680521",
+   "name": "Tamacha",
+   "aliases": [],
+   "fame": 5,
+   "year": 1988
+  },
+  {
+   "id": "Q7708817",
+   "name": "Thaayillamal Naan Illai",
+   "aliases": [],
+   "fame": 5,
+   "year": 1979
+  },
+  {
+   "id": "Q7959412",
+   "name": "Wafadaar",
+   "aliases": [],
+   "fame": 5,
+   "year": 1985
+  },
+  {
+   "id": "Q4752521",
+   "name": "Anbukku Naan Adimai",
+   "aliases": [],
+   "fame": 4,
+   "year": 1980
+  },
+  {
+   "id": "Q4753550",
+   "name": "Andamaina Anubhavam",
+   "aliases": [
+    "Muse of the Writer",
+    "Ninaithale Inikkum"
+   ],
+   "fame": 4,
+   "year": 1979
+  },
+  {
+   "id": "Q4899705",
+   "name": "Bewafai",
+   "aliases": [],
+   "fame": 4,
+   "year": 1985
+  },
+  {
+   "id": "Q2903422",
+   "name": "Billa",
+   "aliases": [],
+   "fame": 4,
+   "year": 1980
+  },
+  {
+   "id": "Q4928017",
+   "name": "Bloodstone",
+   "aliases": [],
+   "fame": 4,
+   "year": 1988
+  },
+  {
+   "id": "Q5515230",
+   "name": "Gaayathri",
+   "aliases": [],
+   "fame": 4,
+   "year": 1977
+  },
+  {
+   "id": "Q5523376",
+   "name": "Garjanai",
+   "aliases": [
+    "Garjanam",
+    "Garjane"
+   ],
+   "fame": 4,
+   "year": 1981
+  },
+  {
+   "id": "Q6241629",
+   "name": "John Jani Janardhan",
+   "aliases": [],
+   "fame": 4,
+   "year": 1984
+  },
+  {
+   "id": "Q6343581",
+   "name": "Kaaryasthan",
+   "aliases": [],
+   "fame": 4,
+   "year": 2010
+  },
+  {
+   "id": "Q6732813",
+   "name": "Mahaguru",
+   "aliases": [],
+   "fame": 4,
+   "year": 1985
+  },
+  {
+   "id": "Q6819134",
+   "name": "Meri Adalat",
+   "aliases": [
+    "Meri Adaalat"
+   ],
+   "fame": 4,
+   "year": 1984
+  },
+  {
+   "id": "Q6934298",
+   "name": "Mullum Malarum",
+   "aliases": [],
+   "fame": 4,
+   "year": 1978
+  },
+  {
+   "id": "Q7293623",
+   "name": "Ranuva Veeran",
+   "aliases": [],
+   "fame": 4,
+   "year": 1981
+  },
+  {
+   "id": "Q7777694",
+   "name": "Thee",
+   "aliases": [],
+   "fame": 4,
+   "year": 1981
+  },
+  {
+   "id": "Q7918121",
+   "name": "Veera",
+   "aliases": [],
+   "fame": 4,
+   "year": 1994
+  },
+  {
+   "id": "Q3523217",
+   "name": "Yejaman",
+   "aliases": [
+    "Ejamaan"
+   ],
+   "fame": 4,
+   "year": 1993
+  },
+  {
+   "id": "Q4661729",
+   "name": "Aarilirunthu Arubathu Varai",
+   "aliases": [],
+   "fame": 3,
+   "year": 1979
+  },
+  {
+   "id": "Q4767887",
+   "name": "Annamalai",
+   "aliases": [],
+   "fame": 3,
+   "year": 1992
+  },
+  {
+   "id": "Q4837147",
+   "name": "Baalu Jenu",
+   "aliases": [],
+   "fame": 3,
+   "year": 1976
+  },
+  {
+   "id": "Q5210106",
+   "name": "Daku Hasina",
+   "aliases": [],
+   "fame": 3,
+   "year": 1987
+  },
+  {
+   "id": "Q5269255",
+   "name": "Dharma Yuddham",
+   "aliases": [],
+   "fame": 3,
+   "year": 1979
+  },
+  {
+   "id": "Q5379026",
+   "name": "Enkeyo Ketta Kural",
+   "aliases": [],
+   "fame": 3,
+   "year": 1982
+  },
+  {
+   "id": "Q5620434",
+   "name": "Guru Sishyan",
+   "aliases": [],
+   "fame": 3,
+   "year": 1988
+  },
+  {
+   "id": "Q6266181",
+   "name": "Johnny",
+   "aliases": [],
+   "fame": 3,
+   "year": 1980
+  },
+  {
+   "id": "Q6343361",
+   "name": "Kaali",
+   "aliases": [],
+   "fame": 3,
+   "year": 1980
+  },
+  {
+   "id": "Q6379229",
+   "name": "Kavikkuyil",
+   "aliases": [],
+   "fame": 3,
+   "year": 1977
+  },
+  {
+   "id": "Q10998844",
+   "name": "Mannan",
+   "aliases": [
+    "Ek Saudagar"
+   ],
+   "fame": 3,
+   "year": 1992
+  },
+  {
+   "id": "Q6754166",
+   "name": "Mappillai",
+   "aliases": [],
+   "fame": 3,
+   "year": 1989
+  },
+  {
+   "id": "Q15301971",
+   "name": "Moondru Mugam",
+   "aliases": [],
+   "fame": 3,
+   "year": 1982
+  },
+  {
+   "id": "Q6956565",
+   "name": "Naan Adimai Illai",
+   "aliases": [],
+   "fame": 3,
+   "year": 1986
+  },
+  {
+   "id": "Q6956579",
+   "name": "Naan Potta Savaal",
+   "aliases": [],
+   "fame": 3,
+   "year": 1980
+  },
+  {
+   "id": "Q6956582",
+   "name": "Naan Sigappu Manithan",
+   "aliases": [],
+   "fame": 3,
+   "year": 1985
+  },
+  {
+   "id": "Q6956583",
+   "name": "Naan Vazhavaippen",
+   "aliases": [],
+   "fame": 3,
+   "year": 1979
+  },
+  {
+   "id": "Q12985351",
+   "name": "Netrikkann",
+   "aliases": [],
+   "fame": 3,
+   "year": 1981
+  },
+  {
+   "id": "Q7070958",
+   "name": "Nyayam Mere Cheppalli",
+   "aliases": [],
+   "fame": 3,
+   "year": 1985
+  },
+  {
+   "id": "Q7095409",
+   "name": "Oorkavalan",
+   "aliases": [],
+   "fame": 3,
+   "year": 1987
+  },
+  {
+   "id": "Q7130680",
+   "name": "Pandiyan",
+   "aliases": [],
+   "fame": 3,
+   "year": 1992
+  },
+  {
+   "id": "Q7159057",
+   "name": "Pedarayudu",
+   "aliases": [
+    "Peda Rayudu"
+   ],
+   "fame": 3,
+   "year": 1995
+  },
+  {
+   "id": "Q7208670",
+   "name": "Pokkiri Raja",
+   "aliases": [],
+   "fame": 3,
+   "year": 1982
+  },
+  {
+   "id": "Q7262251",
+   "name": "Puthukavithai",
+   "aliases": [],
+   "fame": 3,
+   "year": 1982
+  },
+  {
+   "id": "Q7288570",
+   "name": "Ram Robert Rahim",
+   "aliases": [],
+   "fame": 3,
+   "year": 1980
+  },
+  {
+   "id": "Q7399711",
+   "name": "Sahodarara Savaal",
+   "aliases": [],
+   "fame": 3,
+   "year": 1977
+  },
+  {
+   "id": "Q7532264",
+   "name": "Siva",
+   "aliases": [],
+   "fame": 3,
+   "year": 1989
+  },
+  {
+   "id": "Q3142604",
+   "name": "Sri Raghavendra",
+   "aliases": [],
+   "fame": 3,
+   "year": 1985
+  },
+  {
+   "id": "Q7709168",
+   "name": "Thai Veedu",
+   "aliases": [],
+   "fame": 3,
+   "year": 1983
+  },
+  {
+   "id": "Q7710397",
+   "name": "Thanikattu Raja",
+   "aliases": [],
+   "fame": 3,
+   "year": 1982
+  },
+  {
+   "id": "Q7710698",
+   "name": "Thappida Thala",
+   "aliases": [
+    "Thappu Thalangal"
+   ],
+   "fame": 3,
+   "year": 1978
+  },
+  {
+   "id": "Q7784189",
+   "name": "Thillu Mullu",
+   "aliases": [],
+   "fame": 3,
+   "year": 1981
+  },
+  {
+   "id": "Q7786688",
+   "name": "Tholireyi Gadichindi",
+   "aliases": [],
+   "fame": 3,
+   "year": 1977
+  },
+  {
+   "id": "Q7798679",
+   "name": "Thudikkum Karangal",
+   "aliases": [],
+   "fame": 3,
+   "year": 1983
+  },
+  {
+   "id": "Q7904929",
+   "name": "Uzhaippali",
+   "aliases": [],
+   "fame": 3,
+   "year": 1993
+  },
+  {
+   "id": "Q7913946",
+   "name": "Vanakkatukuriya Kathaliye",
+   "aliases": [],
+   "fame": 3,
+   "year": 1978
+  },
+  {
+   "id": "Q7917562",
+   "name": "Vayasu Pilichindi",
+   "aliases": [],
+   "fame": 3,
+   "year": 1978
+  },
+  {
+   "id": "Q7918784",
+   "name": "Velaikaran",
+   "aliases": [],
+   "fame": 3,
+   "year": 1987
+  },
+  {
+   "id": "Q4661450",
+   "name": "Aame Katha",
+   "aliases": [],
+   "fame": 2,
+   "year": 1977
+  },
+  {
+   "id": "Q4662659",
+   "name": "Aarupushpangal",
+   "aliases": [],
+   "fame": 2,
+   "year": 1977
+  },
+  {
+   "id": "Q4662822",
+   "name": "Aayiram Jenmangal",
+   "aliases": [],
+   "fame": 2,
+   "year": 1978
+  },
+  {
+   "id": "Q4747089",
+   "name": "Amma Evarikaina Amma",
+   "aliases": [
+    "Ammaa Evarigaina Amma",
+    "Amma Evarikkaina Amma"
+   ],
+   "fame": 2,
+   "year": 1979
+  },
+  {
+   "id": "Q4752522",
+   "name": "Anbulla Rajinikanth",
+   "aliases": [],
+   "fame": 2,
+   "year": 1984
+  },
+  {
+   "id": "Q4762196",
+   "name": "Angel John",
+   "aliases": [],
+   "fame": 2,
+   "year": 2009
+  },
+  {
+   "id": "Q4767764",
+   "name": "Annadammula Savaal",
+   "aliases": [],
+   "fame": 2,
+   "year": 1978
+  },
+  {
+   "id": "Q4767791",
+   "name": "Annai Oru Aalayam",
+   "aliases": [],
+   "fame": 2,
+   "year": 1979
+  },
+  {
+   "id": "Q4827453",
+   "name": "Aval Appadithan",
+   "aliases": [],
+   "fame": 2,
+   "year": 1978
+  },
+  {
+   "id": "Q4848601",
+   "name": "Bairavi",
+   "aliases": [],
+   "fame": 2,
+   "year": 1978
+  },
+  {
+   "id": "Q4902293",
+   "name": "Bhuvana Oru Kelvi Kuri",
+   "aliases": [],
+   "fame": 2,
+   "year": 1977
+  },
+  {
+   "id": "Q5097581",
+   "name": "Chilakamma Cheppindi",
+   "aliases": [],
+   "fame": 2,
+   "year": 1977
+  },
+  {
+   "id": "Q5269339",
+   "name": "Dharmathin Thalaivan",
+   "aliases": [],
+   "fame": 2,
+   "year": 1988
+  },
+  {
+   "id": "Q5364622",
+   "name": "Ellam Un Kairasi",
+   "aliases": [],
+   "fame": 2,
+   "year": 1980
+  },
+  {
+   "id": "Q5374986",
+   "name": "En Kelvikku Enna Bathil",
+   "aliases": [],
+   "fame": 2,
+   "year": 1978
+  },
+  {
+   "id": "Q5987786",
+   "name": "Iddaru Asadhyule",
+   "aliases": [],
+   "fame": 2,
+   "year": 1979
+  },
+  {
+   "id": "Q5996996",
+   "name": "Ilamai Oonjal Aadukirathu",
+   "aliases": [],
+   "fame": 2,
+   "year": 1978
+  },
+  {
+   "id": "Q6066406",
+   "name": "Iraivan Kodutha Varam",
+   "aliases": [],
+   "fame": 2,
+   "year": 1978
+  },
+  {
+   "id": "Q77895705",
+   "name": "Jack & Daniel",
+   "aliases": [],
+   "fame": 2,
+   "year": 2019
+  },
+  {
+   "id": "Q6172987",
+   "name": "Jeet Hamaari",
+   "aliases": [],
+   "fame": 2,
+   "year": 1983
+  },
+  {
+   "id": "Q6316925",
+   "name": "Justice Gopinath",
+   "aliases": [],
+   "fame": 2,
+   "year": 1978
+  },
+  {
+   "id": "Q6347418",
+   "name": "Kai Kodukkum Kai",
+   "aliases": [],
+   "fame": 2,
+   "year": 1984
+  },
+  {
+   "id": "Q6376081",
+   "name": "Katha Sangama",
+   "aliases": [],
+   "fame": 2,
+   "year": 1975
+  },
+  {
+   "id": "Q16250236",
+   "name": "Kathanayakudu",
+   "aliases": [],
+   "fame": 2,
+   "year": 2008
+  },
+  {
+   "id": "Q6381072",
+   "name": "Kazhugu",
+   "aliases": [],
+   "fame": 2,
+   "year": 1981
+  },
+  {
+   "id": "Q6425281",
+   "name": "Kodi Parakuthu",
+   "aliases": [],
+   "fame": 2,
+   "year": 1988
+  },
+  {
+   "id": "Q6443932",
+   "name": "Kumkuma Rakshe",
+   "aliases": [],
+   "fame": 2,
+   "year": 1977
+  },
+  {
+   "id": "Q6445424",
+   "name": "Kuppathu Raja",
+   "aliases": [],
+   "fame": 2,
+   "year": 1979
+  },
+  {
+   "id": "Q6721300",
+   "name": "Maaveeran",
+   "aliases": [],
+   "fame": 2,
+   "year": 1986
+  },
+  {
+   "id": "Q6749170",
+   "name": "Mangudi Minor",
+   "aliases": [],
+   "fame": 2,
+   "year": 1978
+  },
+  {
+   "id": "Q6749940",
+   "name": "Manithan",
+   "aliases": [],
+   "fame": 2,
+   "year": 1987
+  },
+  {
+   "id": "Q6928427",
+   "name": "Mr. Bharath",
+   "aliases": [],
+   "fame": 2,
+   "year": 1986
+  },
+  {
+   "id": "Q6937467",
+   "name": "Murattu Kaalai",
+   "aliases": [],
+   "fame": 2,
+   "year": 1980
+  },
+  {
+   "id": "Q15301989",
+   "name": "Naan Mahaan Alla",
+   "aliases": [],
+   "fame": 2,
+   "year": 1984
+  },
+  {
+   "id": "Q6960965",
+   "name": "Nallavanuku Nallavan",
+   "aliases": [],
+   "fame": 2,
+   "year": 1984
+  },
+  {
+   "id": "Q6980377",
+   "name": "Nattukku Oru Nallavan",
+   "aliases": [],
+   "fame": 2,
+   "year": 1991
+  },
+  {
+   "id": "Q7092235",
+   "name": "Ondu Premada Kathe",
+   "aliases": [],
+   "fame": 2,
+   "year": 1977
+  },
+  {
+   "id": "Q7121496",
+   "name": "Paavathin Sambalam",
+   "aliases": [],
+   "fame": 2,
+   "year": 1978
+  },
+  {
+   "id": "Q7121511",
+   "name": "Paayum Puli",
+   "aliases": [],
+   "fame": 2,
+   "year": 1983
+  },
+  {
+   "id": "Q7123747",
+   "name": "Padikkadavan",
+   "aliases": [],
+   "fame": 2,
+   "year": 1985
+  },
+  {
+   "id": "Q7129899",
+   "name": "Panakkaran",
+   "aliases": [],
+   "fame": 2,
+   "year": 1990
+  },
+  {
+   "id": "Q7225546",
+   "name": "Polladhavan",
+   "aliases": [],
+   "fame": 2,
+   "year": 1980
+  },
+  {
+   "id": "Q15301755",
+   "name": "Raghupathi Raghavan Rajaram",
+   "aliases": [],
+   "fame": 2,
+   "year": 1977
+  },
+  {
+   "id": "Q7285422",
+   "name": "Raja Chinna Roja",
+   "aliases": [],
+   "fame": 2,
+   "year": 1989
+  },
+  {
+   "id": "Q7285602",
+   "name": "Rajadhi Raja",
+   "aliases": [],
+   "fame": 2,
+   "year": 1989
+  },
+  {
+   "id": "Q7292588",
+   "name": "Ranga",
+   "aliases": [],
+   "fame": 2,
+   "year": 1982
+  },
+  {
+   "id": "Q7397888",
+   "name": "Sadhurangam",
+   "aliases": [],
+   "fame": 2,
+   "year": 1978
+  },
+  {
+   "id": "Q7488709",
+   "name": "Shankar Salim Simon",
+   "aliases": [],
+   "fame": 2,
+   "year": 1978
+  },
+  {
+   "id": "Q7532405",
+   "name": "Sivappu Sooriyan",
+   "aliases": [],
+   "fame": 2,
+   "year": 1983
+  },
+  {
+   "id": "Q7709128",
+   "name": "Thai Meethu Sathiyam",
+   "aliases": [],
+   "fame": 2,
+   "year": 1978
+  },
+  {
+   "id": "Q7709826",
+   "name": "Thambikku Entha Ooru",
+   "aliases": [],
+   "fame": 2,
+   "year": 1984
+  },
+  {
+   "id": "Q7710276",
+   "name": "Thanga Magan",
+   "aliases": [],
+   "fame": 2,
+   "year": 1983
+  },
+  {
+   "id": "Q7801355",
+   "name": "Tiger",
+   "aliases": [],
+   "fame": 2,
+   "year": 1979
+  },
+  {
+   "id": "Q2002475",
+   "name": "Un Kannil Neer Vazhindal",
+   "aliases": [
+    "Kannil Neer Vazhindal"
+   ],
+   "fame": 2,
+   "year": 1985
+  },
+  {
+   "id": "Q7912402",
+   "name": "Valli",
+   "aliases": [],
+   "fame": 2,
+   "year": 1993
+  },
+  {
+   "id": "Q6796777",
+   "name": "Mayadari Krishnudu",
+   "aliases": [],
+   "fame": 0,
+   "year": 1980
+  }
+ ]
+}

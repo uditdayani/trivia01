@@ -103,7 +103,19 @@ with "all N cases passed" or stops at the first failure.
 - Real but wrong answers are kept on purpose (Mahatma Gandhi, Milkha Singh,
   the Golden Temple, English), so a common wrong guess is shown as wrong, not unknown.
 - Tiers: `data/mera-bharat_tiers.json`. Tests: `supabase/tests/mera_bharat_test.sql`.
-- Films are planned; they need a reliable source (Wikidata) before they can be added.
+- **From Wikidata** (CC0): films (Filmfare and National Award winners, and the
+  films of Shah Rukh Khan, Aamir Khan, Amitabh Bachchan and Rajinikanth).
+  `python pipeline/refresh_wikidata.py` saves each list to `data/wikidata/`, so
+  builds don't need the network; it uses Wikidata's regular API and waits when
+  asked, so a run can take several minutes. National parks, tiger reserves,
+  Param Vir Chakra, Presidents, Phalke and Jnanpith are set up but not fetched
+  yet: run the script again and rebuild. Each list must fall in an expected size
+  range (`WIKIDATA_QUESTIONS` in `mera_bharat_data.py`) or its question is skipped.
+- **Cities by state** come from GeoNames' regions, with suburbs and block-level
+  population figures left out, and current official names (Kalaburagi, Ayodhya).
+- **Long lists are tiered automatically** by fame (Wikipedia coverage for films,
+  population for cities), then the tiers file adds hand picks: every question's
+  snow leopards are chosen by hand.
 
 ## Recalibrating tiers
 
