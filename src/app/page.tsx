@@ -10,6 +10,7 @@ const ROUTE = [
   "30 seconds per question.",
   "Wrong? Keep guessing. Typos are fine.",
   "Rarer answers climb higher up a real mountain route.",
+  "Sure of an answer? Boost it 2× or 3×, once each a day.",
   "One climb per pack, every day.",
 ];
 
@@ -92,8 +93,7 @@ export default function Home() {
             <Link href="/suggest" className="text-ink underline">
               Suggest one
             </Link>
-            .{" "}
-            Your past climbs are in your{" "}
+            . Your past climbs are in your{" "}
             <Link href="/journey" className="text-ink underline">
               journey log
             </Link>

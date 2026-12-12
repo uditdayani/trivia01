@@ -1,0 +1,104 @@
+{
+  "_note": "Mera Bharat tiers, drafted with an AI model for Udit's review. Yak=Wycheproof 20, Mountain goat=Fuji 40, Bear=Mont Blanc 55, Musk deer=Kilimanjaro 70, Red panda=Aconcagua 85 (also any unlisted answer), Snow leopard=Everest 100.",
+  "mb-state-or-ut": {
+    "Wycheproof": ["Maharashtra", "Uttar Pradesh", "Kerala"],
+    "Fuji": ["Tamil Nadu", "Gujarat", "Rajasthan", "Karnataka", "West Bengal", "Punjab", "Delhi", "Bihar", "Goa"],
+    "Mont Blanc": ["Madhya Pradesh", "Andhra Pradesh", "Telangana", "Odisha", "Haryana", "Himachal Pradesh", "Assam", "Jammu and Kashmir"],
+    "Kilimanjaro": ["Uttarakhand", "Jharkhand", "Chhattisgarh", "Sikkim", "Ladakh", "Puducherry", "Chandigarh"],
+    "Aconcagua": ["Arunachal Pradesh", "Manipur", "Meghalaya", "Mizoram", "Nagaland", "Tripura", "Andaman and Nicobar Islands", "Lakshadweep"],
+    "Everest": ["Dadra and Nagar Haveli and Daman and Diu"]
+  },
+  "mb-coastal": {
+    "Wycheproof": ["Kerala", "Goa", "Maharashtra"],
+    "Fuji": ["Tamil Nadu", "Gujarat"],
+    "Mont Blanc": ["Karnataka", "Andhra Pradesh", "Odisha"],
+    "Kilimanjaro": ["West Bengal", "Andaman and Nicobar Islands", "Lakshadweep"],
+    "Aconcagua": ["Puducherry"],
+    "Everest": ["Dadra and Nagar Haveli and Daman and Diu"]
+  },
+  "mb-state-capital": {
+    "Wycheproof": ["Mumbai", "Chennai", "Kolkata"],
+    "Fuji": ["Bengaluru", "Hyderabad", "Lucknow", "Jaipur", "Patna", "Bhopal", "Thiruvananthapuram", "Chandigarh", "Gandhinagar"],
+    "Mont Blanc": ["Bhubaneswar", "Ranchi", "Raipur", "Dehradun", "Shimla", "Panaji", "Dispur", "Shillong", "Gangtok"],
+    "Kilimanjaro": ["Imphal", "Aizawl", "Kohima", "Agartala", "Itanagar", "Amaravati"],
+    "Aconcagua": ["Gairsain"],
+    "Everest": ["Nagpur", "Dharamshala"]
+  },
+  "mb-city-1m": {
+    "Wycheproof": ["Mumbai", "Delhi"],
+    "Fuji": ["Bengaluru", "Kolkata", "Chennai", "Hyderabad"],
+    "Mont Blanc": ["Pune", "Ahmedabad", "Jaipur", "Lucknow", "Surat"],
+    "Kilimanjaro": ["Kanpur", "Nagpur", "Indore", "Bhopal", "Patna", "Agra", "Varanasi", "Amritsar", "Visakhapatnam", "Ludhiana", "Vadodara", "Nashik"],
+    "Everest": ["Kalyan", "Dombivli", "Pimpri-Chinchwad"]
+  },
+  "mb-bay-of-bengal": {
+    "Wycheproof": ["Ganga", "Godavari"],
+    "Fuji": ["Krishna", "Mahanadi", "Kaveri"],
+    "Mont Blanc": ["Pennar", "Subarnarekha"],
+    "Kilimanjaro": ["Brahmani", "Vamsadhara", "Palar", "Baitarani"],
+    "Aconcagua": ["Nagavali", "Ponnaiyar", "Rushikulya"],
+    "Everest": ["Brahmaputra", "Hooghly"]
+  },
+  "mb-arabian-sea": {
+    "Wycheproof": ["Narmada"],
+    "Fuji": ["Tapi", "Sabarmati", "Mahi"],
+    "Mont Blanc": ["Periyar", "Mandovi"],
+    "Kilimanjaro": ["Zuari", "Netravati", "Sharavathi"],
+    "Aconcagua": ["Bharathapuzha", "Kali"],
+    "Everest": ["Indus"]
+  },
+  "mb-ganga-tributary": {
+    "Wycheproof": ["Yamuna"],
+    "Fuji": ["Son", "Gomti", "Ghaghara"],
+    "Mont Blanc": ["Gandak", "Kosi"],
+    "Kilimanjaro": ["Ramganga", "Mahananda"],
+    "Aconcagua": ["Punpun", "Karmanasa"],
+    "Everest": ["Alaknanda", "Bhagirathi"]
+  },
+  "mb-unesco": {
+    "Wycheproof": ["Taj Mahal", "Red Fort", "Qutb Minar"],
+    "Fuji": ["Ajanta Caves", "Ellora Caves", "Group of Monuments at Hampi", "Khajuraho Group of Monuments", "Sun Temple, Konark", "Humayun's Tomb", "Fatehpur Sikri", "Agra Fort", "Elephanta Caves", "Sundarbans National Park", "Kaziranga National Park"],
+    "Mont Blanc": ["Jantar Mantar, Jaipur", "Buddhist Monuments at Sanchi", "Mahabodhi Temple", "Chhatrapati Shivaji Terminus", "Group of Monuments at Mahabalipuram", "Churches and Convents of Goa", "Western Ghats", "Hill Forts of Rajasthan", "Jaipur City", "Rani ki Vav", "Nalanda Mahavihara", "Nanda Devi and Valley of Flowers"],
+    "Kilimanjaro": ["Great Living Chola Temples", "Group of Monuments at Pattadakal", "Rock Shelters of Bhimbetka", "Keoladeo National Park", "Manas Wildlife Sanctuary", "Historic City of Ahmadabad", "Victorian Gothic and Art Deco Ensembles of Mumbai", "Ramappa Temple", "Dholavira", "Santiniketan", "Sacred Ensembles of the Hoysalas", "Khangchendzonga National Park", "Great Himalayan National Park"],
+    "Aconcagua": ["Champaner-Pavagadh", "Moidams", "Maratha Military Landscapes"],
+    "Everest": ["Capitol Complex, Chandigarh", "Mountain Railways of India"]
+  },
+  "mb-scheduled-language": {
+    "Wycheproof": ["Hindi", "Marathi", "Tamil"],
+    "Fuji": ["Bengali", "Telugu", "Gujarati", "Kannada", "Malayalam", "Punjabi", "Urdu"],
+    "Mont Blanc": ["Odia", "Assamese", "Sanskrit", "Konkani"],
+    "Kilimanjaro": ["Kashmiri", "Manipuri", "Dogri"],
+    "Aconcagua": ["Maithili", "Santali", "Bodo"],
+    "Everest": ["Nepali", "Sindhi"]
+  },
+  "mb-classical-language": {
+    "Wycheproof": ["Sanskrit", "Tamil"],
+    "Fuji": ["Telugu", "Kannada", "Malayalam"],
+    "Mont Blanc": ["Odia", "Bengali", "Marathi"],
+    "Kilimanjaro": ["Assamese"],
+    "Aconcagua": ["Prakrit"],
+    "Everest": ["Pali"]
+  },
+  "mb-bharat-ratna": {
+    "Wycheproof": ["Sachin Tendulkar", "A. P. J. Abdul Kalam", "Lata Mangeshkar"],
+    "Fuji": ["Jawaharlal Nehru", "Indira Gandhi", "Rajiv Gandhi", "Atal Bihari Vajpayee", "B. R. Ambedkar", "Mother Teresa", "Vallabhbhai Patel", "Satyajit Ray", "Ravi Shankar", "Bismillah Khan", "J. R. D. Tata", "Amartya Sen", "Lal Bahadur Shastri", "Pranab Mukherjee"],
+    "Mont Blanc": ["C. V. Raman", "Sarvepalli Radhakrishnan", "Rajendra Prasad", "Bhimsen Joshi", "M. S. Subbulakshmi", "Bhupen Hazarika", "C. N. R. Rao", "M. S. Swaminathan", "L. K. Advani", "P. V. Narasimha Rao", "Morarji Desai", "Zakir Husain", "M. Visvesvaraya", "Jayaprakash Narayan", "Abul Kalam Azad", "Vinoba Bhave", "Charan Singh", "K. Kamaraj", "M. G. Ramachandran", "Madan Mohan Malaviya", "C. Rajagopalachari"],
+    "Kilimanjaro": ["Govind Ballabh Pant", "V. V. Giri", "Gulzarilal Nanda", "Aruna Asaf Ali", "Nanaji Deshmukh", "Karpoori Thakur", "Gopinath Bordoloi", "Bidhan Chandra Roy", "Chidambaram Subramaniam", "Purushottam Das Tandon"],
+    "Aconcagua": ["Bhagwan Das", "Dhondo Keshav Karve", "Pandurang Vaman Kane"],
+    "Everest": ["Nelson Mandela", "Khan Abdul Ghaffar Khan"]
+  },
+  "mb-prime-minister": {
+    "Wycheproof": ["Jawaharlal Nehru", "Narendra Modi", "Indira Gandhi"],
+    "Fuji": ["Manmohan Singh", "Atal Bihari Vajpayee", "Rajiv Gandhi", "Lal Bahadur Shastri"],
+    "Mont Blanc": ["P. V. Narasimha Rao", "Morarji Desai", "V. P. Singh"],
+    "Kilimanjaro": ["H. D. Deve Gowda", "I. K. Gujral", "Chandra Shekhar", "Charan Singh"],
+    "Everest": ["Gulzarilal Nanda"]
+  },
+  "mb-olympic-individual": {
+    "Wycheproof": ["Neeraj Chopra", "P. V. Sindhu", "Abhinav Bindra"],
+    "Fuji": ["Mary Kom", "Saina Nehwal", "Sushil Kumar", "Mirabai Chanu", "Manu Bhaker", "Sakshi Malik", "Bajrang Punia"],
+    "Mont Blanc": ["Lovlina Borgohain", "Ravi Kumar Dahiya", "Vijender Singh", "Yogeshwar Dutt", "Karnam Malleswari", "Rajyavardhan Singh Rathore", "Aman Sehrawat", "Swapnil Kusale", "Gagan Narang"],
+    "Kilimanjaro": ["Vijay Kumar", "K. D. Jadhav"],
+    "Everest": ["Norman Pritchard", "Leander Paes"]
+  }
+}

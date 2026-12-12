@@ -301,9 +301,12 @@ export const ROUTES: Record<string, readonly Route[]> = {
     DENALI,
   ],
   cricket: [GOECHA_LA, ROOPKUND, STOK_KANGRI],
+  // the same Indian treks, in another order so the two packs differ each day
+  "mera-bharat": [ROOPKUND, STOK_KANGRI, GOECHA_LA],
 };
 
-export const MAX_DAY_POINTS = 700;
+/** 7 answers at 100, plus 100 more from a 2x and 200 more from a 3x */
+export const MAX_DAY_POINTS = 1000;
 
 function dayNumber(date: string): number {
   const [y, m, d] = date.split("-").map(Number);

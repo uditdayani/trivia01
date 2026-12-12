@@ -8,6 +8,8 @@ import "@fontsource/commissioner/700";
 import "@fontsource/big-shoulders-stencil-display/600";
 import "@fontsource/big-shoulders-stencil-display/700";
 import "@fontsource/big-shoulders-stencil-display/800";
+// Devanagari for मेरा भारत; Big Shoulders has no Hindi letters, so they fall through to this
+import "@fontsource/rozha-one/400.css";
 import "./globals.css";
 
 export const metadata: Metadata = {

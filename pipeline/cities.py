@@ -148,6 +148,7 @@ BAD_POPULATION = {("Nowrangapur", "IN"), ("Teni", "IN"), ("Tirunelveli", "IN"), 
 # transliteration marks players won't type (GeoNames name, country -> shown name).
 # The GeoNames form stays an accepted spelling.
 DISPLAY = {
+    ("Bhubaneshwar", "IN"): "Bhubaneswar", ("Dehra Dūn", "IN"): "Dehradun",
     ("Allahābād", "IN"): "Prayagraj", ("Sūrat", "IN"): "Surat", ("Ludhiāna", "IN"): "Ludhiana",
     ("Thāne", "IN"): "Thane", ("Ghāziābād", "IN"): "Ghaziabad", ("Rājkot", "IN"): "Rajkot",
     ("Hāora", "IN"): "Howrah", ("Kalyān", "IN"): "Kalyan", ("Pimpri", "IN"): "Pimpri-Chinchwad",

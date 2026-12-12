@@ -57,6 +57,13 @@ export function Game({
     ),
   );
   const [input, setInput] = useState("");
+  /** 1, or the boost chosen for the open question; kept in a ref for the clock's final submit */
+  const [boost, setBoostState] = useState<1 | 2 | 3>(1);
+  const boostRef = useRef<1 | 2 | 3>(1);
+  const setBoost = useCallback((b: 1 | 2 | 3) => {
+    boostRef.current = b;
+    setBoostState(b);
+  }, []);
   const [remainingMs, setRemainingMs] = useState(0);
   const [error, setError] = useState("");
   const [endedByTime, setEndedByTime] = useState(false);
@@ -113,6 +120,7 @@ export function Game({
       if (!target) return finish();
       setIndex(i);
       setInput("");
+      setBoost(1);
       setPhase("opening");
       try {
         const res = await fetch("/api/start", {
@@ -141,7 +149,7 @@ export function Game({
         setPhase("error");
       }
     },
-    [rows, pack, date, finish],
+    [rows, pack, date, finish, setBoost],
   );
 
   const timeUp = useRef(false);
@@ -168,6 +176,7 @@ export function Game({
         nAnswer: number | null;
         nCorrect: number | null;
         guessesLeft: number;
+        boost: number | null;
       };
       try {
         const res = await fetch("/api/answer", {
@@ -179,6 +188,7 @@ export function Game({
             promptId: row.promptId,
             input: guess,
             final,
+            boost: boostRef.current,
           }),
         });
         json = await res.json();
@@ -242,6 +252,7 @@ export function Game({
         points: json.points,
         nAnswer: json.nAnswer,
         nCorrect: json.nCorrect,
+        boost: json.boost ?? 1,
       };
       const status: RowStatus = json.status === "late" ? "late" : "answered";
       setRows((rs) =>
@@ -359,7 +370,7 @@ export function Game({
             <p className="mt-4 text-lg">
               {resuming
                 ? `${answeredCount} of ${rows.length} done. Opened questions keep their clock.`
-                : `${rows.length} questions, ${rows[0]?.timeLimitS ?? 30} seconds each. Rarer answers climb higher.`}
+                : `${rows.length} questions, ${rows[0]?.timeLimitS ?? 30} seconds each. Rarer answers climb higher. Sure of one? Boost it 2× or 3×, once each.`}
             </p>
             <div className="mt-6 hidden lg:block">{startButton}</div>
           </div>
@@ -384,6 +395,9 @@ export function Game({
   const clockRunning = phase === "question" || phase === "checking";
   const resting = phase === "feedback" && !row?.result?.correct;
   const more = rows.some((r, j) => j > index && !DONE.includes(r.status));
+  /** the question a boost was already spent on, or -1 */
+  const boostUsedOn = (b: number) =>
+    rows.findIndex((r, j) => j !== index && r.result?.boost === b);
 
   return (
     <section aria-labelledby="prompt-text">
@@ -421,8 +435,9 @@ export function Game({
                 {retry?.sameName && (
                   <p className="mt-3 text-lg">
                     Which <strong className="text-sign">{retry.input}</strong>?{" "}
-                    {retry.sameName} {rowNoun}s have that name. Add a first name
-                    or initial.
+                    {retry.sameName}{" "}
+                    {rowNoun === "name" ? "people" : `${rowNoun}s`} have that
+                    name. Add a first name or initial.
                   </p>
                 )}
                 {retry && !retry.sameName && (
@@ -499,43 +514,82 @@ export function Game({
                 : "See results"}
             </button>
           ) : (
-            <form
-              className="hud-panel flex items-center gap-3 p-2.5 pl-3"
-              onSubmit={(e) => {
-                e.preventDefault();
-                if (phase === "question") void submit(input);
-              }}
-            >
-              <CompassTimer
-                seconds={seconds}
-                total={row?.timeLimitS ?? 30}
-                fraction={fraction}
-                active={clockRunning}
-              />
-              <label htmlFor="answer" className="sr-only">
-                Your answer
-              </label>
-              <input
-                id="answer"
-                ref={inputRef}
-                value={input}
-                onChange={(e) => setInput(e.target.value)}
-                disabled={phase !== "question"}
-                autoComplete="off"
-                autoCapitalize="words"
-                spellCheck={false}
-                maxLength={80}
-                placeholder={`Type a ${rowNoun}`}
-                className="min-w-0 flex-1 border-0 border-b-2 border-haze/60 bg-transparent px-1 py-2.5 text-xl outline-none placeholder:text-haze/80 focus:border-sign disabled:opacity-60 sm:text-2xl"
-              />
-              <button
-                type="submit"
-                disabled={phase !== "question"}
-                className="btn btn-sign"
+            <>
+              <div
+                className="mb-2 flex items-center justify-end gap-2"
+                role="group"
+                aria-label="Boost this answer"
               >
-                Answer
-              </button>
-            </form>
+                <span className="text-sm text-haze">Sure of it?</span>
+                {([2, 3] as const).map((b) => {
+                  const usedOn = boostUsedOn(b);
+                  const on = boost === b;
+                  return (
+                    <button
+                      key={b}
+                      type="button"
+                      aria-pressed={on}
+                      disabled={usedOn >= 0 || phase !== "question"}
+                      title={
+                        usedOn >= 0
+                          ? `Used on question ${usedOn + 1}`
+                          : `Multiply this answer's points by ${b}`
+                      }
+                      onClick={() => {
+                        setBoost(on ? 1 : b);
+                        inputRef.current?.focus();
+                      }}
+                      className={`min-w-12 rounded-[3px] border px-3 py-1.5 font-sign text-lg font-bold leading-none tabular-nums transition-colors ${
+                        on
+                          ? "border-sign bg-sign text-sign-ink"
+                          : usedOn >= 0
+                            ? "border-rule bg-night/80 text-haze line-through opacity-60"
+                            : "border-haze/60 bg-night/90 text-ink hover:border-sign"
+                      }`}
+                    >
+                      {b}×
+                    </button>
+                  );
+                })}
+              </div>
+              <form
+                className="hud-panel flex items-center gap-3 p-2.5 pl-3"
+                onSubmit={(e) => {
+                  e.preventDefault();
+                  if (phase === "question") void submit(input);
+                }}
+              >
+                <CompassTimer
+                  seconds={seconds}
+                  total={row?.timeLimitS ?? 30}
+                  fraction={fraction}
+                  active={clockRunning}
+                />
+                <label htmlFor="answer" className="sr-only">
+                  Your answer
+                </label>
+                <input
+                  id="answer"
+                  ref={inputRef}
+                  value={input}
+                  onChange={(e) => setInput(e.target.value)}
+                  disabled={phase !== "question"}
+                  autoComplete="off"
+                  autoCapitalize="words"
+                  spellCheck={false}
+                  maxLength={80}
+                  placeholder={`Type a ${rowNoun}`}
+                  className="min-w-0 flex-1 border-0 border-b-2 border-haze/60 bg-transparent px-1 py-2.5 text-xl outline-none placeholder:text-haze/80 focus:border-sign disabled:opacity-60 sm:text-2xl"
+                />
+                <button
+                  type="submit"
+                  disabled={phase !== "question"}
+                  className="btn btn-sign"
+                >
+                  Answer
+                </button>
+              </form>
+            </>
           )}
         </div>
       </div>
@@ -571,7 +625,7 @@ function Feedback({
             className="font-sign text-6xl font-extrabold leading-[0.8] tabular-nums"
             style={{ color: tier.color }}
           >
-            +{result.points}
+            +{pointsOf(result)}
           </span>
           <div className="pb-0.5">
             <p
@@ -583,6 +637,11 @@ function Feedback({
             </p>
             <p className="mt-1.5 text-lg">
               <strong>{result.name}</strong>
+              {result.boost > 1 && (
+                <span className="ml-2 text-haze">
+                  {result.points} × {result.boost}
+                </span>
+              )}
             </p>
           </div>
         </div>

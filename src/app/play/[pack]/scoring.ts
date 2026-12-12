@@ -5,8 +5,9 @@ export function tierOf(result: AnswerResult | null): Tier | null {
   return result?.correct ? tierByName(result.tier) : null;
 }
 
+/** Points an answer earned, with its boost. */
 export function pointsOf(result: AnswerResult | null): number {
-  return result?.correct ? result.points : 0;
+  return result?.correct ? result.points * (result.boost ?? 1) : 0;
 }
 
 export function emojiOf(result: AnswerResult | null): string {

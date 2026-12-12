@@ -145,8 +145,19 @@ function Route({
                 aria-hidden="true"
               />
             )}
+            {done && (r.result?.boost ?? 1) > 1 && (
+              <span
+                className="absolute -bottom-2.5 left-1/2 -translate-x-1/2 bg-sign px-0.5 font-sign text-[10px] font-bold leading-none text-sign-ink"
+                aria-hidden="true"
+              >
+                {r.result?.boost}×
+              </span>
+            )}
             <span className="sr-only">
               Camp {i + 1}: {label}
+              {done && (r.result?.boost ?? 1) > 1
+                ? `, boosted ${r.result?.boost}×`
+                : ""}
             </span>
           </li>
         );

@@ -19,7 +19,7 @@ import {
   routeFor,
   summitOf,
 } from "@/lib/routes";
-import { TIERS, tierByName } from "@/lib/tiers";
+import { TIERS, maxDayPoints, tierByName } from "@/lib/tiers";
 import { formatDate } from "../play/[pack]/scoring";
 import { RestoreForm } from "./restore";
 
@@ -77,35 +77,83 @@ async function Log() {
   const finished = days.filter((d) => d.done === d.questions);
   const climbs = finished.map((d) => {
     const route = routeFor(d.pack, d.date);
-    const altitude = altitudeOn(route, d.total, d.questions * 100);
+    const altitude = altitudeOn(route, d.total, maxDayPoints(d.questions));
     return { d, route, altitude, summit: altitude >= summitOf(route).alt };
   });
   const summits = climbs.filter((c) => c.summit).length;
   const { current, longest } = streaks(finished.map((d) => d.date));
-  const rarest = TIERS.find((t) => days.some((d) => d.tiers.includes(t.name)));
+  const average = finished.length
+    ? Math.round(finished.reduce((s, d) => s + d.total, 0) / finished.length)
+    : 0;
+  const best = finished.reduce((m, d) => Math.max(m, d.total), 0);
+  // every animal spotted, across all days (finished or not)
+  const tally = new Map<string, number>();
+  for (const d of days)
+    for (const t of d.tiers) if (t) tally.set(t, (tally.get(t) ?? 0) + 1);
+  const spottedTotal = [...tally.values()].reduce((s, n) => s + n, 0);
+
+  const stats: [string, string][] = [
+    ["Games played", `${finished.length}`],
+    ["Average points", finished.length ? `${average}` : "–"],
+    ["Best day", finished.length ? `${best} points` : "–"],
+    ["Summits", `${summits}`],
+    ["Animals spotted", `${spottedTotal}`],
+    [
+      "Streak",
+      current > 0 ? `${current} ${current === 1 ? "day" : "days"}` : "0 days",
+    ],
+    ["Best streak", `${longest} ${longest === 1 ? "day" : "days"}`],
+  ];
 
   return (
     <>
-      <p className="mt-4 text-lg">
-        {finished.length} {finished.length === 1 ? "climb" : "climbs"},{" "}
-        {summits} {summits === 1 ? "summit" : "summits"}.{" "}
-        {current > 0 ? `${current}-day streak` : "No climb yet today"}
-        {longest > 1 ? `, best ${longest} days` : ""}.
-      </p>
-      {rarest && (
-        <p className="mt-2 flex items-center gap-2 text-haze">
-          Rarest spot:
-          <AnimalSticker animal={rarest.animal} className="h-9 w-9" />
-          <span className="font-semibold" style={{ color: rarest.color }}>
-            {rarest.label}
-          </span>
-        </p>
-      )}
+      <dl className="mt-6 grid grid-cols-2 gap-x-6 gap-y-4 sm:grid-cols-4">
+        {stats.map(([label, value]) => (
+          <div key={label}>
+            <dt className="text-sm text-haze">{label}</dt>
+            <dd className="font-sign text-3xl font-bold leading-tight tabular-nums">
+              {value}
+            </dd>
+          </div>
+        ))}
+      </dl>
+
+      <section aria-labelledby="animals-title" className="mt-8">
+        <h2 id="animals-title" className="font-sign text-2xl font-bold">
+          Animals spotted
+        </h2>
+        <ul className="mt-3 grid grid-cols-3 gap-3 sm:grid-cols-6">
+          {[...TIERS].reverse().map((t) => {
+            const n = tally.get(t.name) ?? 0;
+            return (
+              <li
+                key={t.name}
+                className="flex flex-col items-center text-center"
+              >
+                <AnimalSticker
+                  animal={t.animal}
+                  dim={n === 0}
+                  className="h-14 w-14"
+                />
+                <span
+                  className="mt-1 text-sm"
+                  style={{ color: n ? t.color : "var(--color-haze)" }}
+                >
+                  {t.label}
+                </span>
+                <span className="font-sign text-xl font-bold tabular-nums">
+                  {n}
+                </span>
+              </li>
+            );
+          })}
+        </ul>
+      </section>
 
       <ol className="mt-8 border-l-2 border-dashed border-rule">
         {days.map((d) => {
           const route = routeFor(d.pack, d.date);
-          const max = d.questions * 100;
+          const max = maxDayPoints(d.questions);
           const altitude = altitudeOn(route, d.total, max);
           const top = altitude >= summitOf(route).alt;
           const camp = campAt(route, altitude);

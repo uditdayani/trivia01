@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 
 type Band = { total: number; players: number };
 
-const MAX = 700;
+const MAX = 1000;
 const MIN_PLAYERS = 3;
 const CURVE_FROM = 20;
 const W = 320;
@@ -83,7 +83,7 @@ export function ScoreSpread({
           y2={BASE}
           stroke="var(--color-rule)"
         />
-        {[0, 350, 700].map((t) => (
+        {[0, 500, 1000].map((t) => (
           <text
             key={t}
             x={x(t)}

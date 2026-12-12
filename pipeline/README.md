@@ -7,6 +7,7 @@ Builds pack content and writes SQL you run in the Supabase SQL editor.
 | Refresh raw data (optional) | `python pipeline/refresh_sources.py` | `pipeline/data/*.json` |
 | Refresh city data (optional) | `python pipeline/refresh_cities.py` | `pipeline/data/cities.json`, `pipeline/data/top_places.json` |
 | Build Geography | `python pipeline/build_geography.py` | `supabase/data/geography.sql`, `pipeline/out/geography_prompts.md` |
+| Build मेरा भारत (Mera Bharat) | `python pipeline/build_mera_bharat.py` | `supabase/data/mera_bharat.sql`, `pipeline/out/mera_bharat_prompts.md` |
 | Refresh IPL data (after a season) | `python pipeline/refresh_cricket.py` | `pipeline/data/ipl_json.zip` |
 | Build Cricket (IPL) | `python pipeline/build_cricket.py` | `supabase/data/cricket.sql`, `pipeline/out/cricket_prompts.md`, `pipeline/out/cricket_tiers_review.csv` |
 | Check tiers | `python pipeline/simulate_players.py` | `pipeline/out/simulation.md` |
@@ -88,6 +89,21 @@ with "all N cases passed" or stops at the first failure.
   Tests: `supabase/tests/cricket_names_test.sql`.
 - Sources: IPL data from [Cricsheet](https://cricsheet.org) (ODC Attribution), via the
   [ritesh-ojha/IPL-DATASET](https://github.com/ritesh-ojha/IPL-DATASET) mirror (MIT).
+
+## मेरा भारत (Mera Bharat)
+
+- Indian general knowledge: states and UTs, capitals, cities, rivers, UNESCO
+  sites, languages, and people (Bharat Ratna, Prime Ministers, Olympic medallists).
+- The facts are hand-curated official lists in `mera_bharat_data.py`, each with
+  the date it's true to, because the build machine can't reach Wikidata. Review
+  them before a reload; add a new Bharat Ratna or UNESCO site there and rebuild.
+  The build checks the list sizes (36 states and UTs, 44 UNESCO sites, 22
+  scheduled languages, 53 Bharat Ratna recipients, 15 Prime Ministers).
+- Cities come from GeoNames as for Geography, plus small capitals it lacks.
+- Real but wrong answers are kept on purpose (Mahatma Gandhi, Milkha Singh,
+  the Golden Temple, English), so a common wrong guess is shown as wrong, not unknown.
+- Tiers: `data/mera-bharat_tiers.json`. Tests: `supabase/tests/mera_bharat_test.sql`.
+- Films are planned; they need a reliable source (Wikidata) before they can be added.
 
 ## Recalibrating tiers
 

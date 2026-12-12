@@ -1,0 +1,324 @@
+question,answer,tier,points
+Name an Indian state or union territory,Kerala,Wycheproof,20
+Name an Indian state or union territory,Maharashtra,Wycheproof,20
+Name an Indian state or union territory,Uttar Pradesh,Wycheproof,20
+Name an Indian state or union territory,Bihar,Fuji,40
+Name an Indian state or union territory,Delhi,Fuji,40
+Name an Indian state or union territory,Goa,Fuji,40
+Name an Indian state or union territory,Gujarat,Fuji,40
+Name an Indian state or union territory,Karnataka,Fuji,40
+Name an Indian state or union territory,Punjab,Fuji,40
+Name an Indian state or union territory,Rajasthan,Fuji,40
+Name an Indian state or union territory,Tamil Nadu,Fuji,40
+Name an Indian state or union territory,West Bengal,Fuji,40
+Name an Indian state or union territory,Andhra Pradesh,Mont Blanc,55
+Name an Indian state or union territory,Assam,Mont Blanc,55
+Name an Indian state or union territory,Haryana,Mont Blanc,55
+Name an Indian state or union territory,Himachal Pradesh,Mont Blanc,55
+Name an Indian state or union territory,Jammu and Kashmir,Mont Blanc,55
+Name an Indian state or union territory,Madhya Pradesh,Mont Blanc,55
+Name an Indian state or union territory,Odisha,Mont Blanc,55
+Name an Indian state or union territory,Telangana,Mont Blanc,55
+Name an Indian state or union territory,Chandigarh,Kilimanjaro,70
+Name an Indian state or union territory,Chhattisgarh,Kilimanjaro,70
+Name an Indian state or union territory,Jharkhand,Kilimanjaro,70
+Name an Indian state or union territory,Ladakh,Kilimanjaro,70
+Name an Indian state or union territory,Puducherry,Kilimanjaro,70
+Name an Indian state or union territory,Sikkim,Kilimanjaro,70
+Name an Indian state or union territory,Uttarakhand,Kilimanjaro,70
+Name an Indian state or union territory,Andaman and Nicobar Islands,Aconcagua,85
+Name an Indian state or union territory,Arunachal Pradesh,Aconcagua,85
+Name an Indian state or union territory,Lakshadweep,Aconcagua,85
+Name an Indian state or union territory,Manipur,Aconcagua,85
+Name an Indian state or union territory,Meghalaya,Aconcagua,85
+Name an Indian state or union territory,Mizoram,Aconcagua,85
+Name an Indian state or union territory,Nagaland,Aconcagua,85
+Name an Indian state or union territory,Tripura,Aconcagua,85
+Name an Indian state or union territory,Dadra and Nagar Haveli and Daman and Diu,Everest,100
+Name a state or union territory with a coastline,Goa,Wycheproof,20
+Name a state or union territory with a coastline,Kerala,Wycheproof,20
+Name a state or union territory with a coastline,Maharashtra,Wycheproof,20
+Name a state or union territory with a coastline,Gujarat,Fuji,40
+Name a state or union territory with a coastline,Tamil Nadu,Fuji,40
+Name a state or union territory with a coastline,Andhra Pradesh,Mont Blanc,55
+Name a state or union territory with a coastline,Karnataka,Mont Blanc,55
+Name a state or union territory with a coastline,Odisha,Mont Blanc,55
+Name a state or union territory with a coastline,Andaman and Nicobar Islands,Kilimanjaro,70
+Name a state or union territory with a coastline,Lakshadweep,Kilimanjaro,70
+Name a state or union territory with a coastline,West Bengal,Kilimanjaro,70
+Name a state or union territory with a coastline,Puducherry,Aconcagua,85
+Name a state or union territory with a coastline,Dadra and Nagar Haveli and Daman and Diu,Everest,100
+Name a state capital (winter and summer capitals count),Chennai,Wycheproof,20
+Name a state capital (winter and summer capitals count),Kolkata,Wycheproof,20
+Name a state capital (winter and summer capitals count),Mumbai,Wycheproof,20
+Name a state capital (winter and summer capitals count),Bengaluru,Fuji,40
+Name a state capital (winter and summer capitals count),Bhopal,Fuji,40
+Name a state capital (winter and summer capitals count),Chandigarh,Fuji,40
+Name a state capital (winter and summer capitals count),Gandhinagar,Fuji,40
+Name a state capital (winter and summer capitals count),Hyderabad,Fuji,40
+Name a state capital (winter and summer capitals count),Jaipur,Fuji,40
+Name a state capital (winter and summer capitals count),Lucknow,Fuji,40
+Name a state capital (winter and summer capitals count),Patna,Fuji,40
+Name a state capital (winter and summer capitals count),Thiruvananthapuram,Fuji,40
+Name a state capital (winter and summer capitals count),Bhubaneswar,Mont Blanc,55
+Name a state capital (winter and summer capitals count),Dehradun,Mont Blanc,55
+Name a state capital (winter and summer capitals count),Dispur,Mont Blanc,55
+Name a state capital (winter and summer capitals count),Gangtok,Mont Blanc,55
+Name a state capital (winter and summer capitals count),Panaji,Mont Blanc,55
+Name a state capital (winter and summer capitals count),Raipur,Mont Blanc,55
+Name a state capital (winter and summer capitals count),Ranchi,Mont Blanc,55
+Name a state capital (winter and summer capitals count),Shillong,Mont Blanc,55
+Name a state capital (winter and summer capitals count),Shimla,Mont Blanc,55
+Name a state capital (winter and summer capitals count),Agartala,Kilimanjaro,70
+Name a state capital (winter and summer capitals count),Aizawl,Kilimanjaro,70
+Name a state capital (winter and summer capitals count),Amaravati,Kilimanjaro,70
+Name a state capital (winter and summer capitals count),Imphal,Kilimanjaro,70
+Name a state capital (winter and summer capitals count),Itanagar,Kilimanjaro,70
+Name a state capital (winter and summer capitals count),Kohima,Kilimanjaro,70
+Name a state capital (winter and summer capitals count),Gairsain,Aconcagua,85
+Name a state capital (winter and summer capitals count),Dharamshala,Everest,100
+Name a state capital (winter and summer capitals count),Nagpur,Everest,100
+Name an Indian city with over 1 million people,Delhi,Wycheproof,20
+Name an Indian city with over 1 million people,Mumbai,Wycheproof,20
+Name an Indian city with over 1 million people,Bengaluru,Fuji,40
+Name an Indian city with over 1 million people,Chennai,Fuji,40
+Name an Indian city with over 1 million people,Hyderabad,Fuji,40
+Name an Indian city with over 1 million people,Kolkata,Fuji,40
+Name an Indian city with over 1 million people,Ahmedabad,Mont Blanc,55
+Name an Indian city with over 1 million people,Jaipur,Mont Blanc,55
+Name an Indian city with over 1 million people,Lucknow,Mont Blanc,55
+Name an Indian city with over 1 million people,Pune,Mont Blanc,55
+Name an Indian city with over 1 million people,Surat,Mont Blanc,55
+Name an Indian city with over 1 million people,Agra,Kilimanjaro,70
+Name an Indian city with over 1 million people,Amritsar,Kilimanjaro,70
+Name an Indian city with over 1 million people,Bhopal,Kilimanjaro,70
+Name an Indian city with over 1 million people,Indore,Kilimanjaro,70
+Name an Indian city with over 1 million people,Kanpur,Kilimanjaro,70
+Name an Indian city with over 1 million people,Ludhiana,Kilimanjaro,70
+Name an Indian city with over 1 million people,Nagpur,Kilimanjaro,70
+Name an Indian city with over 1 million people,Nashik,Kilimanjaro,70
+Name an Indian city with over 1 million people,Patna,Kilimanjaro,70
+Name an Indian city with over 1 million people,Vadodara,Kilimanjaro,70
+Name an Indian city with over 1 million people,Varanasi,Kilimanjaro,70
+Name an Indian city with over 1 million people,Visakhapatnam,Kilimanjaro,70
+Name an Indian city with over 1 million people,Aurangabad,Aconcagua,85
+Name an Indian city with over 1 million people,Faridabad,Aconcagua,85
+Name an Indian city with over 1 million people,Ghaziabad,Aconcagua,85
+Name an Indian city with over 1 million people,Howrah,Aconcagua,85
+Name an Indian city with over 1 million people,Jabalpur,Aconcagua,85
+Name an Indian city with over 1 million people,Meerut,Aconcagua,85
+Name an Indian city with over 1 million people,Navi Mumbai,Aconcagua,85
+Name an Indian city with over 1 million people,Prayagraj,Aconcagua,85
+Name an Indian city with over 1 million people,Rajkot,Aconcagua,85
+Name an Indian city with over 1 million people,Thane,Aconcagua,85
+Name an Indian city with over 1 million people,Dombivli,Everest,100
+Name an Indian city with over 1 million people,Kalyan,Everest,100
+Name an Indian city with over 1 million people,Pimpri-Chinchwad,Everest,100
+Name a river that flows into the Bay of Bengal,Ganga,Wycheproof,20
+Name a river that flows into the Bay of Bengal,Godavari,Wycheproof,20
+Name a river that flows into the Bay of Bengal,Kaveri,Fuji,40
+Name a river that flows into the Bay of Bengal,Krishna,Fuji,40
+Name a river that flows into the Bay of Bengal,Mahanadi,Fuji,40
+Name a river that flows into the Bay of Bengal,Pennar,Mont Blanc,55
+Name a river that flows into the Bay of Bengal,Subarnarekha,Mont Blanc,55
+Name a river that flows into the Bay of Bengal,Baitarani,Kilimanjaro,70
+Name a river that flows into the Bay of Bengal,Brahmani,Kilimanjaro,70
+Name a river that flows into the Bay of Bengal,Palar,Kilimanjaro,70
+Name a river that flows into the Bay of Bengal,Vamsadhara,Kilimanjaro,70
+Name a river that flows into the Bay of Bengal,Nagavali,Aconcagua,85
+Name a river that flows into the Bay of Bengal,Ponnaiyar,Aconcagua,85
+Name a river that flows into the Bay of Bengal,Rushikulya,Aconcagua,85
+Name a river that flows into the Bay of Bengal,Brahmaputra,Everest,100
+Name a river that flows into the Bay of Bengal,Hooghly,Everest,100
+Name a river that flows into the Arabian Sea,Narmada,Wycheproof,20
+Name a river that flows into the Arabian Sea,Mahi,Fuji,40
+Name a river that flows into the Arabian Sea,Sabarmati,Fuji,40
+Name a river that flows into the Arabian Sea,Tapi,Fuji,40
+Name a river that flows into the Arabian Sea,Mandovi,Mont Blanc,55
+Name a river that flows into the Arabian Sea,Periyar,Mont Blanc,55
+Name a river that flows into the Arabian Sea,Netravati,Kilimanjaro,70
+Name a river that flows into the Arabian Sea,Sharavathi,Kilimanjaro,70
+Name a river that flows into the Arabian Sea,Zuari,Kilimanjaro,70
+Name a river that flows into the Arabian Sea,Bharathapuzha,Aconcagua,85
+Name a river that flows into the Arabian Sea,Kali,Aconcagua,85
+Name a river that flows into the Arabian Sea,Indus,Everest,100
+Name a river that joins the Ganga,Yamuna,Wycheproof,20
+Name a river that joins the Ganga,Ghaghara,Fuji,40
+Name a river that joins the Ganga,Gomti,Fuji,40
+Name a river that joins the Ganga,Son,Fuji,40
+Name a river that joins the Ganga,Gandak,Mont Blanc,55
+Name a river that joins the Ganga,Kosi,Mont Blanc,55
+Name a river that joins the Ganga,Mahananda,Kilimanjaro,70
+Name a river that joins the Ganga,Ramganga,Kilimanjaro,70
+Name a river that joins the Ganga,Karmanasa,Aconcagua,85
+Name a river that joins the Ganga,Punpun,Aconcagua,85
+Name a river that joins the Ganga,Alaknanda,Everest,100
+Name a river that joins the Ganga,Bhagirathi,Everest,100
+Name a UNESCO World Heritage Site in India,Qutb Minar,Wycheproof,20
+Name a UNESCO World Heritage Site in India,Red Fort,Wycheproof,20
+Name a UNESCO World Heritage Site in India,Taj Mahal,Wycheproof,20
+Name a UNESCO World Heritage Site in India,Agra Fort,Fuji,40
+Name a UNESCO World Heritage Site in India,Ajanta Caves,Fuji,40
+Name a UNESCO World Heritage Site in India,Elephanta Caves,Fuji,40
+Name a UNESCO World Heritage Site in India,Ellora Caves,Fuji,40
+Name a UNESCO World Heritage Site in India,Fatehpur Sikri,Fuji,40
+Name a UNESCO World Heritage Site in India,Group of Monuments at Hampi,Fuji,40
+Name a UNESCO World Heritage Site in India,Humayun's Tomb,Fuji,40
+Name a UNESCO World Heritage Site in India,Kaziranga National Park,Fuji,40
+Name a UNESCO World Heritage Site in India,Khajuraho Group of Monuments,Fuji,40
+Name a UNESCO World Heritage Site in India,"Sun Temple, Konark",Fuji,40
+Name a UNESCO World Heritage Site in India,Sundarbans National Park,Fuji,40
+Name a UNESCO World Heritage Site in India,Buddhist Monuments at Sanchi,Mont Blanc,55
+Name a UNESCO World Heritage Site in India,Chhatrapati Shivaji Terminus,Mont Blanc,55
+Name a UNESCO World Heritage Site in India,Churches and Convents of Goa,Mont Blanc,55
+Name a UNESCO World Heritage Site in India,Group of Monuments at Mahabalipuram,Mont Blanc,55
+Name a UNESCO World Heritage Site in India,Hill Forts of Rajasthan,Mont Blanc,55
+Name a UNESCO World Heritage Site in India,Jaipur City,Mont Blanc,55
+Name a UNESCO World Heritage Site in India,"Jantar Mantar, Jaipur",Mont Blanc,55
+Name a UNESCO World Heritage Site in India,Mahabodhi Temple,Mont Blanc,55
+Name a UNESCO World Heritage Site in India,Nalanda Mahavihara,Mont Blanc,55
+Name a UNESCO World Heritage Site in India,Nanda Devi and Valley of Flowers,Mont Blanc,55
+Name a UNESCO World Heritage Site in India,Rani ki Vav,Mont Blanc,55
+Name a UNESCO World Heritage Site in India,Western Ghats,Mont Blanc,55
+Name a UNESCO World Heritage Site in India,Dholavira,Kilimanjaro,70
+Name a UNESCO World Heritage Site in India,Great Himalayan National Park,Kilimanjaro,70
+Name a UNESCO World Heritage Site in India,Great Living Chola Temples,Kilimanjaro,70
+Name a UNESCO World Heritage Site in India,Group of Monuments at Pattadakal,Kilimanjaro,70
+Name a UNESCO World Heritage Site in India,Historic City of Ahmadabad,Kilimanjaro,70
+Name a UNESCO World Heritage Site in India,Keoladeo National Park,Kilimanjaro,70
+Name a UNESCO World Heritage Site in India,Khangchendzonga National Park,Kilimanjaro,70
+Name a UNESCO World Heritage Site in India,Manas Wildlife Sanctuary,Kilimanjaro,70
+Name a UNESCO World Heritage Site in India,Ramappa Temple,Kilimanjaro,70
+Name a UNESCO World Heritage Site in India,Rock Shelters of Bhimbetka,Kilimanjaro,70
+Name a UNESCO World Heritage Site in India,Sacred Ensembles of the Hoysalas,Kilimanjaro,70
+Name a UNESCO World Heritage Site in India,Santiniketan,Kilimanjaro,70
+Name a UNESCO World Heritage Site in India,Victorian Gothic and Art Deco Ensembles of Mumbai,Kilimanjaro,70
+Name a UNESCO World Heritage Site in India,Champaner-Pavagadh,Aconcagua,85
+Name a UNESCO World Heritage Site in India,Maratha Military Landscapes,Aconcagua,85
+Name a UNESCO World Heritage Site in India,Moidams,Aconcagua,85
+Name a UNESCO World Heritage Site in India,"Capitol Complex, Chandigarh",Everest,100
+Name a UNESCO World Heritage Site in India,Mountain Railways of India,Everest,100
+Name one of the 22 languages in the 8th Schedule of the Constitution,Hindi,Wycheproof,20
+Name one of the 22 languages in the 8th Schedule of the Constitution,Marathi,Wycheproof,20
+Name one of the 22 languages in the 8th Schedule of the Constitution,Tamil,Wycheproof,20
+Name one of the 22 languages in the 8th Schedule of the Constitution,Bengali,Fuji,40
+Name one of the 22 languages in the 8th Schedule of the Constitution,Gujarati,Fuji,40
+Name one of the 22 languages in the 8th Schedule of the Constitution,Kannada,Fuji,40
+Name one of the 22 languages in the 8th Schedule of the Constitution,Malayalam,Fuji,40
+Name one of the 22 languages in the 8th Schedule of the Constitution,Punjabi,Fuji,40
+Name one of the 22 languages in the 8th Schedule of the Constitution,Telugu,Fuji,40
+Name one of the 22 languages in the 8th Schedule of the Constitution,Urdu,Fuji,40
+Name one of the 22 languages in the 8th Schedule of the Constitution,Assamese,Mont Blanc,55
+Name one of the 22 languages in the 8th Schedule of the Constitution,Konkani,Mont Blanc,55
+Name one of the 22 languages in the 8th Schedule of the Constitution,Odia,Mont Blanc,55
+Name one of the 22 languages in the 8th Schedule of the Constitution,Sanskrit,Mont Blanc,55
+Name one of the 22 languages in the 8th Schedule of the Constitution,Dogri,Kilimanjaro,70
+Name one of the 22 languages in the 8th Schedule of the Constitution,Kashmiri,Kilimanjaro,70
+Name one of the 22 languages in the 8th Schedule of the Constitution,Manipuri,Kilimanjaro,70
+Name one of the 22 languages in the 8th Schedule of the Constitution,Bodo,Aconcagua,85
+Name one of the 22 languages in the 8th Schedule of the Constitution,Maithili,Aconcagua,85
+Name one of the 22 languages in the 8th Schedule of the Constitution,Santali,Aconcagua,85
+Name one of the 22 languages in the 8th Schedule of the Constitution,Nepali,Everest,100
+Name one of the 22 languages in the 8th Schedule of the Constitution,Sindhi,Everest,100
+Name a language India recognises as classical,Sanskrit,Wycheproof,20
+Name a language India recognises as classical,Tamil,Wycheproof,20
+Name a language India recognises as classical,Kannada,Fuji,40
+Name a language India recognises as classical,Malayalam,Fuji,40
+Name a language India recognises as classical,Telugu,Fuji,40
+Name a language India recognises as classical,Bengali,Mont Blanc,55
+Name a language India recognises as classical,Marathi,Mont Blanc,55
+Name a language India recognises as classical,Odia,Mont Blanc,55
+Name a language India recognises as classical,Assamese,Kilimanjaro,70
+Name a language India recognises as classical,Prakrit,Aconcagua,85
+Name a language India recognises as classical,Pali,Everest,100
+Name a Bharat Ratna recipient,A. P. J. Abdul Kalam,Wycheproof,20
+Name a Bharat Ratna recipient,Lata Mangeshkar,Wycheproof,20
+Name a Bharat Ratna recipient,Sachin Tendulkar,Wycheproof,20
+Name a Bharat Ratna recipient,Amartya Sen,Fuji,40
+Name a Bharat Ratna recipient,Atal Bihari Vajpayee,Fuji,40
+Name a Bharat Ratna recipient,B. R. Ambedkar,Fuji,40
+Name a Bharat Ratna recipient,Bismillah Khan,Fuji,40
+Name a Bharat Ratna recipient,Indira Gandhi,Fuji,40
+Name a Bharat Ratna recipient,J. R. D. Tata,Fuji,40
+Name a Bharat Ratna recipient,Jawaharlal Nehru,Fuji,40
+Name a Bharat Ratna recipient,Lal Bahadur Shastri,Fuji,40
+Name a Bharat Ratna recipient,Mother Teresa,Fuji,40
+Name a Bharat Ratna recipient,Pranab Mukherjee,Fuji,40
+Name a Bharat Ratna recipient,Rajiv Gandhi,Fuji,40
+Name a Bharat Ratna recipient,Ravi Shankar,Fuji,40
+Name a Bharat Ratna recipient,Satyajit Ray,Fuji,40
+Name a Bharat Ratna recipient,Vallabhbhai Patel,Fuji,40
+Name a Bharat Ratna recipient,Abul Kalam Azad,Mont Blanc,55
+Name a Bharat Ratna recipient,Bhimsen Joshi,Mont Blanc,55
+Name a Bharat Ratna recipient,Bhupen Hazarika,Mont Blanc,55
+Name a Bharat Ratna recipient,C. N. R. Rao,Mont Blanc,55
+Name a Bharat Ratna recipient,C. Rajagopalachari,Mont Blanc,55
+Name a Bharat Ratna recipient,C. V. Raman,Mont Blanc,55
+Name a Bharat Ratna recipient,Charan Singh,Mont Blanc,55
+Name a Bharat Ratna recipient,Jayaprakash Narayan,Mont Blanc,55
+Name a Bharat Ratna recipient,K. Kamaraj,Mont Blanc,55
+Name a Bharat Ratna recipient,L. K. Advani,Mont Blanc,55
+Name a Bharat Ratna recipient,M. G. Ramachandran,Mont Blanc,55
+Name a Bharat Ratna recipient,M. S. Subbulakshmi,Mont Blanc,55
+Name a Bharat Ratna recipient,M. S. Swaminathan,Mont Blanc,55
+Name a Bharat Ratna recipient,M. Visvesvaraya,Mont Blanc,55
+Name a Bharat Ratna recipient,Madan Mohan Malaviya,Mont Blanc,55
+Name a Bharat Ratna recipient,Morarji Desai,Mont Blanc,55
+Name a Bharat Ratna recipient,P. V. Narasimha Rao,Mont Blanc,55
+Name a Bharat Ratna recipient,Rajendra Prasad,Mont Blanc,55
+Name a Bharat Ratna recipient,Sarvepalli Radhakrishnan,Mont Blanc,55
+Name a Bharat Ratna recipient,Vinoba Bhave,Mont Blanc,55
+Name a Bharat Ratna recipient,Zakir Husain,Mont Blanc,55
+Name a Bharat Ratna recipient,Aruna Asaf Ali,Kilimanjaro,70
+Name a Bharat Ratna recipient,Bidhan Chandra Roy,Kilimanjaro,70
+Name a Bharat Ratna recipient,Chidambaram Subramaniam,Kilimanjaro,70
+Name a Bharat Ratna recipient,Gopinath Bordoloi,Kilimanjaro,70
+Name a Bharat Ratna recipient,Govind Ballabh Pant,Kilimanjaro,70
+Name a Bharat Ratna recipient,Gulzarilal Nanda,Kilimanjaro,70
+Name a Bharat Ratna recipient,Karpoori Thakur,Kilimanjaro,70
+Name a Bharat Ratna recipient,Nanaji Deshmukh,Kilimanjaro,70
+Name a Bharat Ratna recipient,Purushottam Das Tandon,Kilimanjaro,70
+Name a Bharat Ratna recipient,V. V. Giri,Kilimanjaro,70
+Name a Bharat Ratna recipient,Bhagwan Das,Aconcagua,85
+Name a Bharat Ratna recipient,Dhondo Keshav Karve,Aconcagua,85
+Name a Bharat Ratna recipient,Pandurang Vaman Kane,Aconcagua,85
+Name a Bharat Ratna recipient,Khan Abdul Ghaffar Khan,Everest,100
+Name a Bharat Ratna recipient,Nelson Mandela,Everest,100
+Name a Prime Minister of India (acting PMs count),Indira Gandhi,Wycheproof,20
+Name a Prime Minister of India (acting PMs count),Jawaharlal Nehru,Wycheproof,20
+Name a Prime Minister of India (acting PMs count),Narendra Modi,Wycheproof,20
+Name a Prime Minister of India (acting PMs count),Atal Bihari Vajpayee,Fuji,40
+Name a Prime Minister of India (acting PMs count),Lal Bahadur Shastri,Fuji,40
+Name a Prime Minister of India (acting PMs count),Manmohan Singh,Fuji,40
+Name a Prime Minister of India (acting PMs count),Rajiv Gandhi,Fuji,40
+Name a Prime Minister of India (acting PMs count),Morarji Desai,Mont Blanc,55
+Name a Prime Minister of India (acting PMs count),P. V. Narasimha Rao,Mont Blanc,55
+Name a Prime Minister of India (acting PMs count),V. P. Singh,Mont Blanc,55
+Name a Prime Minister of India (acting PMs count),Chandra Shekhar,Kilimanjaro,70
+Name a Prime Minister of India (acting PMs count),Charan Singh,Kilimanjaro,70
+Name a Prime Minister of India (acting PMs count),H. D. Deve Gowda,Kilimanjaro,70
+Name a Prime Minister of India (acting PMs count),I. K. Gujral,Kilimanjaro,70
+Name a Prime Minister of India (acting PMs count),Gulzarilal Nanda,Everest,100
+Name an Indian who won an Olympic medal in an individual event,Abhinav Bindra,Wycheproof,20
+Name an Indian who won an Olympic medal in an individual event,Neeraj Chopra,Wycheproof,20
+Name an Indian who won an Olympic medal in an individual event,P. V. Sindhu,Wycheproof,20
+Name an Indian who won an Olympic medal in an individual event,Bajrang Punia,Fuji,40
+Name an Indian who won an Olympic medal in an individual event,Manu Bhaker,Fuji,40
+Name an Indian who won an Olympic medal in an individual event,Mary Kom,Fuji,40
+Name an Indian who won an Olympic medal in an individual event,Mirabai Chanu,Fuji,40
+Name an Indian who won an Olympic medal in an individual event,Saina Nehwal,Fuji,40
+Name an Indian who won an Olympic medal in an individual event,Sakshi Malik,Fuji,40
+Name an Indian who won an Olympic medal in an individual event,Sushil Kumar,Fuji,40
+Name an Indian who won an Olympic medal in an individual event,Aman Sehrawat,Mont Blanc,55
+Name an Indian who won an Olympic medal in an individual event,Gagan Narang,Mont Blanc,55
+Name an Indian who won an Olympic medal in an individual event,Karnam Malleswari,Mont Blanc,55
+Name an Indian who won an Olympic medal in an individual event,Lovlina Borgohain,Mont Blanc,55
+Name an Indian who won an Olympic medal in an individual event,Rajyavardhan Singh Rathore,Mont Blanc,55
+Name an Indian who won an Olympic medal in an individual event,Ravi Kumar Dahiya,Mont Blanc,55
+Name an Indian who won an Olympic medal in an individual event,Swapnil Kusale,Mont Blanc,55
+Name an Indian who won an Olympic medal in an individual event,Vijender Singh,Mont Blanc,55
+Name an Indian who won an Olympic medal in an individual event,Yogeshwar Dutt,Mont Blanc,55
+Name an Indian who won an Olympic medal in an individual event,K. D. Jadhav,Kilimanjaro,70
+Name an Indian who won an Olympic medal in an individual event,Vijay Kumar,Kilimanjaro,70
+Name an Indian who won an Olympic medal in an individual event,Leander Paes,Everest,100
+Name an Indian who won an Olympic medal in an individual event,Norman Pritchard,Everest,100

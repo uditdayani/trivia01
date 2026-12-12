@@ -3,7 +3,7 @@
 import { useState, useSyncExternalStore } from "react";
 import Link from "next/link";
 import type { DayRow } from "@/lib/game";
-import { MAX_POINTS, TIERS } from "@/lib/tiers";
+import { TIERS, maxDayPoints } from "@/lib/tiers";
 import { track } from "@/lib/track";
 import { ClimbScene } from "@/components/climb";
 import { AnimalSticker } from "@/components/stickers";
@@ -41,7 +41,7 @@ export function Results({
 }) {
   const total = rows.reduce((sum, r) => sum + pointsOf(r.result), 0);
   const correct = rows.filter((r) => r.result?.correct).length;
-  const max = rows.length * MAX_POINTS;
+  const max = maxDayPoints(rows.length);
   const route = routeFor(pack, date);
   const altitude = altitudeOn(route, total, max);
   const camp = campAt(route, altitude);
@@ -180,6 +180,11 @@ function ResultRow({ row, n }: { row: DayRow; n: number }) {
         >
           {pointsOf(r)}
         </span>
+        {(r?.boost ?? 1) > 1 && (
+          <span className="block bg-sign px-1 text-center font-sign text-sm font-bold text-sign-ink">
+            {r?.boost}×
+          </span>
+        )}
         {tier ? (
           <AnimalSticker
             animal={tier.animal}

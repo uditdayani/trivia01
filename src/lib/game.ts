@@ -14,6 +14,12 @@ export const PACKS = {
     noun: "player",
     blurb: "Every IPL season since 2008",
   },
+  "mera-bharat": {
+    name: "मेरा भारत",
+    live: true,
+    noun: "answer",
+    blurb: "Indian general knowledge",
+  },
 } as const;
 
 export type PackSlug = keyof typeof PACKS;
@@ -47,6 +53,8 @@ export type AnswerResult = {
   /** players today who gave this same answer, and who answered correctly at all (information only) */
   nAnswer: number | null;
   nCorrect: number | null;
+  /** 1, or 2 / 3 when the player boosted this answer; points are multiplied by it */
+  boost: number;
 };
 
 export type DayRow = {
@@ -88,6 +96,8 @@ const DB_ERRORS: Record<string, [string, number]> = {
   P0002: ["You've already finished today's puzzle.", 409],
   P0003: ["Answer the current question first.", 409],
   P0004: ["That question hasn't been opened yet.", 409],
+  P0005: ["A boost is 2x or 3x.", 400],
+  P0006: ["You've already used that boost today.", 409],
 };
 
 function fail(error: { code?: string; message: string }): never {
@@ -111,6 +121,7 @@ type DbDayRow = {
   n_answer: number | null;
   n_correct: number | null;
   tried: string[] | null;
+  boost: number | null;
 };
 
 /** The puzzle's questions for a player. Without a player, every question is unseen. */
@@ -137,8 +148,23 @@ export async function getDay(
   );
   return rows.map((r) => ({
     ...r,
-    noun: kinds.get(r.promptId) ?? PACKS[pack].noun,
+    noun: nounFor(kinds.get(r.promptId)) ?? PACKS[pack].noun,
   }));
+}
+
+/** What the answer box asks for, by the question's kind of answer. */
+const NOUNS: Record<string, string> = {
+  country: "country",
+  city: "city",
+  player: "player",
+  state: "state or UT",
+  river: "river",
+  place: "place",
+  language: "language",
+  person: "name",
+};
+function nounFor(kind: string | undefined): string | undefined {
+  return kind ? (NOUNS[kind] ?? kind) : undefined;
 }
 
 async function getDayRows(
@@ -185,6 +211,7 @@ async function getDayRows(
             points: r.points,
             nAnswer: r.n_answer,
             nCorrect: r.n_correct,
+            boost: Number(r.boost ?? 1),
           }
         : null,
   }));
@@ -274,6 +301,7 @@ export async function submitAnswer(
   promptId: number,
   input: string,
   final: boolean,
+  boost: number,
 ): Promise<SubmitResult> {
   const { data, error } = await db().rpc("submit_answer", {
     p_player_id: playerId,
@@ -281,6 +309,7 @@ export async function submitAnswer(
     p_prompt_id: promptId,
     p_input: input,
     p_final: final,
+    p_boost: boost,
   });
   if (error) fail(error);
   const r = (
@@ -294,6 +323,7 @@ export async function submitAnswer(
       n_correct: number | null;
       guesses_left: number;
       same_name: number | null;
+      boost: number | null;
     }[]
   )[0];
   return {
@@ -307,6 +337,7 @@ export async function submitAnswer(
     nCorrect: r.n_correct,
     guessesLeft: r.guesses_left,
     sameName: r.same_name,
+    boost: Number(r.boost ?? 1),
   };
 }
 
@@ -336,6 +367,8 @@ export type JourneyDay = {
   questions: number;
   /** tier id per question in puzzle order, null where no points */
   tiers: (string | null)[];
+  /** 1, 2 or 3 per question in puzzle order */
+  boosts: number[];
 };
 
 /** Every day this player opened a question, newest first. */
@@ -353,6 +386,7 @@ export async function getJourney(playerId: string): Promise<JourneyDay[]> {
       done: number;
       questions: number;
       tiers: (string | null)[];
+      boosts: number[] | null;
     }[]
   )
     .filter((r) => isPackSlug(r.pack_slug))
@@ -364,6 +398,7 @@ export async function getJourney(playerId: string): Promise<JourneyDay[]> {
       done: Number(r.done),
       questions: Number(r.questions),
       tiers: r.tiers ?? [],
+      boosts: (r.boosts ?? []).map(Number),
     }));
 }
 

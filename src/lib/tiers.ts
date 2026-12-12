@@ -90,6 +90,17 @@ export const WRONG_EMOJI = "⬛";
 export const WRONG_COLOR = "var(--color-flag)";
 export const MAX_POINTS = TIERS[0].points;
 
+/** Each day a player may double one answer and triple another. */
+export const BOOSTS = [2, 3] as const;
+
+/** The most a day of n questions can score: every answer 100, with both boosts. */
+export function maxDayPoints(questions: number): number {
+  return (
+    questions * MAX_POINTS +
+    BOOSTS.reduce((s, b) => s + (b - 1) * MAX_POINTS, 0)
+  );
+}
+
 export function tierByName(name: string | null | undefined): Tier | null {
   return TIERS.find((t) => t.name === name) ?? null;
 }

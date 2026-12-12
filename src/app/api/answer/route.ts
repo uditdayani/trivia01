@@ -16,7 +16,11 @@ export async function POST(req: Request) {
     return jsonError("Send JSON: { pack, date, promptId, input }", 400);
   const fields = parseGameFields(body);
   if (fields instanceof NextResponse) return fields;
-  const { input, final } = body;
+  const { input, final, boost } = body;
+  const multiplier = boost === undefined ? 1 : boost;
+  if (multiplier !== 1 && multiplier !== 2 && multiplier !== 3) {
+    return jsonError("A boost is 1, 2 or 3.", 400);
+  }
   if (typeof input !== "string" || input.length > MAX_INPUT) {
     return jsonError(`Answers are text of up to ${MAX_INPUT} characters.`, 400);
   }
@@ -33,6 +37,7 @@ export async function POST(req: Request) {
         fields.promptId,
         input.trim(),
         final === true,
+        multiplier,
       ),
     );
   } catch (e) {
